@@ -48,7 +48,7 @@ test.describe('Landing page', () => {
     await expect(page.locator('html')).toHaveAttribute('data-material-theme', 'dracula');
     await expect(page.locator('[data-mt-screenshot] img')).toHaveAttribute(
       'src',
-      '/img/themes/dracula.png',
+      '/img/themes/dracula.webp',
     );
     await expect(page.locator('.mt-chooser [data-mt-theme="dracula"]')).toHaveAttribute(
       'aria-pressed',
@@ -61,7 +61,7 @@ test.describe('Landing page', () => {
 
     await expect(page.locator('[data-mt-screenshot] img')).toHaveAttribute(
       'src',
-      '/img/themes/monokai.png',
+      '/img/themes/monokai.webp',
     );
   });
 });

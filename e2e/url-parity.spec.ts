@@ -76,7 +76,7 @@ test.describe('/img hot-links', () => {
     expect(missing).toEqual([]);
   });
 
-  for (const path of ['/img/favicon.ico', '/img/brand/logo.png', '/img/themes/arcdark.png']) {
+  for (const path of ['/img/favicon.ico', '/img/brand/logo.png', '/img/themes/arcdark.webp']) {
     test(`200 ${path}`, async ({ request }) => {
       expect((await request.get(path, noFollow)).status()).toBe(200);
     });
