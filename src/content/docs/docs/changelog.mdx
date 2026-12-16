@@ -1,6 +1,36 @@
 ---
 title: Changelog
 ---
+## 14.4.0
+
+### Features
+
+- New Theme: **Galewind**. Ported from the Galewind Theme by blai30
+- New Theme: **Material Rose**. A Purple-Rose inspired dark theme with a rose accent
+- New Feature: **Animations** (Premium): A new *Animations* settings page to bring life to the UI. Every animation can
+  be toggled separately, and a slider adjusts their duration. The settings are organized in collapsible *Click*,
+  *Hover*, *Appear* and *Other* groups, with a *Preview* section to try the animations live.
+    - **Ripple Effect**: Animate the click on buttons, checkboxes and radio buttons with a Material ripple, a *Tab
+      Ripple Effect* for the editor tabs, and a *Row Ripple Effect* for the selected row of lists and trees
+    - **Field Focus Animation**: Animate the focus outline of text fields, search fields, spinners and combo boxes
+    - **Checkboxes, Radio Buttons and Switches**: The check fades in, the radio dot grows and the switch thumb slides
+      while its colors blend
+    - **Button Hover**: Buttons fade on hover, and the buttons morph their shape when hovered and pressed
+    - **Action Buttons**: Toolbar and tool window buttons fade their hover, pressed and selected states, and the tool
+      window buttons morph their shape
+    - **Dropdowns, Popup Menus and Notifications**: Combo box dropdowns and popup menus fade and slide in, and
+      notifications fade in with a slight slide from the bottom
+    - **Sliders**: A halo fades in behind the thumb when hovered or dragged
+    - **Tree Arrows**: The expand arrow rotates when a node is expanded or collapsed
+    - **Progress Bars**: The bar catches up smoothly with its value
+- Performance Improvements: The custom UI components (text fields, combo boxes, lists, trees, tables, tabs, sliders,
+  spinners, buttons and borders) allocate far less while painting, and themed icons are cached, for a smoother IDE.
+
+### Fixes
+
+- **Save to XML**: Saving a custom theme to XML now exports what is on screen (including unapplied changes) instead of
+  the last saved dark theme, and the light page exports the light theme.
+
 ## 14.3.0
 
 ### Features

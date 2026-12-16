@@ -2,6 +2,46 @@
 title: What's new?
 ---
 
+## What's New in Material Theme UI v14.4.0
+
+This release brings the UI to life with **Animations**, and welcomes two new themes: **Galewind** and **Material Rose**.
+
+### Animations :badge[New]
+
+A new **Animations** settings page adds small Material-style motions to the IDE. Every animation can be toggled separately, and a single slider
+adjusts how long they all last. See [Animations](/docs/configuration/animations/) for all the options.
+
+- **Ripples** when pressing buttons, checkboxes, radio buttons and editor tabs, and on the selected row of lists and trees.
+- **Fades and slides** for checkboxes, radio buttons, switches, button and toolbar hovers, dropdowns, popup menus and sliders.
+- **Notifications** fade in with a slight slide from the bottom.
+- **Field focus**, **tree arrows** and **progress bars** get their own smooth transitions.
+
+The settings are organized in collapsible *Click*, *Hover*, *Appear* and *Other* groups, and a collapsed *Preview* section lets you try the
+animations live without leaving the page.
+
+:::caution
+Animations are only available for premium users.
+:::
+
+### New Themes :badge[New]
+
+- **Galewind**: ported from the Galewind theme by blai30, with a rose accent over a zinc background.
+- **Material Rose**: a purple-rose inspired dark theme with a rose accent.
+
+See the full list in [Settings](/docs/configuration/settings/#material-themes).
+
+### Performance
+
+The custom UI components (text fields, combo boxes, lists, trees, tables, tabs, sliders, spinners, buttons and borders) allocate far less while
+painting, and themed icons are cached, for a smoother IDE.
+
+### Fixes
+
+- **Save to XML**: saving a custom theme to XML now exports what is on screen (including unapplied changes) instead of the last saved dark theme,
+  and the light page exports the light theme.
+
+---
+
 ## What's New in Material Theme UI v14.3.0
 
 The new IDE's Splash Screens has been the subject of controversy recently. As a exercice of thought, we believed it would be interesting to give

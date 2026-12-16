@@ -161,6 +161,10 @@ export default defineConfig({
               slug: 'docs/configuration/ui-component-settings',
             },
             {
+              label: 'Animations',
+              slug: 'docs/configuration/animations',
+            },
+            {
               label: 'Features Settings',
               slug: 'docs/configuration/features-settings',
             },

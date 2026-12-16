@@ -44,11 +44,11 @@ test('?theme= overrides the saved theme without replacing it', async ({ page }) 
   expect(await page.evaluate((key) => localStorage.getItem(key), KEY)).toBe('dracula');
 });
 
-test('all 32 themes can be picked and set light or dark accordingly', async ({ page }) => {
+test('all 34 themes can be picked and set light or dark accordingly', async ({ page }) => {
   await page.goto('/');
   await openPicker(page);
   const cards = page.locator('.mt-theme-fab [data-mt-theme]');
-  await expect(cards).toHaveCount(32);
+  await expect(cards).toHaveCount(34);
 
   for (const name of await cards.evaluateAll((els) =>
     els.map((e) => (e as HTMLElement).dataset.mtTheme!),

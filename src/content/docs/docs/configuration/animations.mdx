@@ -1,0 +1,118 @@
+---
+title: Animations
+description: Bring the UI to life with ripples, fades and slides, each one toggleable
+---
+
+:::lead
+**Animations** add small, Material-style motions to the IDE: ripples when you click, fades when you hover, and smooth transitions when menus,
+notifications and progress bars appear or change.
+
+:::
+
+:::caution
+Animations are only available for premium users. You can either buy a premium license for the plugin, or purchase the license for these features only by
+going to this link: [Material Theme Extras](https://plugins.jetbrains.com/plugin/19250-material-theme-ui-extras).
+:::
+
+## Overview
+
+You can configure the animations in `Settings → Material Theme UI → Animations`.
+
+Every animation can be toggled separately, so you only keep the ones you like. The settings are organized in collapsible groups:
+
+- **Click**: what happens when you press something.
+- **Hover**: what happens when you move the mouse over something.
+- **Appear**: what happens when something opens or shows up.
+- **Other**: the remaining animations and the duration of all of them.
+- **Preview**: a collapsed section with live widgets to try the animations (see [Preview](#preview)).
+
+### Animation duration
+
+The **Animation duration** slider adjusts how long the animations last, from fast to slow. The default is 160ms. Every animation is scaled from
+this value, so a single slider speeds up or slows down the whole IDE.
+
+### Quick toggles
+
+Each animation can also be toggled without opening the settings, from the **Animations** submenu of the
+[Quick Actions Panel](/docs/configuration/quick-actions-panel/).
+
+---
+
+## Click
+
+### Ripple Effect
+
+Pressing a button, a checkbox or a radio button shows a Material Design **ripple** that spreads from the point of the click.
+
+Two other ripples can be toggled separately:
+
+- **Tab Ripple Effect**: a ripple when pressing an editor tab.
+- **Row Ripple Effect**: a ripple on the selected row when you click a row of a list or a tree.
+
+### Checkboxes, Radio Buttons and Switches
+
+- **Checkboxes and Radio Buttons**: the check fades in and the dot of a radio button grows when their state changes.
+- **Switches**: the thumb slides from one side to the other while the colors of the switch blend.
+
+### Tree Arrows
+
+The expand arrow of a tree node rotates when the node is expanded or collapsed.
+
+---
+
+## Hover
+
+### Button Hover
+
+The background of buttons fades in when hovered, and the shape of the buttons morphs when they are hovered and pressed.
+
+### Sliders
+
+A halo fades in behind the thumb of a slider when it is hovered or dragged.
+
+### Action Buttons
+
+The buttons of the toolbars and of the tool windows fade their hover, pressed and selected states. The tool window buttons also morph their shape.
+
+---
+
+## Appear
+
+### Dropdowns and Popup Menus
+
+The dropdown of a combo box and the popup menus fade in and slide into place when they open.
+
+### Notifications
+
+Notifications fade in while sliding up a few pixels from the bottom when they appear.
+
+---
+
+## Other
+
+### Field Focus
+
+The outline of text fields, search fields, password fields, spinners and combo boxes animates when they gain focus.
+
+### Progress Bars
+
+The bar catches up smoothly with its value instead of jumping to it. When the progress restarts, the bar goes back to the start immediately.
+
+---
+
+## Preview
+
+The collapsed **Preview** section at the bottom of the page shows live widgets (buttons, checkboxes, radio buttons, switches, a slider, a progress
+bar...) so you can try the animations right where you configure them.
+
+:::note
+The preview shows the **saved** settings. After changing an option, press **Apply** to see its effect in the preview.
+:::
+
+---
+
+## Troubleshooting
+
+- **An animation doesn't play**: check that its option is enabled and that you have applied the settings.
+- **The animations feel too slow or too fast**: adjust the **Animation duration** slider.
+- **The options are disabled**: Animations require a premium license, see [License Info](/docs/configuration/license-info/).

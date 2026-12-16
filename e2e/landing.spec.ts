@@ -14,7 +14,7 @@ test.describe('Landing page', () => {
     );
     await expect(page.getByRole('link', { name: 'Download' })).toHaveCount(0);
     await expect(page.getByRole('heading', { name: 'Available Themes' })).toBeVisible();
-    await expect(page.locator('.mt-chooser [data-mt-theme]')).toHaveCount(32);
+    await expect(page.locator('.mt-chooser [data-mt-theme]')).toHaveCount(34);
     await expect(page.locator('.mt-features li')).toHaveCount(6);
     await expect(page.getByRole('heading', { name: 'Other Editions' })).toHaveCount(0);
     await expect(page.locator('.mt-sponsors')).toHaveCount(0);

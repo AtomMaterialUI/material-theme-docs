@@ -1,4 +1,4 @@
-// Single source of truth for the 32 Material themes: src/data/themes.yml (read at build time).
+// Single source of truth for the 34 Material themes: src/data/themes.yml (read at build time).
 import { readData } from './load';
 
 export interface Theme {
