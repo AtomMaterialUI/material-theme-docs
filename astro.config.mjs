@@ -56,6 +56,11 @@ export default defineConfig({
         './src/components/content/Figure.astro',
         './src/components/content/Gallery.astro',
         './src/components/content/PaletteColors.astro',
+        './src/components/content/PremiumCrown.astro',
+        './src/components/content/SettingCheckbox.astro',
+        './src/components/content/SettingColor.astro',
+        './src/components/content/SettingDropdown.astro',
+        './src/components/content/SettingsReference.astro',
         './src/components/content/ThemeCard.astro',
         './src/components/content/ThemeCards.astro',
         './src/components/content/ThemeColors.astro',
@@ -233,6 +238,7 @@ export default defineConfig({
             { label: 'Color Palette', slug: 'docs/reference/color-palette' },
             { label: 'Wizard', slug: 'docs/reference/wizard' },
             { label: 'Chrome Themes', slug: 'docs/reference/chrome-themes' },
+            { label: 'Settings XML', slug: 'docs/reference/settings-xml' },
           ],
         },
         { label: 'Analytics', slug: 'docs/analytics' },
@@ -279,11 +285,7 @@ export default defineConfig({
         Hero: './src/components/overrides/Hero.astro',
       },
       expressiveCode: {
-        themes: /** @type {any} */ ([
-          'github-dark',
-          'github-light',
-          ...Object.keys(CODE_THEMES),
-        ]),
+        themes: /** @type {any} */ (['github-dark', 'github-light', ...Object.keys(CODE_THEMES)]),
         themeCssSelector: (theme) =>
           CODE_THEMES[theme.name]
             ? `[data-material-theme='${CODE_THEMES[theme.name]}']`
@@ -293,8 +295,7 @@ export default defineConfig({
           borderColor: 'var(--sl-color-hairline-light)',
           frames: {
             editorTabBarBackground: 'var(--sl-color-bg-nav)',
-            editorActiveTabBackground:
-              'var(--mt-code-bg, var(--sl-color-gray-6))',
+            editorActiveTabBackground: 'var(--mt-code-bg, var(--sl-color-gray-6))',
             editorActiveTabIndicatorTopColor: 'var(--sl-color-accent)',
             terminalTitlebarBackground: 'var(--sl-color-bg-nav)',
             terminalBackground: 'var(--mt-code-bg, var(--sl-color-gray-6))',

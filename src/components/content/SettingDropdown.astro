@@ -1,0 +1,34 @@
+---
+// A static mock of a settings dropdown showing the selected value. Usage: <SettingDropdown value="Top Left" />
+interface Props {
+  value: string;
+}
+
+const { value } = Astro.props;
+---
+
+<span class="setting-dropdown">{value}</span>
+
+<style>
+  .setting-dropdown {
+    display: inline-block;
+    padding: 0.1rem 1.6rem 0.1rem 0.6rem;
+    border: 1px solid var(--sl-color-gray-4);
+    border-radius: 0.3rem;
+    background: var(--sl-color-gray-6);
+    position: relative;
+    font-size: var(--sl-text-sm);
+  }
+
+  .setting-dropdown::after {
+    content: '';
+    position: absolute;
+    right: 0.55rem;
+    top: 50%;
+    width: 0.35rem;
+    height: 0.35rem;
+    border: solid var(--sl-color-gray-2);
+    border-width: 0 2px 2px 0;
+    transform: translateY(-70%) rotate(45deg);
+  }
+</style>

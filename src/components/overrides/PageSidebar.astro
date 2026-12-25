@@ -2,8 +2,30 @@
 // Keeps Starlight's table of contents, then adds the Carbon slot below the floating TOC card (desktop only).
 import Default from '@astrojs/starlight/components/PageSidebar.astro';
 import CarbonAds from '../ads/CarbonAds.astro';
+import { loadSettingsReference } from '../../data/settings';
 
-const { toc } = Astro.locals.starlightRoute;
+const { toc, id } = Astro.locals.starlightRoute;
+
+// The settings reference renders its headings from a component, so add them to the outline here.
+if (toc && id === 'docs/reference/settings-xml') {
+  const reference = loadSettingsReference();
+
+  toc.items.push(
+    ...reference.files.map((file) => ({
+      depth: 2,
+      slug: `file-${file.id}`,
+      text: file.name,
+      children: reference.sections
+        .filter((section) => section.file === file.id)
+        .map((section) => ({
+          depth: 3,
+          slug: section.id.toLowerCase(),
+          text: section.title,
+          children: [],
+        })),
+    })),
+  );
+}
 ---
 
 <Default />

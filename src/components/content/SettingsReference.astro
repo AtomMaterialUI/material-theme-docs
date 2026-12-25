@@ -1,7 +1,15 @@
 ---
 import fs from 'node:fs';
 import path from 'node:path';
-import { loadSettingsReference } from '../../data/settings';
+import { loadSettingsReference, type SettingProperty } from '../../data/settings';
+import PremiumCrown from './PremiumCrown.astro';
+import SettingCheckbox from './SettingCheckbox.astro';
+import SettingColor from './SettingColor.astro';
+import SettingDropdown from './SettingDropdown.astro';
+import { settingsPageUrl } from '../../data/settings/pages';
+
+const isColor = (property: SettingProperty) =>
+  property.type === 'string' && /^[0-9a-f]{6}$/i.test(property.default);
 
 const reference = loadSettingsReference();
 const sectionsByFile = reference.files.map((file) => ({
@@ -44,10 +52,13 @@ const sectionsByFile = reference.files.map((file) => ({
       <h2 id={`file-${file.id}`}>
         <code>{file.name}</code>
       </h2>
+
       <p>Stored in the {file.location}.</p>
+
       <details>
         <summary>Full default XML</summary>
         <pre><code>{xml}</code></pre>
+
         <a
           href={file.xml}
           download
@@ -63,7 +74,17 @@ const sectionsByFile = reference.files.map((file) => ({
         >
           <h3 id={section.id.toLowerCase()}>
             {section.title}
+
+            {settingsPageUrl(section.id) && (
+              <a
+                class="page-link"
+                href={settingsPageUrl(section.id)}
+              >
+                Settings page →
+              </a>
+            )}
           </h3>
+
           <table>
             <thead>
               <tr>
@@ -73,19 +94,32 @@ const sectionsByFile = reference.files.map((file) => ({
                 <th>Description</th>
               </tr>
             </thead>
+
             <tbody>
               {section.properties.map((property) => (
                 <tr data-settings-row>
                   <td>
                     <code>{property.name}</code>
-                    {property.premium && <span class="premium">Premium</span>}
+                    {property.premium && <PremiumCrown />}
                   </td>
-                  <td>{property.type}</td>
-                  <td>
-                    <code>{property.default}</code>
+
+                  <td class="nowrap">{property.type}</td>
+
+                  <td class="nowrap">
+                    {property.type === 'boolean' ? (
+                      <SettingCheckbox checked={property.default === 'true'} />
+                    ) : property.type === 'enum' ? (
+                      <SettingDropdown value={property.default} />
+                    ) : isColor(property) ? (
+                      <SettingColor hex={property.default} />
+                    ) : (
+                      <code>{property.default}</code>
+                    )}
                   </td>
+
                   <td>
                     {property.description}
+
                     {property.values && (
                       <div class="values">
                         Allowed values:{' '}
@@ -158,15 +192,23 @@ const sectionsByFile = reference.files.map((file) => ({
     vertical-align: top;
     padding: 0.4rem 0.6rem;
     border-bottom: 1px solid var(--sl-color-hairline-light);
+    overflow-wrap: anywhere;
   }
 
-  .premium {
-    margin-left: 0.4rem;
-    padding: 0 0.35rem;
-    border-radius: 0.25rem;
-    font-size: 0.7rem;
-    background: var(--sl-color-accent-low);
-    color: var(--sl-color-accent-high);
+  .nowrap {
+    white-space: nowrap;
+  }
+
+  .page-link {
+    margin-left: 0.75rem;
+    font-size: var(--sl-text-sm);
+    font-weight: normal;
+  }
+
+  .setting-section {
+    padding-top: 1.5rem;
+    margin-top: 1.5rem;
+    border-top: 2px solid var(--sl-color-hairline);
   }
 
   .values code {

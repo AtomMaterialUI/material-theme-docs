@@ -1,0 +1,31 @@
+---
+// A gold crown marking a premium feature. Usage: <PremiumCrown />
+interface Props {
+  title?: string;
+}
+
+const { title = 'Premium' } = Astro.props;
+---
+
+<svg
+  class="premium-crown"
+  viewBox="0 0 24 24"
+  width="16"
+  height="16"
+  role="img"
+  aria-label={title}
+>
+  <title>{title}</title>
+  <path
+    fill="currentColor"
+    d="M5 16 3 6l5.5 4L12 4l3.5 6L21 6l-2 10H5Zm0 2h14v2H5v-2Z"
+  />
+</svg>
+
+<style>
+  .premium-crown {
+    margin-left: 0.4rem;
+    vertical-align: -0.2em;
+    color: #f5b301;
+  }
+</style>

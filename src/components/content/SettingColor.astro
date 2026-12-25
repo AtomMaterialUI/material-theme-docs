@@ -1,0 +1,32 @@
+---
+// A static mock of a settings color picker: a swatch and its hex code. Usage: <SettingColor hex="80cbc4" />
+interface Props {
+  hex: string;
+}
+
+const { hex } = Astro.props;
+const color = hex.replace(/^#/, '');
+---
+
+<span class="setting-color">
+  <span
+    class="swatch"
+    style={`background: #${color}`}
+  />
+  <code>{color}</code>
+</span>
+
+<style>
+  .setting-color {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+  }
+
+  .swatch {
+    width: 1.1rem;
+    height: 1.1rem;
+    border: 1px solid var(--sl-color-gray-3);
+    border-radius: 0.25rem;
+  }
+</style>
