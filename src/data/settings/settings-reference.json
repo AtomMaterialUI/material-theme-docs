@@ -631,6 +631,193 @@
     },
     {
       "file": "main",
+      "id": "main-customThemeState",
+      "title": "Custom Theme",
+      "properties": [
+        {
+          "default": "009688",
+          "premium": "CUSTOM_THEME",
+          "name": "accentColorHex",
+          "description": "The accent color.",
+          "type": "string"
+        },
+        {
+          "default": "314549",
+          "premium": "CUSTOM_THEME",
+          "name": "activeColorHex",
+          "description": "The background color of the selected table cells, the selected text in text fields and the active buttons.",
+          "type": "string"
+        },
+        {
+          "default": "263238",
+          "premium": "CUSTOM_THEME",
+          "name": "backgroundColorHex",
+          "description": "The background color of most panels.",
+          "type": "string"
+        },
+        {
+          "default": "2A373E",
+          "premium": "CUSTOM_THEME",
+          "name": "borderColorHex",
+          "description": "The color of the separators and borders.",
+          "type": "string"
+        },
+        {
+          "default": "2E3C43",
+          "premium": "CUSTOM_THEME",
+          "name": "buttonColorHex",
+          "description": "The color of the buttons and dropdowns.",
+          "type": "string"
+        },
+        {
+          "default": "Material Oceanic",
+          "premium": "CUSTOM_THEME",
+          "name": "colorScheme",
+          "description": "The color scheme used with the theme.",
+          "type": "string"
+        },
+        {
+          "default": "1E272C",
+          "premium": "CUSTOM_THEME",
+          "name": "contrastColorHex",
+          "description": "The color of the components in contrast mode.",
+          "type": "string"
+        },
+        {
+          "default": "415967",
+          "premium": "CUSTOM_THEME",
+          "name": "disabledColorHex",
+          "description": "The color of the disabled menus, text fields, buttons and checkboxes.",
+          "type": "string"
+        },
+        {
+          "default": "2E3C43",
+          "premium": "CUSTOM_THEME",
+          "name": "excludedColorHex",
+          "description": "The color of the excluded files.",
+          "type": "string"
+        },
+        {
+          "default": "B0BEC5",
+          "premium": "CUSTOM_THEME",
+          "name": "foregroundColorHex",
+          "description": "The foreground color of most panels.",
+          "type": "string"
+        },
+        {
+          "default": "",
+          "name": "functionColorHex",
+          "description": "The color of the function syntax. Empty when the theme does not set it.",
+          "type": "string"
+        },
+        {
+          "default": "425B67",
+          "premium": "CUSTOM_THEME",
+          "name": "highlightColorHex",
+          "description": "The color of the text field, dropdown and checkbox borders, and of the progress bars.",
+          "type": "string"
+        },
+        {
+          "default": "",
+          "name": "keywordColorHex",
+          "description": "The color of the keyword syntax. Empty when the theme does not set it.",
+          "type": "string"
+        },
+        {
+          "default": "323232",
+          "premium": "CUSTOM_THEME",
+          "name": "notificationColorHex",
+          "description": "The color of the toast notifications.",
+          "type": "string"
+        },
+        {
+          "default": "",
+          "name": "numberColorHex",
+          "description": "The color of the number syntax. Empty when the theme does not set it.",
+          "type": "string"
+        },
+        {
+          "default": "",
+          "name": "operatorColorHex",
+          "description": "The color of the operator syntax. Empty when the theme does not set it.",
+          "type": "string"
+        },
+        {
+          "default": "",
+          "name": "propertyColorHex",
+          "description": "The color of the property syntax. Empty when the theme does not set it.",
+          "type": "string"
+        },
+        {
+          "default": "ffcb6b",
+          "premium": "CUSTOM_THEME",
+          "name": "secondAccentColorHex",
+          "description": "The second accent color.",
+          "type": "string"
+        },
+        {
+          "default": "32424A",
+          "premium": "CUSTOM_THEME",
+          "name": "secondBackgroundColorHex",
+          "description": "The secondary background color, slightly brighter, of some components.",
+          "type": "string"
+        },
+        {
+          "default": "546E7A",
+          "premium": "CUSTOM_THEME",
+          "name": "selectionBackgroundColorHex",
+          "description": "The selection background color of lists, menus and text boxes.",
+          "type": "string"
+        },
+        {
+          "default": "FFFFFF",
+          "premium": "CUSTOM_THEME",
+          "name": "selectionForegroundColorHex",
+          "description": "The selection foreground color of lists, menus, buttons and text boxes.",
+          "type": "string"
+        },
+        {
+          "default": "",
+          "name": "selfColorHex",
+          "description": "The color of the this/self syntax. Empty when the theme does not set it.",
+          "type": "string"
+        },
+        {
+          "default": "",
+          "name": "stringColorHex",
+          "description": "The color of the string syntax. Empty when the theme does not set it.",
+          "type": "string"
+        },
+        {
+          "default": "",
+          "name": "tagColorHex",
+          "description": "The color of the tag syntax. Empty when the theme does not set it.",
+          "type": "string"
+        },
+        {
+          "default": "607D8B",
+          "premium": "CUSTOM_THEME",
+          "name": "textColorHex",
+          "description": "The color of the secondary text, such as menu shortcuts, button labels and tree items.",
+          "type": "string"
+        },
+        {
+          "default": "546E7A50",
+          "premium": "CUSTOM_THEME",
+          "name": "treeColorHex",
+          "description": "The color of the selected rows in trees.",
+          "type": "string"
+        },
+        {
+          "default": "",
+          "name": "typeColorHex",
+          "description": "The color of the type syntax. Empty when the theme does not set it.",
+          "type": "string"
+        }
+      ]
+    },
+    {
+      "file": "main",
       "id": "main-favoriteThemesState",
       "title": "Favorite Themes",
       "properties": [
@@ -795,10 +982,10 @@
           "type": "boolean"
         },
         {
-          "default": "011111",
+          "default": "",
           "premium": "PROJECT_FRAME",
           "name": "fontColor",
-          "description": "The font color of the file header text.",
+          "description": "The font color of the file header text. Defaults to the IDE theme's selected label color.",
           "type": "string"
         },
         {
@@ -1083,6 +1270,193 @@
           "name": "typeScriptEnabled",
           "description": "Whether to enable the syntax highlighting additions for TypeScript.",
           "type": "boolean"
+        }
+      ]
+    },
+    {
+      "file": "main",
+      "id": "main-lightCustomThemeState",
+      "title": "Light Custom Theme",
+      "properties": [
+        {
+          "default": "00BCD4",
+          "premium": "CUSTOM_THEME",
+          "name": "accentColorHex",
+          "description": "The accent color.",
+          "type": "string"
+        },
+        {
+          "default": "D2D4D5",
+          "premium": "CUSTOM_THEME",
+          "name": "activeColorHex",
+          "description": "The background color of the selected table cells, the selected text in text fields and the active buttons.",
+          "type": "string"
+        },
+        {
+          "default": "FAFAFA",
+          "premium": "CUSTOM_THEME",
+          "name": "backgroundColorHex",
+          "description": "The background color of most panels.",
+          "type": "string"
+        },
+        {
+          "default": "d3e1e8",
+          "premium": "CUSTOM_THEME",
+          "name": "borderColorHex",
+          "description": "The color of the separators and borders.",
+          "type": "string"
+        },
+        {
+          "default": "F3F4F5",
+          "premium": "CUSTOM_THEME",
+          "name": "buttonColorHex",
+          "description": "The color of the buttons and dropdowns.",
+          "type": "string"
+        },
+        {
+          "default": "Material Lighter",
+          "premium": "CUSTOM_THEME",
+          "name": "colorScheme",
+          "description": "The color scheme used with the theme.",
+          "type": "string"
+        },
+        {
+          "default": "F4F4F4",
+          "premium": "CUSTOM_THEME",
+          "name": "contrastColorHex",
+          "description": "The color of the components in contrast mode.",
+          "type": "string"
+        },
+        {
+          "default": "D2D4D5",
+          "premium": "CUSTOM_THEME",
+          "name": "disabledColorHex",
+          "description": "The color of the disabled menus, text fields, buttons and checkboxes.",
+          "type": "string"
+        },
+        {
+          "default": "eae8e8",
+          "premium": "CUSTOM_THEME",
+          "name": "excludedColorHex",
+          "description": "The color of the excluded files.",
+          "type": "string"
+        },
+        {
+          "default": "546E7A",
+          "premium": "CUSTOM_THEME",
+          "name": "foregroundColorHex",
+          "description": "The foreground color of most panels.",
+          "type": "string"
+        },
+        {
+          "default": "",
+          "name": "functionColorHex",
+          "description": "The color of the function syntax. Empty when the theme does not set it.",
+          "type": "string"
+        },
+        {
+          "default": "D2D4D5",
+          "premium": "CUSTOM_THEME",
+          "name": "highlightColorHex",
+          "description": "The color of the text field, dropdown and checkbox borders, and of the progress bars.",
+          "type": "string"
+        },
+        {
+          "default": "",
+          "name": "keywordColorHex",
+          "description": "The color of the keyword syntax. Empty when the theme does not set it.",
+          "type": "string"
+        },
+        {
+          "default": "b0bec5",
+          "premium": "CUSTOM_THEME",
+          "name": "notificationColorHex",
+          "description": "The color of the toast notifications.",
+          "type": "string"
+        },
+        {
+          "default": "",
+          "name": "numberColorHex",
+          "description": "The color of the number syntax. Empty when the theme does not set it.",
+          "type": "string"
+        },
+        {
+          "default": "",
+          "name": "operatorColorHex",
+          "description": "The color of the operator syntax. Empty when the theme does not set it.",
+          "type": "string"
+        },
+        {
+          "default": "",
+          "name": "propertyColorHex",
+          "description": "The color of the property syntax. Empty when the theme does not set it.",
+          "type": "string"
+        },
+        {
+          "default": "ffcb6b",
+          "premium": "CUSTOM_THEME",
+          "name": "secondAccentColorHex",
+          "description": "The second accent color.",
+          "type": "string"
+        },
+        {
+          "default": "eae8e8",
+          "premium": "CUSTOM_THEME",
+          "name": "secondBackgroundColorHex",
+          "description": "The secondary background color, slightly brighter, of some components.",
+          "type": "string"
+        },
+        {
+          "default": "546E7A",
+          "premium": "CUSTOM_THEME",
+          "name": "selectionBackgroundColorHex",
+          "description": "The selection background color of lists, menus and text boxes.",
+          "type": "string"
+        },
+        {
+          "default": "FFFFFF",
+          "premium": "CUSTOM_THEME",
+          "name": "selectionForegroundColorHex",
+          "description": "The selection foreground color of lists, menus, buttons and text boxes.",
+          "type": "string"
+        },
+        {
+          "default": "",
+          "name": "selfColorHex",
+          "description": "The color of the this/self syntax. Empty when the theme does not set it.",
+          "type": "string"
+        },
+        {
+          "default": "",
+          "name": "stringColorHex",
+          "description": "The color of the string syntax. Empty when the theme does not set it.",
+          "type": "string"
+        },
+        {
+          "default": "",
+          "name": "tagColorHex",
+          "description": "The color of the tag syntax. Empty when the theme does not set it.",
+          "type": "string"
+        },
+        {
+          "default": "94A7B0",
+          "premium": "CUSTOM_THEME",
+          "name": "textColorHex",
+          "description": "The color of the secondary text, such as menu shortcuts, button labels and tree items.",
+          "type": "string"
+        },
+        {
+          "default": "546E7A",
+          "premium": "CUSTOM_THEME",
+          "name": "treeColorHex",
+          "description": "The color of the selected rows in trees.",
+          "type": "string"
+        },
+        {
+          "default": "",
+          "name": "typeColorHex",
+          "description": "The color of the type syntax. Empty when the theme does not set it.",
+          "type": "string"
         }
       ]
     },
@@ -2093,10 +2467,10 @@
           "type": "boolean"
         },
         {
-          "default": "011111",
+          "default": "",
           "premium": "PROJECT_FRAME",
           "name": "fontColor",
-          "description": "Font color.",
+          "description": "Font color. Defaults to the IDE theme's selected label color.",
           "type": "string"
         },
         {

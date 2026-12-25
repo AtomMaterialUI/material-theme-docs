@@ -128,23 +128,23 @@
         <option name="disabledColorHex" value="415967" />
         <option name="excludedColorHex" value="2E3C43" />
         <option name="foregroundColorHex" value="B0BEC5" />
-        <option name="functionColorHex" />
+        <option name="functionColorHex" value="" />
         <option name="highlightColorHex" value="425B67" />
-        <option name="keywordColorHex" />
+        <option name="keywordColorHex" value="" />
         <option name="notificationColorHex" value="323232" />
-        <option name="numberColorHex" />
-        <option name="operatorColorHex" />
-        <option name="propertyColorHex" />
+        <option name="numberColorHex" value="" />
+        <option name="operatorColorHex" value="" />
+        <option name="propertyColorHex" value="" />
         <option name="secondAccentColorHex" value="ffcb6b" />
         <option name="secondBackgroundColorHex" value="32424A" />
         <option name="selectionBackgroundColorHex" value="546E7A" />
         <option name="selectionForegroundColorHex" value="FFFFFF" />
-        <option name="selfColorHex" />
-        <option name="stringColorHex" />
-        <option name="tagColorHex" />
+        <option name="selfColorHex" value="" />
+        <option name="stringColorHex" value="" />
+        <option name="tagColorHex" value="" />
         <option name="textColorHex" value="607D8B" />
         <option name="treeColorHex" value="546E7A50" />
-        <option name="typeColorHex" />
+        <option name="typeColorHex" value="" />
       </MTCustomThemeConfigState>
     </option>
     <option name="favoriteThemesState">
@@ -180,7 +180,7 @@
     <option name="fileHeaderState">
       <MTFileHeaderConfigState>
         <option name="enabled" value="false" />
-        <option name="fontColor" value="011111" />
+        <option name="fontColor" value="" />
         <option name="fontSize" value="14" />
         <option name="height" value="40" />
         <option name="inactiveOpacity" value="60" />
@@ -243,34 +243,24 @@
         <option name="disabledColorHex" value="D2D4D5" />
         <option name="excludedColorHex" value="eae8e8" />
         <option name="foregroundColorHex" value="546E7A" />
-        <option name="functionColorHex" />
+        <option name="functionColorHex" value="" />
         <option name="highlightColorHex" value="D2D4D5" />
-        <option name="keywordColorHex" />
+        <option name="keywordColorHex" value="" />
         <option name="notificationColorHex" value="b0bec5" />
-        <option name="numberColorHex" />
-        <option name="operatorColorHex" />
-        <option name="propertyColorHex" />
+        <option name="numberColorHex" value="" />
+        <option name="operatorColorHex" value="" />
+        <option name="propertyColorHex" value="" />
         <option name="secondAccentColorHex" value="ffcb6b" />
         <option name="secondBackgroundColorHex" value="eae8e8" />
         <option name="selectionBackgroundColorHex" value="546E7A" />
         <option name="selectionForegroundColorHex" value="FFFFFF" />
-        <option name="selfColorHex" />
-        <option name="stringColorHex" />
-        <option name="tagColorHex" />
+        <option name="selfColorHex" value="" />
+        <option name="stringColorHex" value="" />
+        <option name="tagColorHex" value="" />
         <option name="textColorHex" value="94A7B0" />
         <option name="treeColorHex" value="546E7A" />
-        <option name="typeColorHex" />
+        <option name="typeColorHex" value="" />
       </MTLightCustomThemeConfigState>
-    </option>
-    <option name="metadata">
-      <MTMetadataState>
-        <option name="allowDataCollection" value="false" />
-        <option name="applicationFrameMigrated" value="false" />
-        <option name="pristineConfig" value="true" />
-        <option name="userId" value="-789c1f76:1a2ae21849a:-8000" />
-        <option name="version" value="" />
-        <option name="wizardShown" value="false" />
-      </MTMetadataState>
     </option>
     <option name="otherTweaksState">
       <MTOtherTweaksConfigState>

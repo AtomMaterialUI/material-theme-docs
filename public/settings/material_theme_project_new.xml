@@ -24,7 +24,7 @@
     <option name="fileHeaderState">
       <MTProjectFileHeaderConfigState>
         <option name="enabled" value="false" />
-        <option name="fontColor" value="011111" />
+        <option name="fontColor" value="" />
         <option name="fontSize" value="14" />
         <option name="height" value="40" />
         <option name="inactiveOpacity" value="60" />
@@ -38,14 +38,6 @@
         <option name="useCustomPattern" value="false" />
         <option name="useTint" value="true" />
       </MTProjectFileHeaderConfigState>
-    </option>
-    <option name="metadata">
-      <MTProjectMetadataState>
-        <option name="applicationFrameMigrated" value="false" />
-        <option name="pristineConfig" value="true" />
-        <option name="userId" value="-789c1f76:1a2ae21849a:-7fff" />
-        <option name="version" value="" />
-      </MTProjectMetadataState>
     </option>
     <option name="tabsState">
       <MTProjectTabsConfigState>
