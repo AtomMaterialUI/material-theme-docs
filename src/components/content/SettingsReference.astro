@@ -1,0 +1,184 @@
+---
+import fs from 'node:fs';
+import path from 'node:path';
+import { loadSettingsReference } from '../../data/settings';
+
+const reference = loadSettingsReference();
+const sectionsByFile = reference.files.map((file) => ({
+  file,
+  sections: reference.sections.filter((section) => section.file === file.id),
+  xml: fs.readFileSync(
+    path.resolve(process.cwd(), 'public', file.xml.replace(/^\//, '')),
+    'utf8',
+  ),
+}));
+---
+
+<div
+  class="mt-settings not-content"
+  data-settings-reference
+>
+  <p class="version">
+    Generated from plugin version <strong>{reference.pluginVersion}</strong>.
+  </p>
+
+  <input
+    type="search"
+    class="filter"
+    placeholder="Filter properties by name or description…"
+    aria-label="Filter properties"
+    data-settings-filter
+  />
+
+  <nav
+    class="jump"
+    aria-label="Sections"
+  >
+    {reference.sections.map((section) => (
+      <a href={`#${section.id.toLowerCase()}`}>{section.title}</a>
+    ))}
+  </nav>
+
+  {sectionsByFile.map(({ file, sections, xml }) => (
+    <section class="file">
+      <h2 id={`file-${file.id}`}>
+        <code>{file.name}</code>
+      </h2>
+      <p>Stored in the {file.location}.</p>
+      <details>
+        <summary>Full default XML</summary>
+        <pre><code>{xml}</code></pre>
+        <a
+          href={file.xml}
+          download
+        >
+          Download {file.name}
+        </a>
+      </details>
+
+      {sections.map((section) => (
+        <section
+          class="setting-section"
+          data-settings-section
+        >
+          <h3 id={section.id.toLowerCase()}>
+            {section.title}
+          </h3>
+          <table>
+            <thead>
+              <tr>
+                <th>Property</th>
+                <th>Type</th>
+                <th>Default</th>
+                <th>Description</th>
+              </tr>
+            </thead>
+            <tbody>
+              {section.properties.map((property) => (
+                <tr data-settings-row>
+                  <td>
+                    <code>{property.name}</code>
+                    {property.premium && <span class="premium">Premium</span>}
+                  </td>
+                  <td>{property.type}</td>
+                  <td>
+                    <code>{property.default}</code>
+                  </td>
+                  <td>
+                    {property.description}
+                    {property.values && (
+                      <div class="values">
+                        Allowed values:{' '}
+                        {property.values.map((value) => (
+                          <code>{value}</code>
+                        ))}
+                      </div>
+                    )}
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </section>
+      ))}
+    </section>
+  ))}
+</div>
+
+<script>
+  const root = document.querySelector<HTMLElement>('[data-settings-reference]');
+  const input = root?.querySelector<HTMLInputElement>('[data-settings-filter]');
+
+  input?.addEventListener('input', () => {
+    const query = input.value.trim().toLowerCase();
+
+    root
+      ?.querySelectorAll<HTMLElement>('[data-settings-row]')
+      .forEach((row) => {
+        row.hidden =
+          query !== '' && !row.textContent?.toLowerCase().includes(query);
+      });
+    root
+      ?.querySelectorAll<HTMLElement>('[data-settings-section]')
+      .forEach((section) => {
+        section.hidden = !section.querySelector(
+          '[data-settings-row]:not([hidden])',
+        );
+      });
+  });
+</script>
+
+<style>
+  .filter {
+    width: 100%;
+    padding: 0.5rem 0.75rem;
+    margin: 0.5rem 0 1rem;
+    border: 1px solid var(--sl-color-hairline-light);
+    border-radius: 0.375rem;
+    background: var(--sl-color-gray-6);
+    color: var(--sl-color-white);
+  }
+
+  .jump {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 1rem;
+    margin-bottom: 1.5rem;
+  }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 0.5rem 0 1.5rem;
+  }
+
+  th,
+  td {
+    text-align: left;
+    vertical-align: top;
+    padding: 0.4rem 0.6rem;
+    border-bottom: 1px solid var(--sl-color-hairline-light);
+  }
+
+  .premium {
+    margin-left: 0.4rem;
+    padding: 0 0.35rem;
+    border-radius: 0.25rem;
+    font-size: 0.7rem;
+    background: var(--sl-color-accent-low);
+    color: var(--sl-color-accent-high);
+  }
+
+  .values code {
+    margin-right: 0.3rem;
+  }
+
+  details pre {
+    max-height: 24rem;
+    overflow: auto;
+  }
+
+  [hidden] {
+    display: none;
+  }
+</style>

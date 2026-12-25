@@ -22,7 +22,6 @@ export interface SettingsSection {
   id: string;
   title: string;
   file: string;
-  component: string;
   properties: SettingProperty[];
 }
 

@@ -16,7 +16,6 @@
   ],
   "sections": [
     {
-      "component": "MaterialThemeNewConfig > accentModeState > MTAccentModeConfigState",
       "file": "main",
       "id": "main-accentModeState",
       "title": "Accent Mode",
@@ -94,7 +93,6 @@
       ]
     },
     {
-      "component": "MaterialThemeNewConfig > accentState > MTAccentConfigState",
       "file": "main",
       "id": "main-accentState",
       "title": "Accent",
@@ -114,7 +112,6 @@
       ]
     },
     {
-      "component": "MaterialThemeNewConfig > aiModelState > MTAiModelConfigState",
       "file": "main",
       "id": "main-aiModelState",
       "title": "Ai Model",
@@ -162,7 +159,6 @@
       ]
     },
     {
-      "component": "MaterialThemeNewConfig > animationsState > MTAnimationsConfigState",
       "file": "main",
       "id": "main-animationsState",
       "title": "Animations",
@@ -274,7 +270,6 @@
       ]
     },
     {
-      "component": "MaterialThemeNewConfig > applicationFrameState > MTApplicationFrameConfigState",
       "file": "main",
       "id": "main-applicationFrameState",
       "title": "Application Frame",
@@ -413,7 +408,6 @@
       ]
     },
     {
-      "component": "MaterialThemeNewConfig > colorOverridesState > MTColorOverridesConfigState",
       "file": "main",
       "id": "main-colorOverridesState",
       "title": "Color Overrides",
@@ -427,7 +421,6 @@
       ]
     },
     {
-      "component": "MaterialThemeNewConfig > colorSchemeState > MTColorSchemeConfigState",
       "file": "main",
       "id": "main-colorSchemeState",
       "title": "Color Scheme",
@@ -513,7 +506,6 @@
       ]
     },
     {
-      "component": "MaterialThemeNewConfig > compactState > MTCompactConfigState",
       "file": "main",
       "id": "main-compactState",
       "title": "Compact",
@@ -611,7 +603,6 @@
       ]
     },
     {
-      "component": "MaterialThemeNewConfig > contrastState > MTContrastConfigState",
       "file": "main",
       "id": "main-contrastState",
       "title": "Contrast",
@@ -639,7 +630,6 @@
       ]
     },
     {
-      "component": "MaterialThemeNewConfig > favoriteThemesState > MTFavoriteThemesConfigState",
       "file": "main",
       "id": "main-favoriteThemesState",
       "title": "Favorite Themes",
@@ -684,7 +674,6 @@
       ]
     },
     {
-      "component": "MaterialThemeNewConfig > featuresState > MTFeaturesConfigState",
       "file": "main",
       "id": "main-featuresState",
       "title": "Features",
@@ -794,7 +783,6 @@
       ]
     },
     {
-      "component": "MaterialThemeNewConfig > fileHeaderState > MTFileHeaderConfigState",
       "file": "main",
       "id": "main-fileHeaderState",
       "title": "File Header",
@@ -903,7 +891,6 @@
       ]
     },
     {
-      "component": "MaterialThemeNewConfig > islandsState > MTIslandsConfigState",
       "file": "main",
       "id": "main-islandsState",
       "title": "Islands",
@@ -995,7 +982,6 @@
       ]
     },
     {
-      "component": "MaterialThemeNewConfig > languageAdditionsState > MTLanguageAdditionsConfigState",
       "file": "main",
       "id": "main-languageAdditionsState",
       "title": "Language Additions",
@@ -1101,7 +1087,6 @@
       ]
     },
     {
-      "component": "MaterialThemeNewConfig > otherTweaksState > MTOtherTweaksConfigState",
       "file": "main",
       "id": "main-otherTweaksState",
       "title": "Other Tweaks",
@@ -1121,7 +1106,6 @@
       ]
     },
     {
-      "component": "MaterialThemeNewConfig > peekState > MTPeekConfigState",
       "file": "main",
       "id": "main-peekState",
       "title": "Peek",
@@ -1213,7 +1197,6 @@
       ]
     },
     {
-      "component": "MaterialThemeNewConfig > projectTreeState > MTProjectTreeConfigState",
       "file": "main",
       "id": "main-projectTreeState",
       "title": "Project Tree",
@@ -1326,7 +1309,6 @@
       ]
     },
     {
-      "component": "MaterialThemeNewConfig > regionsState > MTRegionsConfigState",
       "file": "main",
       "id": "main-regionsState",
       "title": "Regions",
@@ -1420,7 +1402,6 @@
       ]
     },
     {
-      "component": "MaterialThemeNewConfig > splashState > MTSplashConfigState",
       "file": "main",
       "id": "main-splashState",
       "title": "Splash",
@@ -1530,7 +1511,6 @@
       ]
     },
     {
-      "component": "MaterialThemeNewConfig > tabsState > MTTabsConfigState",
       "file": "main",
       "id": "main-tabsState",
       "title": "Tabs",
@@ -1706,7 +1686,6 @@
       ]
     },
     {
-      "component": "MaterialThemeNewConfig > themeIgnoresState > MTThemeIgnoresConfigState",
       "file": "main",
       "id": "main-themeIgnoresState",
       "title": "Theme Ignores",
@@ -1720,7 +1699,6 @@
       ]
     },
     {
-      "component": "MaterialThemeNewConfig > themeState > MTThemeConfigState",
       "file": "main",
       "id": "main-themeState",
       "title": "Theme",
@@ -1735,7 +1713,6 @@
       ]
     },
     {
-      "component": "MaterialThemeNewConfig > titleBarState > MTTitleBarConfigState",
       "file": "main",
       "id": "main-titleBarState",
       "title": "Title Bar",
@@ -1827,7 +1804,6 @@
       ]
     },
     {
-      "component": "MaterialThemeNewConfig > uiComponentsState > MTUiComponentsConfigState",
       "file": "main",
       "id": "main-uiComponentsState",
       "title": "Ui Components",
@@ -1953,7 +1929,6 @@
       ]
     },
     {
-      "component": "MaterialThemeProjectNewConfig > applicationFrameState > MTProjectApplicationFrameConfigState",
       "file": "project",
       "id": "project-applicationFrameState",
       "title": "Project Application Frame",
@@ -2106,7 +2081,6 @@
       ]
     },
     {
-      "component": "MaterialThemeProjectNewConfig > fileHeaderState > MTProjectFileHeaderConfigState",
       "file": "project",
       "id": "project-fileHeaderState",
       "title": "Project File Header",
@@ -2215,7 +2189,6 @@
       ]
     },
     {
-      "component": "MaterialThemeProjectNewConfig > tabsState > MTProjectTabsConfigState",
       "file": "project",
       "id": "project-tabsState",
       "title": "Project Tabs",
@@ -2325,7 +2298,6 @@
       ]
     },
     {
-      "component": "MaterialThemeProjectNewConfig > titleBarState > MTProjectTitleBarConfigState",
       "file": "project",
       "id": "project-titleBarState",
       "title": "Project Title Bar",

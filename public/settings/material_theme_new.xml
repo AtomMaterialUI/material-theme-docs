@@ -1,0 +1,423 @@
+<application>
+  <component name="MaterialThemeNewConfig">
+    <option name="accentModeState">
+      <MTAccentModeConfigState>
+        <option name="accentMode" value="false" />
+        <option name="allowColorSchemeModifications" value="false" />
+        <option name="buttonsEnabled" value="true" />
+        <option name="listsEnabled" value="true" />
+        <option name="notificationsEnabled" value="true" />
+        <option name="overrideSecondAccentColor" value="false" />
+        <option name="secondAccentColorHex" value="80cbc4" />
+        <option name="tabsEnabled" value="true" />
+        <option name="toolbarsEnabled" value="true" />
+        <option name="treesEnabled" value="true" />
+      </MTAccentModeConfigState>
+    </option>
+    <option name="accentState">
+      <MTAccentConfigState>
+        <option name="accentColorHex" value="80cbc4" />
+        <option name="overrideAccentColor" value="true" />
+      </MTAccentConfigState>
+    </option>
+    <option name="aiModelState">
+      <MTAiModelConfigState>
+        <option name="executablePath" value="" />
+        <option name="model" value="" />
+        <option name="preset" value="CUSTOM" />
+        <option name="url" value="" />
+      </MTAiModelConfigState>
+    </option>
+    <option name="animationsState">
+      <MTAnimationsConfigState>
+        <option name="actionButtonAnimation" value="true" />
+        <option name="animationDuration" value="160" />
+        <option name="checkAnimation" value="true" />
+        <option name="dropdownAnimation" value="true" />
+        <option name="focusAnimation" value="true" />
+        <option name="hoverAnimation" value="true" />
+        <option name="notificationAnimation" value="true" />
+        <option name="popupMenuAnimation" value="true" />
+        <option name="progressAnimation" value="true" />
+        <option name="rippleEffect" value="true" />
+        <option name="rowRippleEffect" value="true" />
+        <option name="sliderAnimation" value="true" />
+        <option name="switchAnimation" value="true" />
+        <option name="tabRippleEffect" value="true" />
+        <option name="treeAnimation" value="true" />
+      </MTAnimationsConfigState>
+    </option>
+    <option name="applicationFrameState">
+      <MTApplicationFrameConfigState>
+        <option name="colorSeed" value="" />
+        <option name="contentWashEnabled" value="false" />
+        <option name="contentWashOpacity" value="45" />
+        <option name="contentWashRadius" value="55" />
+        <option name="frameFill" value="Solid" />
+        <option name="gradientAnchor" value="Top Left" />
+        <option name="gradientAngle" value="0" />
+        <option name="gradientSize" value="50" />
+        <option name="gradientType" value="RADIAL" />
+        <option name="randomizeOnThemeChange" value="false" />
+        <option name="secondaryGradientAnchor" value="None" />
+        <option name="useColoredLeftToolWindow" value="false" />
+        <option name="useColoredRightToolWindow" value="false" />
+        <option name="useColoredStatusBar" value="false" />
+        <option name="useColoredTitleBar" value="true" />
+      </MTApplicationFrameConfigState>
+    </option>
+    <option name="colorOverridesState">
+      <MTColorOverridesConfigState>
+        <option name="colorOverrides">
+          <map />
+        </option>
+      </MTColorOverridesConfigState>
+    </option>
+    <option name="colorSchemeState">
+      <MTColorSchemeConfigState>
+        <option name="autoResetColorScheme" value="false" />
+        <option name="diffColorsOpacity" value="80" />
+        <option name="diffColorsOpacityEnabled" value="false" />
+        <option name="overrideAccentCaret" value="false" />
+        <option name="overrideAccentHyperlinks" value="false" />
+        <option name="overrideAccentIdentifierUnderCaret" value="false" />
+        <option name="overrideAccentMatchedBraceEffect" value="false" />
+        <option name="overrideAccentScrollbars" value="false" />
+        <option name="overrideAccentSearchResultBackground" value="false" />
+        <option name="overrideAccentUnderlineTab" value="false" />
+        <option name="overrideVCSGutterColors" value="false" />
+        <option name="useGlobalFont" value="false" />
+        <option name="useNotificationColorForPopups" value="false" />
+      </MTColorSchemeConfigState>
+    </option>
+    <option name="compactState">
+      <MTCompactConfigState>
+        <option name="compactDropdowns" value="false" />
+        <option name="compactDropdownsSize" value="5" />
+        <option name="compactFields" value="false" />
+        <option name="compactFieldsSize" value="8" />
+        <option name="compactHeaderSize" value="30" />
+        <option name="compactListItems" value="false" />
+        <option name="compactMenus" value="false" />
+        <option name="compactMenusSize" value="10" />
+        <option name="compactStatusBar" value="false" />
+        <option name="compactTables" value="false" />
+        <option name="compactTablesSize" value="8" />
+        <option name="customListItemSize" value="28" />
+        <option name="headerSize" value="40" />
+        <option name="modifyDatabaseTables" value="false" />
+        <option name="statusBarSize" value="26" />
+      </MTCompactConfigState>
+    </option>
+    <option name="contrastState">
+      <MTContrastConfigState>
+        <option name="contrastMode" value="true" />
+        <option name="highContrast" value="false" />
+        <option name="highContrastValue" value="2" />
+      </MTContrastConfigState>
+    </option>
+    <option name="customThemeState">
+      <MTCustomThemeConfigState>
+        <option name="accentColorHex" value="009688" />
+        <option name="activeColorHex" value="314549" />
+        <option name="backgroundColorHex" value="263238" />
+        <option name="borderColorHex" value="2A373E" />
+        <option name="buttonColorHex" value="2E3C43" />
+        <option name="colorScheme" value="Material Oceanic" />
+        <option name="contrastColorHex" value="1E272C" />
+        <option name="disabledColorHex" value="415967" />
+        <option name="excludedColorHex" value="2E3C43" />
+        <option name="foregroundColorHex" value="B0BEC5" />
+        <option name="functionColorHex" />
+        <option name="highlightColorHex" value="425B67" />
+        <option name="keywordColorHex" />
+        <option name="notificationColorHex" value="323232" />
+        <option name="numberColorHex" />
+        <option name="operatorColorHex" />
+        <option name="propertyColorHex" />
+        <option name="secondAccentColorHex" value="ffcb6b" />
+        <option name="secondBackgroundColorHex" value="32424A" />
+        <option name="selectionBackgroundColorHex" value="546E7A" />
+        <option name="selectionForegroundColorHex" value="FFFFFF" />
+        <option name="selfColorHex" />
+        <option name="stringColorHex" />
+        <option name="tagColorHex" />
+        <option name="textColorHex" value="607D8B" />
+        <option name="treeColorHex" value="546E7A50" />
+        <option name="typeColorHex" />
+      </MTCustomThemeConfigState>
+    </option>
+    <option name="favoriteThemesState">
+      <MTFavoriteThemesConfigState>
+        <option name="customInterval" value="30" />
+        <option name="enabled" value="false" />
+        <option name="favoriteThemes">
+          <map />
+        </option>
+        <option name="interval" value="THIRTY_MINUTES" />
+      </MTFavoriteThemesConfigState>
+    </option>
+    <option name="featuresState">
+      <MTFeaturesConfigState>
+        <option name="animatedToolWindows" value="true" />
+        <option name="autoHideStripes" value="false" />
+        <option name="centeredEditor" value="false" />
+        <option name="fabEnabled" value="false" />
+        <option name="fileStatusColorsEnabled" value="true" />
+        <option name="handleHoverDelay" value="200" />
+        <option name="handleWidth" value="8" />
+        <option name="overlayOpacity" value="35" />
+        <option name="reopenLastToolWindow" value="false" />
+        <option name="showMoreOverlays" value="false" />
+        <option name="showOverlays" value="true" />
+        <option name="stripesHandleEnabled" value="false" />
+        <option name="styledDirectories" value="false" />
+        <option name="uiFont" value="Roboto" />
+        <option name="useCustomFont" value="false" />
+        <option name="useMaterialWallpapers" value="true" />
+      </MTFeaturesConfigState>
+    </option>
+    <option name="fileHeaderState">
+      <MTFileHeaderConfigState>
+        <option name="enabled" value="false" />
+        <option name="fontColor" value="011111" />
+        <option name="fontSize" value="14" />
+        <option name="height" value="40" />
+        <option name="inactiveOpacity" value="60" />
+        <option name="leftOffset" value="8" />
+        <option name="pattern" value="{fileIcon} {file}" />
+        <option name="position" value="TOP" />
+        <option name="rightOffset" value="8" />
+        <option name="showIcon" value="true" />
+        <option name="style" value="Island" />
+        <option name="textAlignment" value="LEFT" />
+        <option name="useCustomPattern" value="false" />
+        <option name="useTint" value="true" />
+      </MTFileHeaderConfigState>
+    </option>
+    <option name="islandsState">
+      <MTIslandsConfigState>
+        <option name="arc" value="20" />
+        <option name="backgroundColor" value="#263238" />
+        <option name="bgEnabled" value="false" />
+        <option name="borderColor" value="#2E3C43" />
+        <option name="borderEnabled" value="true" />
+        <option name="contrasted" value="false" />
+        <option name="customBorderEnabled" value="false" />
+        <option name="enabled" value="true" />
+        <option name="innerInsets" value="10" />
+        <option name="outerInsets" value="6" />
+        <option name="overlayOpacity" value="50" />
+        <option name="toolWindowGap" value="4" />
+      </MTIslandsConfigState>
+    </option>
+    <option name="languageAdditionsState">
+      <MTLanguageAdditionsConfigState>
+        <option name="advancedSettingsEnabled" value="false" />
+        <option name="codeAdditionsEnabled" value="true" />
+        <option name="cssEnabled" value="true" />
+        <option name="customEntries">
+          <map />
+        </option>
+        <option name="goEnabled" value="true" />
+        <option name="htmlEnabled" value="true" />
+        <option name="javaEnabled" value="true" />
+        <option name="javaScriptEnabled" value="true" />
+        <option name="kotlinEnabled" value="true" />
+        <option name="phpEnabled" value="true" />
+        <option name="pythonEnabled" value="true" />
+        <option name="rubyEnabled" value="true" />
+        <option name="rustEnabled" value="true" />
+        <option name="typeScriptEnabled" value="true" />
+      </MTLanguageAdditionsConfigState>
+    </option>
+    <option name="lightCustomThemeState">
+      <MTLightCustomThemeConfigState>
+        <option name="accentColorHex" value="00BCD4" />
+        <option name="activeColorHex" value="D2D4D5" />
+        <option name="backgroundColorHex" value="FAFAFA" />
+        <option name="borderColorHex" value="d3e1e8" />
+        <option name="buttonColorHex" value="F3F4F5" />
+        <option name="colorScheme" value="Material Lighter" />
+        <option name="contrastColorHex" value="F4F4F4" />
+        <option name="disabledColorHex" value="D2D4D5" />
+        <option name="excludedColorHex" value="eae8e8" />
+        <option name="foregroundColorHex" value="546E7A" />
+        <option name="functionColorHex" />
+        <option name="highlightColorHex" value="D2D4D5" />
+        <option name="keywordColorHex" />
+        <option name="notificationColorHex" value="b0bec5" />
+        <option name="numberColorHex" />
+        <option name="operatorColorHex" />
+        <option name="propertyColorHex" />
+        <option name="secondAccentColorHex" value="ffcb6b" />
+        <option name="secondBackgroundColorHex" value="eae8e8" />
+        <option name="selectionBackgroundColorHex" value="546E7A" />
+        <option name="selectionForegroundColorHex" value="FFFFFF" />
+        <option name="selfColorHex" />
+        <option name="stringColorHex" />
+        <option name="tagColorHex" />
+        <option name="textColorHex" value="94A7B0" />
+        <option name="treeColorHex" value="546E7A" />
+        <option name="typeColorHex" />
+      </MTLightCustomThemeConfigState>
+    </option>
+    <option name="metadata">
+      <MTMetadataState>
+        <option name="allowDataCollection" value="false" />
+        <option name="applicationFrameMigrated" value="false" />
+        <option name="pristineConfig" value="true" />
+        <option name="userId" value="-789c1f76:1a2ae21849a:-8000" />
+        <option name="version" value="" />
+        <option name="wizardShown" value="false" />
+      </MTMetadataState>
+    </option>
+    <option name="otherTweaksState">
+      <MTOtherTweaksConfigState>
+        <option name="showWhatsNew" value="true" />
+        <option name="showWizardOnWelcome" value="true" />
+      </MTOtherTweaksConfigState>
+    </option>
+    <option name="peekState">
+      <MTPeekConfigState>
+        <option name="borderColorRgb" value="0" />
+        <option name="borderRadius" value="16" />
+        <option name="closeOnDoubleEscape" value="true" />
+        <option name="customWidth" value="0" />
+        <option name="enabled" value="true" />
+        <option name="headerColorRgb" value="0" />
+        <option name="maxLines" value="32" />
+        <option name="minLines" value="16" />
+        <option name="overrideColors" value="false" />
+        <option name="roundedBorder" value="false" />
+        <option name="spacing" value="4" />
+        <option name="useClickForPeek" value="false" />
+      </MTPeekConfigState>
+    </option>
+    <option name="projectTreeState">
+      <MTProjectTreeConfigState>
+        <option name="arrowsStyle" value="Material" />
+        <option name="customLeftTreeIndent" value="6" />
+        <option name="customLineHeight" value="28" />
+        <option name="customLineHeightEnabled" value="false" />
+        <option name="customRightTreeIndent" value="10" />
+        <option name="customTreeIndentEnabled" value="false" />
+        <option name="indicatorGradientColorHex" value="84ffff" />
+        <option name="indicatorStyle" value="Border" />
+        <option name="indicatorThickness" value="2" />
+        <option name="treeFont" value="Roboto" />
+        <option name="treeFontEnabled" value="false" />
+        <option name="treeFontSize" value="12" />
+        <option name="useColoredDirectories" value="false" />
+        <option name="useIndicatorAutomaticGradient" value="true" />
+        <option name="useIndicatorGradient" value="false" />
+      </MTProjectTreeConfigState>
+    </option>
+    <option name="regionsState">
+      <MTRegionsConfigState>
+        <option name="blockArc" value="8" />
+        <option name="blockOffset" value="0" />
+        <option name="blockPosition" value="Center" />
+        <option name="enabled" value="true" />
+        <option name="fontFamily" value="Roboto" />
+        <option name="fontSize" value="14" />
+        <option name="randomBlockColor" value="false" />
+        <option name="separatorColor" value="009688" />
+        <option name="separatorColorEnabled" value="false" />
+        <option name="style" value="Wavy" />
+        <option name="textColor" value="#B0BEC5" />
+        <option name="textColorEnabled" value="false" />
+      </MTRegionsConfigState>
+    </option>
+    <option name="splashState">
+      <MTSplashConfigState>
+        <option name="enabled" value="true" />
+        <option name="firstLine" value="{productName} {productVersion}" />
+        <option name="imagePath" value="" />
+        <option name="randomWallpaper" value="false" />
+        <option name="secondLine" value="" />
+        <option name="showText" value="true" />
+        <option name="sourceType" value="MATERIAL" />
+        <option name="useCustomText" value="false" />
+        <option name="wallpaper" value="WALL1" />
+      </MTSplashConfigState>
+    </option>
+    <option name="tabsState">
+      <MTTabsConfigState>
+        <option name="activeBoldTab" value="false" />
+        <option name="animatedTabs" value="true" />
+        <option name="customActiveTab" value="false" />
+        <option name="enabled" value="true" />
+        <option name="highlightColorEnabled" value="false" />
+        <option name="highlightColorHex" value="00bcd4" />
+        <option name="highlightThickness" value="2" />
+        <option name="roundedTabs" value="false" />
+        <option name="roundedTabsArc" value="12" />
+        <option name="roundedTabsOpacity" value="20" />
+        <option name="roundedTabsPadding" value="6" />
+        <option name="roundedTabsSize" value="2" />
+        <option name="shadowEffect" value="None" />
+        <option name="tabFont" value="Roboto" />
+        <option name="tabFontEnabled" value="false" />
+        <option name="tabFontSize" value="12" />
+        <option name="tabHighlightPosition" value="Default (Bottom)" />
+        <option name="tabHighlightPositionName" value="DEFAULT" />
+        <option name="tabSeparatorsEnabled" value="true" />
+        <option name="tabsHeight" value="32" />
+        <option name="tabsShadow" value="false" />
+        <option name="tabsShadowGlow" value="false" />
+        <option name="upperCaseTabs" value="false" />
+      </MTTabsConfigState>
+    </option>
+    <option name="themeIgnoresState">
+      <MTThemeIgnoresConfigState>
+        <option name="themeIgnores">
+          <map />
+        </option>
+      </MTThemeIgnoresConfigState>
+    </option>
+    <option name="themeState">
+      <MTThemeConfigState>
+        <option name="selectedThemeName" value="OCEANIC" />
+      </MTThemeConfigState>
+    </option>
+    <option name="titleBarState">
+      <MTTitleBarConfigState>
+        <option name="customTitle" value="{project} - {fileIcon} {file}" />
+        <option name="projectFrameFont" value="Roboto" />
+        <option name="projectFrameFontSize" value="12" />
+        <option name="projectFrameHeight" value="30" />
+        <option name="projectFrameWidth" value="1000" />
+        <option name="projectWidgetFullGradient" value="false" />
+        <option name="projectWidgetGradientHeight" value="300" />
+        <option name="projectWidgetGradientWidth" value="2000" />
+        <option name="useCustomTitle" value="false" />
+        <option name="useProjectFrame" value="false" />
+        <option name="useProjectIcon" value="true" />
+        <option name="useProjectTitle" value="true" />
+      </MTTitleBarConfigState>
+    </option>
+    <option name="uiComponentsState">
+      <MTUiComponentsConfigState>
+        <option name="accentScrollbars" value="true" />
+        <option name="actionButtonRadius" value="12" />
+        <option name="borderedButtons" value="false" />
+        <option name="borderless" value="false" />
+        <option name="buttonRadius" value="6" />
+        <option name="customSearchEverywhereFontSizeDelta" value="4" />
+        <option name="customSearchEverywhereSize" value="12" />
+        <option name="invertedCompletionSelection" value="false" />
+        <option name="materialDesignStyle" value="V3" />
+        <option name="materialSpinner" value="false" />
+        <option name="outlineNotifications" value="false" />
+        <option name="roundNotifications" value="true" />
+        <option name="themedScrollbars" value="true" />
+        <option name="upperCaseButtons" value="true" />
+        <option name="useCustomButtonRadius" value="false" />
+        <option name="useCustomSearchEverywhere" value="true" />
+        <option name="useOriginalSquareButtons" value="false" />
+        <option name="useShadows" value="false" />
+      </MTUiComponentsConfigState>
+    </option>
+  </component>
+</application>

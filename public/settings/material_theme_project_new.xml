@@ -1,0 +1,82 @@
+<application>
+  <component name="MaterialThemeProjectNewConfig">
+    <option name="applicationFrameState">
+      <MTProjectApplicationFrameConfigState>
+        <option name="colorSeed" value="" />
+        <option name="contentWashEnabled" value="false" />
+        <option name="contentWashOpacity" value="45" />
+        <option name="contentWashRadius" value="55" />
+        <option name="enabled" value="false" />
+        <option name="frameFill" value="Solid" />
+        <option name="gradientAnchor" value="Top Left" />
+        <option name="gradientAngle" value="0" />
+        <option name="gradientSize" value="50" />
+        <option name="gradientType" value="RADIAL" />
+        <option name="overrideColor" value="true" />
+        <option name="projectFrameColorHex" value="009688" />
+        <option name="secondaryGradientAnchor" value="None" />
+        <option name="useColoredLeftToolWindow" value="false" />
+        <option name="useColoredRightToolWindow" value="false" />
+        <option name="useColoredStatusBar" value="false" />
+        <option name="useColoredTitleBar" value="false" />
+      </MTProjectApplicationFrameConfigState>
+    </option>
+    <option name="fileHeaderState">
+      <MTProjectFileHeaderConfigState>
+        <option name="enabled" value="false" />
+        <option name="fontColor" value="011111" />
+        <option name="fontSize" value="14" />
+        <option name="height" value="40" />
+        <option name="inactiveOpacity" value="60" />
+        <option name="leftOffset" value="8" />
+        <option name="pattern" value="{fileIcon} {file}" />
+        <option name="position" value="TOP" />
+        <option name="rightOffset" value="8" />
+        <option name="showIcon" value="true" />
+        <option name="style" value="Island" />
+        <option name="textAlignment" value="LEFT" />
+        <option name="useCustomPattern" value="false" />
+        <option name="useTint" value="true" />
+      </MTProjectFileHeaderConfigState>
+    </option>
+    <option name="metadata">
+      <MTProjectMetadataState>
+        <option name="applicationFrameMigrated" value="false" />
+        <option name="pristineConfig" value="true" />
+        <option name="userId" value="-789c1f76:1a2ae21849a:-7fff" />
+        <option name="version" value="" />
+      </MTProjectMetadataState>
+    </option>
+    <option name="tabsState">
+      <MTProjectTabsConfigState>
+        <option name="activeBoldTab" value="false" />
+        <option name="enabled" value="false" />
+        <option name="highlightColorEnabled" value="false" />
+        <option name="highlightColorHex" value="e91e63" />
+        <option name="highlightThickness" value="2" />
+        <option name="roundedTabs" value="false" />
+        <option name="roundedTabsArc" value="12" />
+        <option name="roundedTabsOpacity" value="20" />
+        <option name="roundedTabsPadding" value="6" />
+        <option name="roundedTabsSize" value="2" />
+        <option name="tabHighlightPosition" value="Default (Bottom)" />
+        <option name="tabHighlightPositionName" value="DEFAULT" />
+        <option name="upperCaseTabs" value="false" />
+      </MTProjectTabsConfigState>
+    </option>
+    <option name="titleBarState">
+      <MTProjectTitleBarConfigState>
+        <option name="customTitle" value="{project} - {file}" />
+        <option name="enabled" value="false" />
+        <option name="projectFrameFont" value="Roboto" />
+        <option name="projectFrameFontSize" value="12" />
+        <option name="projectFrameHeight" value="30" />
+        <option name="projectFrameWidth" value="1000" />
+        <option name="useCustomTitle" value="false" />
+        <option name="useProjectFrame" value="false" />
+        <option name="useProjectIcon" value="true" />
+        <option name="useProjectTitle" value="true" />
+      </MTProjectTitleBarConfigState>
+    </option>
+  </component>
+</application>
