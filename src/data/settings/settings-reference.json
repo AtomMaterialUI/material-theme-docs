@@ -1,0 +1,2406 @@
+{
+  "pluginVersion": "14.4.0",
+  "files": [
+    {
+      "xml": "/settings/material_theme_new.xml",
+      "name": "material_theme_new.xml",
+      "location": "IDE config directory (`options`)",
+      "id": "main"
+    },
+    {
+      "xml": "/settings/material_theme_project_new.xml",
+      "name": "material_theme_project_new.xml",
+      "location": "`.idea` directory of each project",
+      "id": "project"
+    }
+  ],
+  "sections": [
+    {
+      "component": "MaterialThemeNewConfig > accentModeState > MTAccentModeConfigState",
+      "file": "main",
+      "id": "main-accentModeState",
+      "title": "Accent Mode",
+      "properties": [
+        {
+          "default": "false",
+          "premium": "EXTRAS",
+          "name": "accentMode",
+          "description": "Is accent mode.",
+          "type": "boolean"
+        },
+        {
+          "default": "false",
+          "premium": "EXTRAS",
+          "name": "allowColorSchemeModifications",
+          "description": "Whether to allow accent mode to override color scheme changes.",
+          "type": "boolean"
+        },
+        {
+          "default": "true",
+          "premium": "EXTRAS",
+          "name": "buttonsEnabled",
+          "description": "Buttons enabled.",
+          "type": "boolean"
+        },
+        {
+          "default": "true",
+          "premium": "EXTRAS",
+          "name": "listsEnabled",
+          "description": "Lists enabled.",
+          "type": "boolean"
+        },
+        {
+          "default": "true",
+          "premium": "EXTRAS",
+          "name": "notificationsEnabled",
+          "description": "Notifications enabled.",
+          "type": "boolean"
+        },
+        {
+          "default": "false",
+          "premium": "EXTRAS",
+          "name": "overrideSecondAccentColor",
+          "description": "Override second accent color.",
+          "type": "boolean"
+        },
+        {
+          "default": "80cbc4",
+          "premium": "EXTRAS",
+          "name": "secondAccentColorHex",
+          "description": "The accent color as a hex string.",
+          "type": "string"
+        },
+        {
+          "default": "true",
+          "premium": "EXTRAS",
+          "name": "tabsEnabled",
+          "description": "Tabs enabled.",
+          "type": "boolean"
+        },
+        {
+          "default": "true",
+          "premium": "EXTRAS",
+          "name": "toolbarsEnabled",
+          "description": "Toolbars enabled.",
+          "type": "boolean"
+        },
+        {
+          "default": "true",
+          "premium": "EXTRAS",
+          "name": "treesEnabled",
+          "description": "Trees enabled.",
+          "type": "boolean"
+        }
+      ]
+    },
+    {
+      "component": "MaterialThemeNewConfig > accentState > MTAccentConfigState",
+      "file": "main",
+      "id": "main-accentState",
+      "title": "Accent",
+      "properties": [
+        {
+          "default": "80cbc4",
+          "name": "accentColorHex",
+          "description": "The accent color as a hex string.",
+          "type": "string"
+        },
+        {
+          "default": "true",
+          "name": "overrideAccentColor",
+          "description": "Whether to override the accent color from theme.",
+          "type": "boolean"
+        }
+      ]
+    },
+    {
+      "component": "MaterialThemeNewConfig > aiModelState > MTAiModelConfigState",
+      "file": "main",
+      "id": "main-aiModelState",
+      "title": "Ai Model",
+      "properties": [
+        {
+          "default": "",
+          "name": "executablePath",
+          "description": "The path to the Agent CLI executable, or empty to detect it automatically.",
+          "type": "string"
+        },
+        {
+          "default": "",
+          "name": "model",
+          "description": "The name of the AI model to use.",
+          "type": "string"
+        },
+        {
+          "default": "CUSTOM",
+          "values": [
+            "OLLAMA",
+            "LM_STUDIO",
+            "ANTHROPIC",
+            "GEMINI",
+            "GROQ",
+            "MISTRAL",
+            "DEEPSEEK",
+            "OPEN_ROUTER",
+            "GITHUB_MODELS",
+            "OPENAI",
+            "COPILOT_CLI",
+            "CODEX_CLI",
+            "JUNIE_CLI",
+            "CUSTOM"
+          ],
+          "name": "preset",
+          "description": "The AI provider preset used to fill in the URL and model.",
+          "type": "enum"
+        },
+        {
+          "default": "",
+          "name": "url",
+          "description": "The base URL of the OpenAI-compatible API endpoint.",
+          "type": "string"
+        }
+      ]
+    },
+    {
+      "component": "MaterialThemeNewConfig > animationsState > MTAnimationsConfigState",
+      "file": "main",
+      "id": "main-animationsState",
+      "title": "Animations",
+      "properties": [
+        {
+          "default": "true",
+          "premium": "EXTRAS",
+          "name": "actionButtonAnimation",
+          "description": "Animate the toolbar and tool window buttons.",
+          "type": "boolean"
+        },
+        {
+          "default": "160",
+          "name": "animationDuration",
+          "description": "Duration, in milliseconds, of a standard animation. The others are scaled from it.",
+          "type": "int"
+        },
+        {
+          "default": "true",
+          "premium": "EXTRAS",
+          "name": "checkAnimation",
+          "description": "Animate the check of checkboxes and radio buttons.",
+          "type": "boolean"
+        },
+        {
+          "default": "true",
+          "premium": "EXTRAS",
+          "name": "dropdownAnimation",
+          "description": "Animate the dropdown of combo boxes.",
+          "type": "boolean"
+        },
+        {
+          "default": "true",
+          "premium": "EXTRAS",
+          "name": "focusAnimation",
+          "description": "Animate the focus outline of text, search and password fields, spinners and combo boxes.",
+          "type": "boolean"
+        },
+        {
+          "default": "true",
+          "premium": "EXTRAS",
+          "name": "hoverAnimation",
+          "description": "Animate the background of buttons when hovered.",
+          "type": "boolean"
+        },
+        {
+          "default": "true",
+          "premium": "EXTRAS",
+          "name": "notificationAnimation",
+          "description": "Animate the notifications.",
+          "type": "boolean"
+        },
+        {
+          "default": "true",
+          "premium": "EXTRAS",
+          "name": "popupMenuAnimation",
+          "description": "Animate the popup menus.",
+          "type": "boolean"
+        },
+        {
+          "default": "true",
+          "premium": "EXTRAS",
+          "name": "progressAnimation",
+          "description": "Animate the value of progress bars.",
+          "type": "boolean"
+        },
+        {
+          "default": "true",
+          "premium": "EXTRAS",
+          "name": "rippleEffect",
+          "description": "Ripple effect on buttons, checkboxes and radio buttons.",
+          "type": "boolean"
+        },
+        {
+          "default": "true",
+          "premium": "EXTRAS",
+          "name": "rowRippleEffect",
+          "description": "Ripple effect on the rows of lists and trees.",
+          "type": "boolean"
+        },
+        {
+          "default": "true",
+          "premium": "EXTRAS",
+          "name": "sliderAnimation",
+          "description": "Animate the halo of slider thumbs.",
+          "type": "boolean"
+        },
+        {
+          "default": "true",
+          "premium": "EXTRAS",
+          "name": "switchAnimation",
+          "description": "Animate the thumb of switches.",
+          "type": "boolean"
+        },
+        {
+          "default": "true",
+          "premium": "EXTRAS",
+          "name": "tabRippleEffect",
+          "description": "Ripple effect on the editor tabs.",
+          "type": "boolean"
+        },
+        {
+          "default": "true",
+          "premium": "EXTRAS",
+          "name": "treeAnimation",
+          "description": "Animate the expand arrow of trees.",
+          "type": "boolean"
+        }
+      ]
+    },
+    {
+      "component": "MaterialThemeNewConfig > applicationFrameState > MTApplicationFrameConfigState",
+      "file": "main",
+      "id": "main-applicationFrameState",
+      "title": "Application Frame",
+      "properties": [
+        {
+          "default": "",
+          "premium": "PROJECT_FRAME",
+          "name": "colorSeed",
+          "description": "Global seed mixed into the auto-generated frame color.",
+          "type": "string"
+        },
+        {
+          "default": "false",
+          "premium": "PROJECT_FRAME",
+          "name": "contentWashEnabled",
+          "description": "Whether the Content wash is enabled.",
+          "type": "boolean"
+        },
+        {
+          "default": "45",
+          "premium": "PROJECT_FRAME",
+          "name": "contentWashOpacity",
+          "description": "Content wash opacity.",
+          "type": "int"
+        },
+        {
+          "default": "55",
+          "premium": "PROJECT_FRAME",
+          "name": "contentWashRadius",
+          "description": "Content wash radius.",
+          "type": "int"
+        },
+        {
+          "default": "Solid",
+          "premium": "PROJECT_FRAME",
+          "values": ["Solid", "Gradient"],
+          "name": "frameFill",
+          "description": "How the colorized regions are filled.",
+          "type": "enum"
+        },
+        {
+          "default": "Top Left",
+          "premium": "PROJECT_FRAME",
+          "values": [
+            "Top Left",
+            "Top Center",
+            "Top Right",
+            "Left Center",
+            "Center",
+            "Right Center",
+            "Bottom Left",
+            "Bottom Center",
+            "Bottom Right",
+            "None"
+          ],
+          "name": "gradientAnchor",
+          "description": "Gradient epicenter.",
+          "type": "enum"
+        },
+        {
+          "default": "0",
+          "premium": "PROJECT_FRAME",
+          "name": "gradientAngle",
+          "description": "Gradient angle in degrees.",
+          "type": "int"
+        },
+        {
+          "default": "50",
+          "premium": "PROJECT_FRAME",
+          "name": "gradientSize",
+          "description": "Gradient size.",
+          "type": "int"
+        },
+        {
+          "default": "RADIAL",
+          "premium": "PROJECT_FRAME",
+          "values": ["LINEAR", "RADIAL"],
+          "name": "gradientType",
+          "description": "Gradient interpolation shape.",
+          "type": "enum"
+        },
+        {
+          "default": "false",
+          "premium": "PROJECT_FRAME",
+          "name": "randomizeOnThemeChange",
+          "description": "Whether to regenerate the global auto-generated window color whenever the IDE theme changes.",
+          "type": "boolean"
+        },
+        {
+          "default": "None",
+          "premium": "PROJECT_FRAME",
+          "values": [
+            "Top Left",
+            "Top Center",
+            "Top Right",
+            "Left Center",
+            "Center",
+            "Right Center",
+            "Bottom Left",
+            "Bottom Center",
+            "Bottom Right",
+            "None"
+          ],
+          "name": "secondaryGradientAnchor",
+          "description": "Optional second gradient epicenter.",
+          "type": "enum"
+        },
+        {
+          "default": "false",
+          "premium": "PROJECT_FRAME",
+          "name": "useColoredLeftToolWindow",
+          "description": "Use colored left tool window.",
+          "type": "boolean"
+        },
+        {
+          "default": "false",
+          "premium": "PROJECT_FRAME",
+          "name": "useColoredRightToolWindow",
+          "description": "Use colored right tool window.",
+          "type": "boolean"
+        },
+        {
+          "default": "false",
+          "premium": "PROJECT_FRAME",
+          "name": "useColoredStatusBar",
+          "description": "Use colored status bar.",
+          "type": "boolean"
+        },
+        {
+          "default": "true",
+          "premium": "PROJECT_FRAME",
+          "name": "useColoredTitleBar",
+          "description": "Use colored title bar.",
+          "type": "boolean"
+        }
+      ]
+    },
+    {
+      "component": "MaterialThemeNewConfig > colorOverridesState > MTColorOverridesConfigState",
+      "file": "main",
+      "id": "main-colorOverridesState",
+      "title": "Color Overrides",
+      "properties": [
+        {
+          "default": "",
+          "name": "colorOverrides",
+          "description": "Theme color overrides, keyed by theme name.",
+          "type": "collection"
+        }
+      ]
+    },
+    {
+      "component": "MaterialThemeNewConfig > colorSchemeState > MTColorSchemeConfigState",
+      "file": "main",
+      "id": "main-colorSchemeState",
+      "title": "Color Scheme",
+      "properties": [
+        {
+          "default": "false",
+          "name": "autoResetColorScheme",
+          "description": "Auto Reset Color Scheme.",
+          "type": "boolean"
+        },
+        {
+          "default": "80",
+          "name": "diffColorsOpacity",
+          "description": "Opacity for diff colors.",
+          "type": "int"
+        },
+        {
+          "default": "false",
+          "name": "diffColorsOpacityEnabled",
+          "description": "Whether to use opacity for diff colors.",
+          "type": "boolean"
+        },
+        {
+          "default": "false",
+          "name": "overrideAccentCaret",
+          "description": "Override caret with accent color.",
+          "type": "boolean"
+        },
+        {
+          "default": "false",
+          "name": "overrideAccentHyperlinks",
+          "description": "Override hyperlinks with accent color.",
+          "type": "boolean"
+        },
+        {
+          "default": "false",
+          "name": "overrideAccentIdentifierUnderCaret",
+          "description": "Override identifier under caret with accent color.",
+          "type": "boolean"
+        },
+        {
+          "default": "false",
+          "name": "overrideAccentMatchedBraceEffect",
+          "description": "Override matched brace effect color with accent color.",
+          "type": "boolean"
+        },
+        {
+          "default": "false",
+          "name": "overrideAccentScrollbars",
+          "description": "Override scrollbars with accent color.",
+          "type": "boolean"
+        },
+        {
+          "default": "false",
+          "name": "overrideAccentSearchResultBackground",
+          "description": "Override search result background with accent color.",
+          "type": "boolean"
+        },
+        {
+          "default": "false",
+          "name": "overrideAccentUnderlineTab",
+          "description": "Override underline tab with accent color.",
+          "type": "boolean"
+        },
+        {
+          "default": "false",
+          "name": "overrideVCSGutterColors",
+          "description": "Override VCS Gutter colors.",
+          "type": "boolean"
+        },
+        {
+          "default": "false",
+          "name": "useGlobalFont",
+          "description": "Is use global font.",
+          "type": "boolean"
+        },
+        {
+          "default": "false",
+          "name": "useNotificationColorForPopups",
+          "description": "Use notification color for popups.",
+          "type": "boolean"
+        }
+      ]
+    },
+    {
+      "component": "MaterialThemeNewConfig > compactState > MTCompactConfigState",
+      "file": "main",
+      "id": "main-compactState",
+      "title": "Compact",
+      "properties": [
+        {
+          "default": "false",
+          "name": "compactDropdowns",
+          "description": "Is compact dropdowns.",
+          "type": "boolean"
+        },
+        {
+          "default": "5",
+          "name": "compactDropdownsSize",
+          "description": "Compact dropdowns size.",
+          "type": "int"
+        },
+        {
+          "default": "false",
+          "name": "compactFields",
+          "description": "Is compact fields.",
+          "type": "boolean"
+        },
+        {
+          "default": "8",
+          "name": "compactFieldsSize",
+          "description": "Compact fields size.",
+          "type": "int"
+        },
+        {
+          "default": "30",
+          "name": "compactHeaderSize",
+          "description": "Compact mode header size.",
+          "type": "int"
+        },
+        {
+          "default": "false",
+          "name": "compactListItems",
+          "description": "Is compact list items.",
+          "type": "boolean"
+        },
+        {
+          "default": "false",
+          "name": "compactMenus",
+          "description": "Is compact menus.",
+          "type": "boolean"
+        },
+        {
+          "default": "10",
+          "name": "compactMenusSize",
+          "description": "Compact menus size.",
+          "type": "int"
+        },
+        {
+          "default": "false",
+          "name": "compactStatusBar",
+          "description": "Is compact status bar.",
+          "type": "boolean"
+        },
+        {
+          "default": "false",
+          "name": "compactTables",
+          "description": "Is compact tables.",
+          "type": "boolean"
+        },
+        {
+          "default": "8",
+          "name": "compactTablesSize",
+          "description": "Compact tables size.",
+          "type": "int"
+        },
+        {
+          "default": "28",
+          "name": "customListItemSize",
+          "description": "Custom list item size.",
+          "type": "int"
+        },
+        {
+          "default": "40",
+          "name": "headerSize",
+          "description": "Header size.",
+          "type": "int"
+        },
+        {
+          "default": "false",
+          "name": "modifyDatabaseTables",
+          "description": "Modify database tables.",
+          "type": "boolean"
+        },
+        {
+          "default": "26",
+          "name": "statusBarSize",
+          "description": "Status bar size.",
+          "type": "int"
+        }
+      ]
+    },
+    {
+      "component": "MaterialThemeNewConfig > contrastState > MTContrastConfigState",
+      "file": "main",
+      "id": "main-contrastState",
+      "title": "Contrast",
+      "properties": [
+        {
+          "default": "true",
+          "name": "contrastMode",
+          "description": "Whether to use contrast mode.",
+          "type": "boolean"
+        },
+        {
+          "default": "false",
+          "premium": "HIGH_CONTRAST",
+          "name": "highContrast",
+          "description": "Whether to use high contrast mode.",
+          "type": "boolean"
+        },
+        {
+          "default": "2",
+          "premium": "HIGH_CONTRAST",
+          "name": "highContrastValue",
+          "description": "High contrast value.",
+          "type": "int"
+        }
+      ]
+    },
+    {
+      "component": "MaterialThemeNewConfig > favoriteThemesState > MTFavoriteThemesConfigState",
+      "file": "main",
+      "id": "main-favoriteThemesState",
+      "title": "Favorite Themes",
+      "properties": [
+        {
+          "default": "30",
+          "premium": "FAVORITE_THEMES",
+          "name": "customInterval",
+          "description": "The custom interval, in seconds, between theme switches.",
+          "type": "int"
+        },
+        {
+          "default": "false",
+          "premium": "FAVORITE_THEMES",
+          "name": "enabled",
+          "description": "Whether to automatically switch to a random favorite theme.",
+          "type": "boolean"
+        },
+        {
+          "default": "",
+          "premium": "FAVORITE_THEMES",
+          "name": "favoriteThemes",
+          "description": "The themes available for switching, keyed by theme id.",
+          "type": "collection"
+        },
+        {
+          "default": "THIRTY_MINUTES",
+          "premium": "FAVORITE_THEMES",
+          "values": [
+            "FIVE_MINUTES",
+            "TEN_MINUTES",
+            "FIFTEEN_MINUTES",
+            "THIRTY_MINUTES",
+            "HOUR",
+            "THREE_HOURS",
+            "CUSTOM"
+          ],
+          "name": "interval",
+          "description": "How often to switch to another favorite theme.",
+          "type": "enum"
+        }
+      ]
+    },
+    {
+      "component": "MaterialThemeNewConfig > featuresState > MTFeaturesConfigState",
+      "file": "main",
+      "id": "main-featuresState",
+      "title": "Features",
+      "properties": [
+        {
+          "default": "true",
+          "name": "animatedToolWindows",
+          "description": "Is animated tool windows.",
+          "type": "boolean"
+        },
+        {
+          "default": "false",
+          "name": "autoHideStripes",
+          "description": "Auto-hide the tool window bars on outside clicks.",
+          "type": "boolean"
+        },
+        {
+          "default": "false",
+          "name": "centeredEditor",
+          "description": "Is centered editor.",
+          "type": "boolean"
+        },
+        {
+          "default": "false",
+          "name": "fabEnabled",
+          "description": "Is FAB enabled.",
+          "type": "boolean"
+        },
+        {
+          "default": "true",
+          "name": "fileStatusColorsEnabled",
+          "description": "Auto Reset Color Scheme.",
+          "type": "boolean"
+        },
+        {
+          "default": "200",
+          "name": "handleHoverDelay",
+          "description": "Stripes handle hover dwell delay, in milliseconds.",
+          "type": "int"
+        },
+        {
+          "default": "8",
+          "name": "handleWidth",
+          "description": "Stripes handle width, in pixels.",
+          "type": "int"
+        },
+        {
+          "default": "35",
+          "premium": "EXTRAS",
+          "name": "overlayOpacity",
+          "description": "Custom Overlay Opacity.",
+          "type": "int"
+        },
+        {
+          "default": "false",
+          "name": "reopenLastToolWindow",
+          "description": "Reopen the last auto-hidden tool window when revealing the bars.",
+          "type": "boolean"
+        },
+        {
+          "default": "false",
+          "premium": "EXTRAS",
+          "name": "showMoreOverlays",
+          "description": "Is show more overlays.",
+          "type": "boolean"
+        },
+        {
+          "default": "true",
+          "name": "showOverlays",
+          "description": "Is show overlays.",
+          "type": "boolean"
+        },
+        {
+          "default": "false",
+          "name": "stripesHandleEnabled",
+          "description": "Is Tool Window Stripes Handle enabled.",
+          "type": "boolean"
+        },
+        {
+          "default": "false",
+          "premium": "EXTRAS",
+          "name": "styledDirectories",
+          "description": "Is styled directories.",
+          "type": "boolean"
+        },
+        {
+          "default": "Roboto",
+          "premium": "EXTRAS",
+          "name": "uiFont",
+          "description": "Custom Ui font.",
+          "type": "string"
+        },
+        {
+          "default": "false",
+          "premium": "EXTRAS",
+          "name": "useCustomFont",
+          "description": "Is use custom font.",
+          "type": "boolean"
+        },
+        {
+          "default": "true",
+          "premium": "EXTRAS",
+          "name": "useMaterialWallpapers",
+          "description": "Is use material wallpapers.",
+          "type": "boolean"
+        }
+      ]
+    },
+    {
+      "component": "MaterialThemeNewConfig > fileHeaderState > MTFileHeaderConfigState",
+      "file": "main",
+      "id": "main-fileHeaderState",
+      "title": "File Header",
+      "properties": [
+        {
+          "default": "false",
+          "premium": "PROJECT_FRAME",
+          "name": "enabled",
+          "description": "Whether to show the file header banner in the editor.",
+          "type": "boolean"
+        },
+        {
+          "default": "011111",
+          "premium": "PROJECT_FRAME",
+          "name": "fontColor",
+          "description": "The font color of the file header text.",
+          "type": "string"
+        },
+        {
+          "default": "14",
+          "premium": "PROJECT_FRAME",
+          "name": "fontSize",
+          "description": "The font size of the file header text.",
+          "type": "int"
+        },
+        {
+          "default": "40",
+          "premium": "PROJECT_FRAME",
+          "name": "height",
+          "description": "The height of the file header.",
+          "type": "int"
+        },
+        {
+          "default": "60",
+          "premium": "PROJECT_FRAME",
+          "name": "inactiveOpacity",
+          "description": "The opacity (0-100) of the file header in inactive editors.",
+          "type": "int"
+        },
+        {
+          "default": "8",
+          "premium": "PROJECT_FRAME",
+          "name": "leftOffset",
+          "description": "The horizontal offset of the file header text from the left edge.",
+          "type": "int"
+        },
+        {
+          "default": "{fileIcon} {file}",
+          "premium": "PROJECT_FRAME",
+          "name": "pattern",
+          "description": "The custom pattern used to render the file header text.",
+          "type": "string"
+        },
+        {
+          "default": "TOP",
+          "premium": "PROJECT_FRAME",
+          "values": ["TOP", "BOTTOM"],
+          "name": "position",
+          "description": "Whether the file header is shown at the top or bottom of the editor.",
+          "type": "enum"
+        },
+        {
+          "default": "8",
+          "premium": "PROJECT_FRAME",
+          "name": "rightOffset",
+          "description": "The horizontal offset of the file header text from the right edge.",
+          "type": "int"
+        },
+        {
+          "default": "true",
+          "premium": "PROJECT_FRAME",
+          "name": "showIcon",
+          "description": "Whether to show the file icon in the file header.",
+          "type": "boolean"
+        },
+        {
+          "default": "Island",
+          "premium": "PROJECT_FRAME",
+          "values": ["Island", "Header", "Seamless"],
+          "name": "style",
+          "description": "The visual style of the file header banner.",
+          "type": "enum"
+        },
+        {
+          "default": "LEFT",
+          "premium": "PROJECT_FRAME",
+          "values": ["LEFT", "CENTER", "RIGHT"],
+          "name": "textAlignment",
+          "description": "Whether the file header text is aligned to the left, center, or right.",
+          "type": "enum"
+        },
+        {
+          "default": "false",
+          "premium": "PROJECT_FRAME",
+          "name": "useCustomPattern",
+          "description": "Whether to use a custom pattern for the file header text.",
+          "type": "boolean"
+        },
+        {
+          "default": "true",
+          "premium": "PROJECT_FRAME",
+          "name": "useTint",
+          "description": "Whether to tint the file header background with a color based on the file path.",
+          "type": "boolean"
+        }
+      ]
+    },
+    {
+      "component": "MaterialThemeNewConfig > islandsState > MTIslandsConfigState",
+      "file": "main",
+      "id": "main-islandsState",
+      "title": "Islands",
+      "properties": [
+        {
+          "default": "20",
+          "premium": "ISLANDS",
+          "name": "arc",
+          "description": "The corner arc size of the islands.",
+          "type": "int"
+        },
+        {
+          "default": "#263238",
+          "premium": "ISLANDS",
+          "name": "backgroundColor",
+          "description": "The custom background color between the islands.",
+          "type": "string"
+        },
+        {
+          "default": "false",
+          "premium": "ISLANDS",
+          "name": "bgEnabled",
+          "description": "Whether to use a custom background color between the islands.",
+          "type": "boolean"
+        },
+        {
+          "default": "#2E3C43",
+          "premium": "ISLANDS",
+          "name": "borderColor",
+          "description": "The custom color of the islands border.",
+          "type": "string"
+        },
+        {
+          "default": "true",
+          "premium": "ISLANDS",
+          "name": "borderEnabled",
+          "description": "Whether to draw a border around the islands.",
+          "type": "boolean"
+        },
+        {
+          "default": "false",
+          "premium": "ISLANDS",
+          "name": "contrasted",
+          "description": "Whether to add a contrasted background color between the islands.",
+          "type": "boolean"
+        },
+        {
+          "default": "false",
+          "premium": "ISLANDS",
+          "name": "customBorderEnabled",
+          "description": "Whether to use a custom color for the islands border.",
+          "type": "boolean"
+        },
+        {
+          "default": "true",
+          "premium": "ISLANDS",
+          "name": "enabled",
+          "description": "Whether to use the Islands layout.",
+          "type": "boolean"
+        },
+        {
+          "default": "10",
+          "premium": "ISLANDS",
+          "name": "innerInsets",
+          "description": "The spacing inside the islands.",
+          "type": "int"
+        },
+        {
+          "default": "6",
+          "premium": "ISLANDS",
+          "name": "outerInsets",
+          "description": "The spacing between the islands.",
+          "type": "int"
+        },
+        {
+          "default": "50",
+          "premium": "ISLANDS",
+          "name": "overlayOpacity",
+          "description": "The opacity of the overlay on the tool windows in inactive windows.",
+          "type": "int"
+        },
+        {
+          "default": "4",
+          "premium": "ISLANDS",
+          "name": "toolWindowGap",
+          "description": "The gap from the sides when the tool windows are hidden.",
+          "type": "int"
+        }
+      ]
+    },
+    {
+      "component": "MaterialThemeNewConfig > languageAdditionsState > MTLanguageAdditionsConfigState",
+      "file": "main",
+      "id": "main-languageAdditionsState",
+      "title": "Language Additions",
+      "properties": [
+        {
+          "default": "false",
+          "premium": "LANGUAGE_ADDITIONS",
+          "name": "advancedSettingsEnabled",
+          "description": "Whether to choose which languages get the syntax highlighting additions.",
+          "type": "boolean"
+        },
+        {
+          "default": "true",
+          "premium": "LANGUAGE_ADDITIONS",
+          "name": "codeAdditionsEnabled",
+          "description": "Code additions enabled.",
+          "type": "boolean"
+        },
+        {
+          "default": "true",
+          "premium": "LANGUAGE_ADDITIONS",
+          "name": "cssEnabled",
+          "description": "Whether to enable the syntax highlighting additions for CSS.",
+          "type": "boolean"
+        },
+        {
+          "default": "",
+          "premium": "LANGUAGE_ADDITIONS",
+          "name": "customEntries",
+          "description": "The custom variables to highlight, per language id.",
+          "type": "collection"
+        },
+        {
+          "default": "true",
+          "premium": "LANGUAGE_ADDITIONS",
+          "name": "goEnabled",
+          "description": "Whether to enable the syntax highlighting additions for Go.",
+          "type": "boolean"
+        },
+        {
+          "default": "true",
+          "premium": "LANGUAGE_ADDITIONS",
+          "name": "htmlEnabled",
+          "description": "Whether to enable the syntax highlighting additions for HTML.",
+          "type": "boolean"
+        },
+        {
+          "default": "true",
+          "premium": "LANGUAGE_ADDITIONS",
+          "name": "javaEnabled",
+          "description": "Whether to enable the syntax highlighting additions for Java.",
+          "type": "boolean"
+        },
+        {
+          "default": "true",
+          "premium": "LANGUAGE_ADDITIONS",
+          "name": "javaScriptEnabled",
+          "description": "Whether to enable the syntax highlighting additions for JavaScript.",
+          "type": "boolean"
+        },
+        {
+          "default": "true",
+          "premium": "LANGUAGE_ADDITIONS",
+          "name": "kotlinEnabled",
+          "description": "Whether to enable the syntax highlighting additions for Kotlin.",
+          "type": "boolean"
+        },
+        {
+          "default": "true",
+          "premium": "LANGUAGE_ADDITIONS",
+          "name": "phpEnabled",
+          "description": "Whether to enable the syntax highlighting additions for PHP.",
+          "type": "boolean"
+        },
+        {
+          "default": "true",
+          "premium": "LANGUAGE_ADDITIONS",
+          "name": "pythonEnabled",
+          "description": "Whether to enable the syntax highlighting additions for Python.",
+          "type": "boolean"
+        },
+        {
+          "default": "true",
+          "premium": "LANGUAGE_ADDITIONS",
+          "name": "rubyEnabled",
+          "description": "Whether to enable the syntax highlighting additions for Ruby.",
+          "type": "boolean"
+        },
+        {
+          "default": "true",
+          "premium": "LANGUAGE_ADDITIONS",
+          "name": "rustEnabled",
+          "description": "Whether to enable the syntax highlighting additions for Rust.",
+          "type": "boolean"
+        },
+        {
+          "default": "true",
+          "premium": "LANGUAGE_ADDITIONS",
+          "name": "typeScriptEnabled",
+          "description": "Whether to enable the syntax highlighting additions for TypeScript.",
+          "type": "boolean"
+        }
+      ]
+    },
+    {
+      "component": "MaterialThemeNewConfig > otherTweaksState > MTOtherTweaksConfigState",
+      "file": "main",
+      "id": "main-otherTweaksState",
+      "title": "Other Tweaks",
+      "properties": [
+        {
+          "default": "true",
+          "name": "showWhatsNew",
+          "description": "Is show whats new.",
+          "type": "boolean"
+        },
+        {
+          "default": "true",
+          "name": "showWizardOnWelcome",
+          "description": "Is wizard shown.",
+          "type": "boolean"
+        }
+      ]
+    },
+    {
+      "component": "MaterialThemeNewConfig > peekState > MTPeekConfigState",
+      "file": "main",
+      "id": "main-peekState",
+      "title": "Peek",
+      "properties": [
+        {
+          "default": "0",
+          "premium": "ADVANCED",
+          "name": "borderColorRgb",
+          "description": "Custom border color (ARGB), [UNSET] when not picked.",
+          "type": "int"
+        },
+        {
+          "default": "16",
+          "premium": "ADVANCED",
+          "name": "borderRadius",
+          "description": "Border radius for the rounded border.",
+          "type": "int"
+        },
+        {
+          "default": "true",
+          "premium": "ADVANCED",
+          "name": "closeOnDoubleEscape",
+          "description": "Whether to close all inlays on double Escape.",
+          "type": "boolean"
+        },
+        {
+          "default": "0",
+          "premium": "ADVANCED",
+          "name": "customWidth",
+          "description": "Custom width of the inline frame.",
+          "type": "int"
+        },
+        {
+          "default": "true",
+          "premium": "ADVANCED",
+          "name": "enabled",
+          "description": "Whether the feature is enabled.",
+          "type": "boolean"
+        },
+        {
+          "default": "0",
+          "premium": "ADVANCED",
+          "name": "headerColorRgb",
+          "description": "Custom header color (ARGB), [UNSET] when not picked.",
+          "type": "int"
+        },
+        {
+          "default": "32",
+          "premium": "ADVANCED",
+          "name": "maxLines",
+          "description": "Maximum number of lines (clamped to sensible bounds).",
+          "type": "int"
+        },
+        {
+          "default": "16",
+          "premium": "ADVANCED",
+          "name": "minLines",
+          "description": "Minimum number of lines (clamped to sensible bounds).",
+          "type": "int"
+        },
+        {
+          "default": "false",
+          "premium": "ADVANCED",
+          "name": "overrideColors",
+          "description": "Whether custom colors override the theme defaults.",
+          "type": "boolean"
+        },
+        {
+          "default": "false",
+          "premium": "ADVANCED",
+          "name": "roundedBorder",
+          "description": "Whether to use a rounded border.",
+          "type": "boolean"
+        },
+        {
+          "default": "4",
+          "premium": "ADVANCED",
+          "name": "spacing",
+          "description": "Gap (px) between the main editor and the inline frame.",
+          "type": "int"
+        },
+        {
+          "default": "false",
+          "premium": "ADVANCED",
+          "name": "useClickForPeek",
+          "description": "Whether ⌘/Ctrl+Click opens Peek Inline instead of Go to Declaration.",
+          "type": "boolean"
+        }
+      ]
+    },
+    {
+      "component": "MaterialThemeNewConfig > projectTreeState > MTProjectTreeConfigState",
+      "file": "main",
+      "id": "main-projectTreeState",
+      "title": "Project Tree",
+      "properties": [
+        {
+          "default": "Material",
+          "premium": "EXTRAS",
+          "values": ["Material", "Triangle", "Plus-Minus", "Arrows", "Circle", "None"],
+          "name": "arrowsStyle",
+          "description": "Indicator style.",
+          "type": "enum"
+        },
+        {
+          "default": "6",
+          "premium": "EXTRAS",
+          "name": "customLeftTreeIndent",
+          "description": "The custom left indent of tree nodes.",
+          "type": "int"
+        },
+        {
+          "default": "28",
+          "name": "customLineHeight",
+          "description": "Custom line height.",
+          "type": "int"
+        },
+        {
+          "default": "false",
+          "name": "customLineHeightEnabled",
+          "description": "Whether to use a custom line height for tree rows.",
+          "type": "boolean"
+        },
+        {
+          "default": "10",
+          "premium": "EXTRAS",
+          "name": "customRightTreeIndent",
+          "description": "The custom right indent of tree nodes.",
+          "type": "int"
+        },
+        {
+          "default": "false",
+          "premium": "EXTRAS",
+          "name": "customTreeIndentEnabled",
+          "description": "Is custom tree indent enabled.",
+          "type": "boolean"
+        },
+        {
+          "default": "84ffff",
+          "premium": "EXTRAS",
+          "name": "indicatorGradientColorHex",
+          "description": "Indicator gradient color.",
+          "type": "string"
+        },
+        {
+          "default": "Border",
+          "premium": "EXTRAS",
+          "values": ["Border", "Dot", "Sharp", "Boxed", "Right Border", "Underline", "None"],
+          "name": "indicatorStyle",
+          "description": "Indicator style.",
+          "type": "enum"
+        },
+        {
+          "default": "2",
+          "premium": "EXTRAS",
+          "name": "indicatorThickness",
+          "description": "Indicator thickness.",
+          "type": "int"
+        },
+        {
+          "default": "Roboto",
+          "premium": "EXTRAS",
+          "name": "treeFont",
+          "description": "Custom Ui font.",
+          "type": "string"
+        },
+        {
+          "default": "false",
+          "premium": "EXTRAS",
+          "name": "treeFontEnabled",
+          "description": "Is tree font enabled.",
+          "type": "boolean"
+        },
+        {
+          "default": "12",
+          "premium": "EXTRAS",
+          "name": "treeFontSize",
+          "description": "The font size of the tree.",
+          "type": "int"
+        },
+        {
+          "default": "false",
+          "premium": "EXTRAS",
+          "name": "useColoredDirectories",
+          "description": "Is use colored directories.",
+          "type": "boolean"
+        },
+        {
+          "default": "true",
+          "premium": "EXTRAS",
+          "name": "useIndicatorAutomaticGradient",
+          "description": "Use indicator automatic gradient.",
+          "type": "boolean"
+        },
+        {
+          "default": "false",
+          "premium": "EXTRAS",
+          "name": "useIndicatorGradient",
+          "description": "Use indicator gradient.",
+          "type": "boolean"
+        }
+      ]
+    },
+    {
+      "component": "MaterialThemeNewConfig > regionsState > MTRegionsConfigState",
+      "file": "main",
+      "id": "main-regionsState",
+      "title": "Regions",
+      "properties": [
+        {
+          "default": "8",
+          "premium": "ADVANCED",
+          "name": "blockArc",
+          "description": "Corner radius (px) of the region title block.",
+          "type": "int"
+        },
+        {
+          "default": "0",
+          "premium": "ADVANCED",
+          "name": "blockOffset",
+          "description": "Offset (px) from the left/right edge when the block is not centered.",
+          "type": "int"
+        },
+        {
+          "default": "Center",
+          "premium": "ADVANCED",
+          "values": ["Left", "Center", "Right"],
+          "name": "blockPosition",
+          "description": "Horizontal placement of the region title block.",
+          "type": "enum"
+        },
+        {
+          "default": "true",
+          "premium": "ADVANCED",
+          "name": "enabled",
+          "description": "Whether the custom regions rendering is enabled.",
+          "type": "boolean"
+        },
+        {
+          "default": "Roboto",
+          "premium": "ADVANCED",
+          "name": "fontFamily",
+          "description": "Font family of the region title.",
+          "type": "string"
+        },
+        {
+          "default": "14",
+          "premium": "ADVANCED",
+          "name": "fontSize",
+          "description": "Font size (px) of the region title.",
+          "type": "int"
+        },
+        {
+          "default": "false",
+          "premium": "ADVANCED",
+          "name": "randomBlockColor",
+          "description": "Whether the block background color is generated from the region title text.",
+          "type": "boolean"
+        },
+        {
+          "default": "009688",
+          "premium": "ADVANCED",
+          "name": "separatorColor",
+          "description": "Custom separator color (hex), `null` to use the theme default.",
+          "type": "string"
+        },
+        {
+          "default": "false",
+          "premium": "ADVANCED",
+          "name": "separatorColorEnabled",
+          "description": "Whether the custom separator color is enabled.",
+          "type": "boolean"
+        },
+        {
+          "default": "Wavy",
+          "premium": "ADVANCED",
+          "values": ["Wavy", "Line", "Stripe"],
+          "name": "style",
+          "description": "The painter look used for the separator.",
+          "type": "enum"
+        },
+        {
+          "default": "#B0BEC5",
+          "premium": "ADVANCED",
+          "name": "textColor",
+          "description": "Custom region-title color (hex), `null` to use the theme default.",
+          "type": "string"
+        },
+        {
+          "default": "false",
+          "premium": "ADVANCED",
+          "name": "textColorEnabled",
+          "description": "Whether the custom text color is enabled.",
+          "type": "boolean"
+        }
+      ]
+    },
+    {
+      "component": "MaterialThemeNewConfig > splashState > MTSplashConfigState",
+      "file": "main",
+      "id": "main-splashState",
+      "title": "Splash",
+      "properties": [
+        {
+          "default": "true",
+          "premium": "EXTRAS",
+          "name": "enabled",
+          "description": "Whether the custom splash is enabled.",
+          "type": "boolean"
+        },
+        {
+          "default": "{productName} {productVersion}",
+          "premium": "EXTRAS",
+          "name": "firstLine",
+          "description": "Custom first line template.",
+          "type": "string"
+        },
+        {
+          "default": "",
+          "premium": "EXTRAS",
+          "name": "imagePath",
+          "description": "Path of the image when the source is a file.",
+          "type": "string"
+        },
+        {
+          "default": "false",
+          "premium": "EXTRAS",
+          "name": "randomWallpaper",
+          "description": "Whether the bundled splash picks a random wallpaper instead of [wallpaper].",
+          "type": "boolean"
+        },
+        {
+          "default": "",
+          "premium": "EXTRAS",
+          "name": "secondLine",
+          "description": "Custom second line template.",
+          "type": "string"
+        },
+        {
+          "default": "true",
+          "premium": "EXTRAS",
+          "name": "showText",
+          "description": "Whether the text is drawn on the splash.",
+          "type": "boolean"
+        },
+        {
+          "default": "MATERIAL",
+          "premium": "EXTRAS",
+          "values": ["MATERIAL", "BUNDLED", "FILE"],
+          "name": "sourceType",
+          "description": "Where the picture comes from.",
+          "type": "enum"
+        },
+        {
+          "default": "false",
+          "premium": "EXTRAS",
+          "name": "useCustomText",
+          "description": "Whether the custom lines replace the default text.",
+          "type": "boolean"
+        },
+        {
+          "default": "WALL1",
+          "premium": "EXTRAS",
+          "values": [
+            "WALL1",
+            "WALL2",
+            "WALL3",
+            "WALL4",
+            "WALL5",
+            "WALL6",
+            "WALL7",
+            "WALL8",
+            "WALL9",
+            "WALL10",
+            "WALL11",
+            "WALL12",
+            "WALL13",
+            "WALL14",
+            "WALL15",
+            "WALL16",
+            "WALL17",
+            "WALL18",
+            "WALL19",
+            "WALL20",
+            "WALL21",
+            "WALL22",
+            "WALL23",
+            "WALL24",
+            "WALL25",
+            "WALL27",
+            "WALL28",
+            "WALL30",
+            "WALL31",
+            "WALL32",
+            "WALL33",
+            "WALL34",
+            "WALL35",
+            "WALL36",
+            "WALL37",
+            "WALL38"
+          ],
+          "name": "wallpaper",
+          "description": "The backdrop of the bundled splash.",
+          "type": "enum"
+        }
+      ]
+    },
+    {
+      "component": "MaterialThemeNewConfig > tabsState > MTTabsConfigState",
+      "file": "main",
+      "id": "main-tabsState",
+      "title": "Tabs",
+      "properties": [
+        {
+          "default": "false",
+          "premium": "EXTRAS",
+          "name": "activeBoldTab",
+          "description": "Whether bold tabs is enabled.",
+          "type": "boolean"
+        },
+        {
+          "default": "true",
+          "name": "animatedTabs",
+          "description": "Whether animated tabs is enabled.",
+          "type": "boolean"
+        },
+        {
+          "default": "false",
+          "name": "customActiveTab",
+          "description": "Whether to use the color scheme to customize the active tab.",
+          "type": "boolean"
+        },
+        {
+          "default": "true",
+          "name": "enabled",
+          "description": "Whether the tabs customizations are enabled.",
+          "type": "boolean"
+        },
+        {
+          "default": "false",
+          "premium": "EXTRAS",
+          "name": "highlightColorEnabled",
+          "description": "Whether the highlight color is enabled.",
+          "type": "boolean"
+        },
+        {
+          "default": "00bcd4",
+          "premium": "EXTRAS",
+          "name": "highlightColorHex",
+          "description": "The highlight color as hex.",
+          "type": "string"
+        },
+        {
+          "default": "2",
+          "premium": "EXTRAS",
+          "name": "highlightThickness",
+          "description": "The tab highlight thickness.",
+          "type": "int"
+        },
+        {
+          "default": "false",
+          "name": "roundedTabs",
+          "description": "Whether to use rounded tabs.",
+          "type": "boolean"
+        },
+        {
+          "default": "12",
+          "premium": "EXTRAS",
+          "name": "roundedTabsArc",
+          "description": "The arc radius of the rounded tabs.",
+          "type": "int"
+        },
+        {
+          "default": "20",
+          "premium": "EXTRAS",
+          "name": "roundedTabsOpacity",
+          "description": "The opacity of the rounded tabs.",
+          "type": "int"
+        },
+        {
+          "default": "6",
+          "premium": "EXTRAS",
+          "name": "roundedTabsPadding",
+          "description": "The padding of the rounded tabs.",
+          "type": "int"
+        },
+        {
+          "default": "2",
+          "premium": "EXTRAS",
+          "name": "roundedTabsSize",
+          "description": "The border size of the rounded tabs.",
+          "type": "int"
+        },
+        {
+          "default": "None",
+          "values": ["None", "Shadow", "Glow"],
+          "name": "shadowEffect",
+          "description": "The shadow effect applied to tabs: none, shadow or glow.",
+          "type": "enum"
+        },
+        {
+          "default": "Roboto",
+          "premium": "EXTRAS",
+          "name": "tabFont",
+          "description": "The custom tab font.",
+          "type": "string"
+        },
+        {
+          "default": "false",
+          "premium": "EXTRAS",
+          "name": "tabFontEnabled",
+          "description": "Whether the custom tab font is enabled.",
+          "type": "boolean"
+        },
+        {
+          "default": "12",
+          "premium": "EXTRAS",
+          "name": "tabFontSize",
+          "description": "The tab font size.",
+          "type": "int"
+        },
+        {
+          "default": "Default (Bottom)",
+          "values": [
+            "Default (Bottom)",
+            "Bottom",
+            "Top",
+            "Left",
+            "Right",
+            "Top-Bottom",
+            "Left-Right",
+            "Boxed",
+            "Bottomless",
+            "Topless",
+            "None"
+          ],
+          "name": "tabHighlightPosition",
+          "description": "The tab highlight position.",
+          "type": "enum"
+        },
+        {
+          "default": "DEFAULT",
+          "premium": "EXTRAS",
+          "name": "tabHighlightPositionName",
+          "description": "The tab highlight position.",
+          "type": "string"
+        },
+        {
+          "default": "true",
+          "name": "tabSeparatorsEnabled",
+          "description": "Whether tab separators is enabled.",
+          "type": "boolean"
+        },
+        {
+          "default": "32",
+          "premium": "EXTRAS",
+          "name": "tabsHeight",
+          "description": "The tabs height.",
+          "type": "int"
+        },
+        {
+          "default": "false",
+          "premium": "EXTRAS",
+          "name": "tabsShadow",
+          "description": "Whether tab shadows is enabled.",
+          "type": "boolean"
+        },
+        {
+          "default": "false",
+          "premium": "EXTRAS",
+          "name": "tabsShadowGlow",
+          "description": "Whether to use a glow effect on the tabs shadow.",
+          "type": "boolean"
+        },
+        {
+          "default": "false",
+          "premium": "EXTRAS",
+          "name": "upperCaseTabs",
+          "description": "Whether upper case tabs is enabled.",
+          "type": "boolean"
+        }
+      ]
+    },
+    {
+      "component": "MaterialThemeNewConfig > themeIgnoresState > MTThemeIgnoresConfigState",
+      "file": "main",
+      "id": "main-themeIgnoresState",
+      "title": "Theme Ignores",
+      "properties": [
+        {
+          "default": "",
+          "name": "themeIgnores",
+          "description": "Theme ignores.",
+          "type": "collection"
+        }
+      ]
+    },
+    {
+      "component": "MaterialThemeNewConfig > themeState > MTThemeConfigState",
+      "file": "main",
+      "id": "main-themeState",
+      "title": "Theme",
+      "properties": [
+        {
+          "default": "OCEANIC",
+          "premium": "CUSTOM_THEME",
+          "name": "selectedThemeName",
+          "description": "Get the selected theme name.",
+          "type": "string"
+        }
+      ]
+    },
+    {
+      "component": "MaterialThemeNewConfig > titleBarState > MTTitleBarConfigState",
+      "file": "main",
+      "id": "main-titleBarState",
+      "title": "Title Bar",
+      "properties": [
+        {
+          "default": "{project} - {fileIcon} {file}",
+          "premium": "PROJECT_FRAME",
+          "name": "customTitle",
+          "description": "Custom title.",
+          "type": "string"
+        },
+        {
+          "default": "Roboto",
+          "premium": "PROJECT_FRAME",
+          "name": "projectFrameFont",
+          "description": "The font family of the text in the Project Banner.",
+          "type": "string"
+        },
+        {
+          "default": "12",
+          "premium": "PROJECT_FRAME",
+          "name": "projectFrameFontSize",
+          "description": "The font size of the text in the Project Banner.",
+          "type": "int"
+        },
+        {
+          "default": "30",
+          "premium": "PROJECT_FRAME",
+          "name": "projectFrameHeight",
+          "description": "The height of the Project Banner.",
+          "type": "int"
+        },
+        {
+          "default": "1000",
+          "premium": "PROJECT_FRAME",
+          "name": "projectFrameWidth",
+          "description": "The width of the Project Banner (0 for the whole width).",
+          "type": "int"
+        },
+        {
+          "default": "false",
+          "premium": "PROJECT_FRAME",
+          "name": "projectWidgetFullGradient",
+          "description": "Whether the Project Widget gradient spans the full window width.",
+          "type": "boolean"
+        },
+        {
+          "default": "300",
+          "premium": "PROJECT_FRAME",
+          "name": "projectWidgetGradientHeight",
+          "description": "The gradient height of the Project Widget.",
+          "type": "int"
+        },
+        {
+          "default": "2000",
+          "premium": "PROJECT_FRAME",
+          "name": "projectWidgetGradientWidth",
+          "description": "The gradient width of the Project Widget.",
+          "type": "int"
+        },
+        {
+          "default": "false",
+          "premium": "PROJECT_FRAME",
+          "name": "useCustomTitle",
+          "description": "Use custom title.",
+          "type": "boolean"
+        },
+        {
+          "default": "false",
+          "premium": "PROJECT_FRAME",
+          "name": "useProjectFrame",
+          "description": "Use project frame.",
+          "type": "boolean"
+        },
+        {
+          "default": "true",
+          "premium": "PROJECT_FRAME",
+          "name": "useProjectIcon",
+          "description": "Use project icon.",
+          "type": "boolean"
+        },
+        {
+          "default": "true",
+          "premium": "PROJECT_FRAME",
+          "name": "useProjectTitle",
+          "description": "Use project title.",
+          "type": "boolean"
+        }
+      ]
+    },
+    {
+      "component": "MaterialThemeNewConfig > uiComponentsState > MTUiComponentsConfigState",
+      "file": "main",
+      "id": "main-uiComponentsState",
+      "title": "Ui Components",
+      "properties": [
+        {
+          "default": "true",
+          "name": "accentScrollbars",
+          "description": "Is accent scrollbars.",
+          "type": "boolean"
+        },
+        {
+          "default": "12",
+          "premium": "EXTRAS",
+          "name": "actionButtonRadius",
+          "description": "Action Button radius.",
+          "type": "int"
+        },
+        {
+          "default": "false",
+          "premium": "EXTRAS",
+          "name": "borderedButtons",
+          "description": "Is bordered buttons.",
+          "type": "boolean"
+        },
+        {
+          "default": "false",
+          "premium": "EXTRAS",
+          "name": "borderless",
+          "description": "Is borderless.",
+          "type": "boolean"
+        },
+        {
+          "default": "6",
+          "premium": "EXTRAS",
+          "name": "buttonRadius",
+          "description": "Button radius.",
+          "type": "int"
+        },
+        {
+          "default": "4",
+          "premium": "EXTRAS",
+          "name": "customSearchEverywhereFontSizeDelta",
+          "description": "The font size delta applied to the Search Everywhere input.",
+          "type": "int"
+        },
+        {
+          "default": "12",
+          "premium": "EXTRAS",
+          "name": "customSearchEverywhereSize",
+          "description": "The padding of the Search Everywhere input.",
+          "type": "int"
+        },
+        {
+          "default": "false",
+          "premium": "EXTRAS",
+          "name": "invertedCompletionSelection",
+          "description": "Is inverted completion selection enabled.",
+          "type": "boolean"
+        },
+        {
+          "default": "V3",
+          "values": ["V1", "V2", "V3"],
+          "name": "materialDesignStyle",
+          "description": "Material design style.",
+          "type": "enum"
+        },
+        {
+          "default": "false",
+          "name": "materialSpinner",
+          "description": "Material spinner.",
+          "type": "boolean"
+        },
+        {
+          "default": "false",
+          "premium": "EXTRAS",
+          "name": "outlineNotifications",
+          "description": "Outline notifications.",
+          "type": "boolean"
+        },
+        {
+          "default": "true",
+          "name": "roundNotifications",
+          "description": "Round notifications.",
+          "type": "boolean"
+        },
+        {
+          "default": "true",
+          "name": "themedScrollbars",
+          "description": "Is themed scrollbars.",
+          "type": "boolean"
+        },
+        {
+          "default": "true",
+          "name": "upperCaseButtons",
+          "description": "Is upper case buttons.",
+          "type": "boolean"
+        },
+        {
+          "default": "false",
+          "premium": "EXTRAS",
+          "name": "useCustomButtonRadius",
+          "description": "Whether to use a custom button radius.",
+          "type": "boolean"
+        },
+        {
+          "default": "true",
+          "name": "useCustomSearchEverywhere",
+          "description": "Larger Search Everywhere.",
+          "type": "boolean"
+        },
+        {
+          "default": "false",
+          "name": "useOriginalSquareButtons",
+          "description": "Use original square buttons.",
+          "type": "boolean"
+        },
+        {
+          "default": "false",
+          "name": "useShadows",
+          "description": "Extra shadows.",
+          "type": "boolean"
+        }
+      ]
+    },
+    {
+      "component": "MaterialThemeProjectNewConfig > applicationFrameState > MTProjectApplicationFrameConfigState",
+      "file": "project",
+      "id": "project-applicationFrameState",
+      "title": "Project Application Frame",
+      "properties": [
+        {
+          "default": "",
+          "premium": "PROJECT_FRAME",
+          "name": "colorSeed",
+          "description": "Seed mixed into the auto-generated frame color. Read ungated by [isEnabled].",
+          "type": "string"
+        },
+        {
+          "default": "false",
+          "premium": "PROJECT_FRAME",
+          "name": "contentWashEnabled",
+          "description": "Whether the Content wash is enabled.",
+          "type": "boolean"
+        },
+        {
+          "default": "45",
+          "premium": "PROJECT_FRAME",
+          "name": "contentWashOpacity",
+          "description": "Content wash opacity.",
+          "type": "int"
+        },
+        {
+          "default": "55",
+          "premium": "PROJECT_FRAME",
+          "name": "contentWashRadius",
+          "description": "Content wash radius.",
+          "type": "int"
+        },
+        {
+          "default": "false",
+          "premium": "PROJECT_FRAME",
+          "name": "enabled",
+          "description": "Whether this project overrides the global Application Frame settings.",
+          "type": "boolean"
+        },
+        {
+          "default": "Solid",
+          "premium": "PROJECT_FRAME",
+          "values": ["Solid", "Gradient"],
+          "name": "frameFill",
+          "description": "How the colorized regions are filled.",
+          "type": "enum"
+        },
+        {
+          "default": "Top Left",
+          "premium": "PROJECT_FRAME",
+          "values": [
+            "Top Left",
+            "Top Center",
+            "Top Right",
+            "Left Center",
+            "Center",
+            "Right Center",
+            "Bottom Left",
+            "Bottom Center",
+            "Bottom Right",
+            "None"
+          ],
+          "name": "gradientAnchor",
+          "description": "Gradient epicenter.",
+          "type": "enum"
+        },
+        {
+          "default": "0",
+          "premium": "PROJECT_FRAME",
+          "name": "gradientAngle",
+          "description": "Gradient angle in degrees.",
+          "type": "int"
+        },
+        {
+          "default": "50",
+          "premium": "PROJECT_FRAME",
+          "name": "gradientSize",
+          "description": "Gradient size.",
+          "type": "int"
+        },
+        {
+          "default": "RADIAL",
+          "premium": "PROJECT_FRAME",
+          "values": ["LINEAR", "RADIAL"],
+          "name": "gradientType",
+          "description": "Gradient interpolation shape.",
+          "type": "enum"
+        },
+        {
+          "default": "true",
+          "premium": "PROJECT_FRAME",
+          "name": "overrideColor",
+          "description": "Whether to override the auto-generated frame color with a manual one.",
+          "type": "boolean"
+        },
+        {
+          "default": "009688",
+          "premium": "PROJECT_FRAME",
+          "name": "projectFrameColorHex",
+          "description": "Manual frame color (hex).",
+          "type": "string"
+        },
+        {
+          "default": "None",
+          "premium": "PROJECT_FRAME",
+          "values": [
+            "Top Left",
+            "Top Center",
+            "Top Right",
+            "Left Center",
+            "Center",
+            "Right Center",
+            "Bottom Left",
+            "Bottom Center",
+            "Bottom Right",
+            "None"
+          ],
+          "name": "secondaryGradientAnchor",
+          "description": "Optional second gradient epicenter.",
+          "type": "enum"
+        },
+        {
+          "default": "false",
+          "premium": "PROJECT_FRAME",
+          "name": "useColoredLeftToolWindow",
+          "description": "Use colored left tool window.",
+          "type": "boolean"
+        },
+        {
+          "default": "false",
+          "premium": "PROJECT_FRAME",
+          "name": "useColoredRightToolWindow",
+          "description": "Use colored right tool window.",
+          "type": "boolean"
+        },
+        {
+          "default": "false",
+          "premium": "PROJECT_FRAME",
+          "name": "useColoredStatusBar",
+          "description": "Use colored status bar.",
+          "type": "boolean"
+        },
+        {
+          "default": "false",
+          "premium": "PROJECT_FRAME",
+          "name": "useColoredTitleBar",
+          "description": "Use colored title bar.",
+          "type": "boolean"
+        }
+      ]
+    },
+    {
+      "component": "MaterialThemeProjectNewConfig > fileHeaderState > MTProjectFileHeaderConfigState",
+      "file": "project",
+      "id": "project-fileHeaderState",
+      "title": "Project File Header",
+      "properties": [
+        {
+          "default": "false",
+          "premium": "PROJECT_FRAME",
+          "name": "enabled",
+          "description": "Is enabled.",
+          "type": "boolean"
+        },
+        {
+          "default": "011111",
+          "premium": "PROJECT_FRAME",
+          "name": "fontColor",
+          "description": "Font color.",
+          "type": "string"
+        },
+        {
+          "default": "14",
+          "premium": "PROJECT_FRAME",
+          "name": "fontSize",
+          "description": "Font size.",
+          "type": "int"
+        },
+        {
+          "default": "40",
+          "premium": "PROJECT_FRAME",
+          "name": "height",
+          "description": "Height.",
+          "type": "int"
+        },
+        {
+          "default": "60",
+          "premium": "PROJECT_FRAME",
+          "name": "inactiveOpacity",
+          "description": "Inactive opacity.",
+          "type": "int"
+        },
+        {
+          "default": "8",
+          "premium": "PROJECT_FRAME",
+          "name": "leftOffset",
+          "description": "Left offset.",
+          "type": "int"
+        },
+        {
+          "default": "{fileIcon} {file}",
+          "premium": "PROJECT_FRAME",
+          "name": "pattern",
+          "description": "Pattern.",
+          "type": "string"
+        },
+        {
+          "default": "TOP",
+          "premium": "PROJECT_FRAME",
+          "values": ["TOP", "BOTTOM"],
+          "name": "position",
+          "description": "Position (top/bottom).",
+          "type": "enum"
+        },
+        {
+          "default": "8",
+          "premium": "PROJECT_FRAME",
+          "name": "rightOffset",
+          "description": "Right offset.",
+          "type": "int"
+        },
+        {
+          "default": "true",
+          "premium": "PROJECT_FRAME",
+          "name": "showIcon",
+          "description": "Show icon.",
+          "type": "boolean"
+        },
+        {
+          "default": "Island",
+          "premium": "PROJECT_FRAME",
+          "values": ["Island", "Header", "Seamless"],
+          "name": "style",
+          "description": "Visual style.",
+          "type": "enum"
+        },
+        {
+          "default": "LEFT",
+          "premium": "PROJECT_FRAME",
+          "values": ["LEFT", "CENTER", "RIGHT"],
+          "name": "textAlignment",
+          "description": "Text alignment.",
+          "type": "enum"
+        },
+        {
+          "default": "false",
+          "premium": "PROJECT_FRAME",
+          "name": "useCustomPattern",
+          "description": "Use custom pattern.",
+          "type": "boolean"
+        },
+        {
+          "default": "true",
+          "premium": "PROJECT_FRAME",
+          "name": "useTint",
+          "description": "Use tint.",
+          "type": "boolean"
+        }
+      ]
+    },
+    {
+      "component": "MaterialThemeProjectNewConfig > tabsState > MTProjectTabsConfigState",
+      "file": "project",
+      "id": "project-tabsState",
+      "title": "Project Tabs",
+      "properties": [
+        {
+          "default": "false",
+          "premium": "EXTRAS",
+          "name": "activeBoldTab",
+          "description": "Whether bold tabs is enabled.",
+          "type": "boolean"
+        },
+        {
+          "default": "false",
+          "premium": "EXTRAS",
+          "name": "enabled",
+          "description": "Whether the project settings is enabled.",
+          "type": "boolean"
+        },
+        {
+          "default": "false",
+          "premium": "EXTRAS",
+          "name": "highlightColorEnabled",
+          "description": "Whether the highlight color is enabled.",
+          "type": "boolean"
+        },
+        {
+          "default": "e91e63",
+          "premium": "EXTRAS",
+          "name": "highlightColorHex",
+          "description": "The highlight color as hex.",
+          "type": "string"
+        },
+        {
+          "default": "2",
+          "premium": "EXTRAS",
+          "name": "highlightThickness",
+          "description": "The tab highlight thickness.",
+          "type": "int"
+        },
+        {
+          "default": "false",
+          "name": "roundedTabs",
+          "description": "Whether to use rounded tabs.",
+          "type": "boolean"
+        },
+        {
+          "default": "12",
+          "premium": "EXTRAS",
+          "name": "roundedTabsArc",
+          "description": "The arc of the rounded tabs.",
+          "type": "int"
+        },
+        {
+          "default": "20",
+          "premium": "EXTRAS",
+          "name": "roundedTabsOpacity",
+          "description": "The opacity of the rounded tabs.",
+          "type": "int"
+        },
+        {
+          "default": "6",
+          "premium": "EXTRAS",
+          "name": "roundedTabsPadding",
+          "description": "The padding of the rounded tabs.",
+          "type": "int"
+        },
+        {
+          "default": "2",
+          "premium": "EXTRAS",
+          "name": "roundedTabsSize",
+          "description": "The size of the rounded tabs.",
+          "type": "int"
+        },
+        {
+          "default": "Default (Bottom)",
+          "values": [
+            "Default (Bottom)",
+            "Bottom",
+            "Top",
+            "Left",
+            "Right",
+            "Top-Bottom",
+            "Left-Right",
+            "Boxed",
+            "Bottomless",
+            "Topless",
+            "None"
+          ],
+          "name": "tabHighlightPosition",
+          "description": "The tab highlight position.",
+          "type": "enum"
+        },
+        {
+          "default": "DEFAULT",
+          "premium": "EXTRAS",
+          "name": "tabHighlightPositionName",
+          "description": "The tab highlight position.",
+          "type": "string"
+        },
+        {
+          "default": "false",
+          "premium": "EXTRAS",
+          "name": "upperCaseTabs",
+          "description": "Whether upper case tabs is enabled.",
+          "type": "boolean"
+        }
+      ]
+    },
+    {
+      "component": "MaterialThemeProjectNewConfig > titleBarState > MTProjectTitleBarConfigState",
+      "file": "project",
+      "id": "project-titleBarState",
+      "title": "Project Title Bar",
+      "properties": [
+        {
+          "default": "{project} - {file}",
+          "premium": "PROJECT_FRAME",
+          "name": "customTitle",
+          "description": "Custom title.",
+          "type": "string"
+        },
+        {
+          "default": "false",
+          "premium": "PROJECT_FRAME",
+          "name": "enabled",
+          "description": "Is enabled.",
+          "type": "boolean"
+        },
+        {
+          "default": "Roboto",
+          "premium": "PROJECT_FRAME",
+          "name": "projectFrameFont",
+          "description": "The font family of the text in the Project Banner.",
+          "type": "string"
+        },
+        {
+          "default": "12",
+          "premium": "PROJECT_FRAME",
+          "name": "projectFrameFontSize",
+          "description": "The font size of the text in the Project Banner.",
+          "type": "int"
+        },
+        {
+          "default": "30",
+          "premium": "PROJECT_FRAME",
+          "name": "projectFrameHeight",
+          "description": "The height of the Project Banner.",
+          "type": "int"
+        },
+        {
+          "default": "1000",
+          "premium": "PROJECT_FRAME",
+          "name": "projectFrameWidth",
+          "description": "The width of the Project Banner (0 for the whole width).",
+          "type": "int"
+        },
+        {
+          "default": "false",
+          "premium": "PROJECT_FRAME",
+          "name": "useCustomTitle",
+          "description": "Use custom title.",
+          "type": "boolean"
+        },
+        {
+          "default": "false",
+          "premium": "PROJECT_FRAME",
+          "name": "useProjectFrame",
+          "description": "Use project frame.",
+          "type": "boolean"
+        },
+        {
+          "default": "true",
+          "premium": "PROJECT_FRAME",
+          "name": "useProjectIcon",
+          "description": "Use project icon.",
+          "type": "boolean"
+        },
+        {
+          "default": "true",
+          "premium": "PROJECT_FRAME",
+          "name": "useProjectTitle",
+          "description": "Use project title.",
+          "type": "boolean"
+        }
+      ]
+    }
+  ]
+}
