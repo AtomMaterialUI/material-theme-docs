@@ -305,7 +305,10 @@
         {
           "default": "Solid",
           "premium": "PROJECT_FRAME",
-          "values": ["Solid", "Gradient"],
+          "values": [
+            "Solid",
+            "Gradient"
+          ],
           "name": "frameFill",
           "description": "How the colorized regions are filled.",
           "type": "enum"
@@ -346,7 +349,10 @@
         {
           "default": "RADIAL",
           "premium": "PROJECT_FRAME",
-          "values": ["LINEAR", "RADIAL"],
+          "values": [
+            "LINEAR",
+            "RADIAL"
+          ],
           "name": "gradientType",
           "description": "Gradient interpolation shape.",
           "type": "enum"
@@ -411,14 +417,12 @@
       "file": "main",
       "id": "main-colorOverridesState",
       "title": "Color Overrides",
-      "properties": [
-        {
-          "default": "",
-          "name": "colorOverrides",
-          "description": "Theme color overrides, keyed by theme name.",
-          "type": "collection"
-        }
-      ]
+      "properties": [{
+        "default": "",
+        "name": "colorOverrides",
+        "description": "Theme color overrides, keyed by theme name.",
+        "type": "collection"
+      }]
     },
     {
       "file": "main",
@@ -1026,7 +1030,10 @@
         {
           "default": "TOP",
           "premium": "PROJECT_FRAME",
-          "values": ["TOP", "BOTTOM"],
+          "values": [
+            "TOP",
+            "BOTTOM"
+          ],
           "name": "position",
           "description": "Whether the file header is shown at the top or bottom of the editor.",
           "type": "enum"
@@ -1048,7 +1055,11 @@
         {
           "default": "Island",
           "premium": "PROJECT_FRAME",
-          "values": ["Island", "Header", "Seamless"],
+          "values": [
+            "Island",
+            "Header",
+            "Seamless"
+          ],
           "name": "style",
           "description": "The visual style of the file header banner.",
           "type": "enum"
@@ -1056,7 +1067,11 @@
         {
           "default": "LEFT",
           "premium": "PROJECT_FRAME",
-          "values": ["LEFT", "CENTER", "RIGHT"],
+          "values": [
+            "LEFT",
+            "CENTER",
+            "RIGHT"
+          ],
           "name": "textAlignment",
           "description": "Whether the file header text is aligned to the left, center, or right.",
           "type": "enum"
@@ -1578,7 +1593,14 @@
         {
           "default": "Material",
           "premium": "EXTRAS",
-          "values": ["Material", "Triangle", "Plus-Minus", "Arrows", "Circle", "None"],
+          "values": [
+            "Material",
+            "Triangle",
+            "Plus-Minus",
+            "Arrows",
+            "Circle",
+            "None"
+          ],
           "name": "arrowsStyle",
           "description": "Indicator style.",
           "type": "enum"
@@ -1626,7 +1648,15 @@
         {
           "default": "Border",
           "premium": "EXTRAS",
-          "values": ["Border", "Dot", "Sharp", "Boxed", "Right Border", "Underline", "None"],
+          "values": [
+            "Border",
+            "Dot",
+            "Sharp",
+            "Boxed",
+            "Right Border",
+            "Underline",
+            "None"
+          ],
           "name": "indicatorStyle",
           "description": "Indicator style.",
           "type": "enum"
@@ -1704,7 +1734,11 @@
         {
           "default": "Center",
           "premium": "ADVANCED",
-          "values": ["Left", "Center", "Right"],
+          "values": [
+            "Left",
+            "Center",
+            "Right"
+          ],
           "name": "blockPosition",
           "description": "Horizontal placement of the region title block.",
           "type": "enum"
@@ -1754,7 +1788,11 @@
         {
           "default": "Wavy",
           "premium": "ADVANCED",
-          "values": ["Wavy", "Line", "Stripe"],
+          "values": [
+            "Wavy",
+            "Line",
+            "Stripe"
+          ],
           "name": "style",
           "description": "The painter look used for the separator.",
           "type": "enum"
@@ -1825,7 +1863,11 @@
         {
           "default": "MATERIAL",
           "premium": "EXTRAS",
-          "values": ["MATERIAL", "BUNDLED", "FILE"],
+          "values": [
+            "MATERIAL",
+            "BUNDLED",
+            "FILE"
+          ],
           "name": "sourceType",
           "description": "Where the picture comes from.",
           "type": "enum"
@@ -1971,7 +2013,11 @@
         },
         {
           "default": "None",
-          "values": ["None", "Shadow", "Glow"],
+          "values": [
+            "None",
+            "Shadow",
+            "Glow"
+          ],
           "name": "shadowEffect",
           "description": "The shadow effect applied to tabs: none, shadow or glow.",
           "type": "enum"
@@ -2063,28 +2109,24 @@
       "file": "main",
       "id": "main-themeIgnoresState",
       "title": "Theme Ignores",
-      "properties": [
-        {
-          "default": "",
-          "name": "themeIgnores",
-          "description": "Theme ignores.",
-          "type": "collection"
-        }
-      ]
+      "properties": [{
+        "default": "",
+        "name": "themeIgnores",
+        "description": "Theme ignores.",
+        "type": "collection"
+      }]
     },
     {
       "file": "main",
       "id": "main-themeState",
       "title": "Theme",
-      "properties": [
-        {
-          "default": "OCEANIC",
-          "premium": "CUSTOM_THEME",
-          "name": "selectedThemeName",
-          "description": "Get the selected theme name.",
-          "type": "string"
-        }
-      ]
+      "properties": [{
+        "default": "OCEANIC",
+        "premium": "CUSTOM_THEME",
+        "name": "selectedThemeName",
+        "description": "Get the selected theme name.",
+        "type": "string"
+      }]
     },
     {
       "file": "main",
@@ -2239,7 +2281,11 @@
         },
         {
           "default": "V3",
-          "values": ["V1", "V2", "V3"],
+          "values": [
+            "V1",
+            "V2",
+            "V3"
+          ],
           "name": "materialDesignStyle",
           "description": "Material design style.",
           "type": "enum"
@@ -2345,7 +2391,10 @@
         {
           "default": "Solid",
           "premium": "PROJECT_FRAME",
-          "values": ["Solid", "Gradient"],
+          "values": [
+            "Solid",
+            "Gradient"
+          ],
           "name": "frameFill",
           "description": "How the colorized regions are filled.",
           "type": "enum"
@@ -2386,7 +2435,10 @@
         {
           "default": "RADIAL",
           "premium": "PROJECT_FRAME",
-          "values": ["LINEAR", "RADIAL"],
+          "values": [
+            "LINEAR",
+            "RADIAL"
+          ],
           "name": "gradientType",
           "description": "Gradient interpolation shape.",
           "type": "enum"
@@ -2511,7 +2563,10 @@
         {
           "default": "TOP",
           "premium": "PROJECT_FRAME",
-          "values": ["TOP", "BOTTOM"],
+          "values": [
+            "TOP",
+            "BOTTOM"
+          ],
           "name": "position",
           "description": "Position (top/bottom).",
           "type": "enum"
@@ -2533,7 +2588,11 @@
         {
           "default": "Island",
           "premium": "PROJECT_FRAME",
-          "values": ["Island", "Header", "Seamless"],
+          "values": [
+            "Island",
+            "Header",
+            "Seamless"
+          ],
           "name": "style",
           "description": "Visual style.",
           "type": "enum"
@@ -2541,7 +2600,11 @@
         {
           "default": "LEFT",
           "premium": "PROJECT_FRAME",
-          "values": ["LEFT", "CENTER", "RIGHT"],
+          "values": [
+            "LEFT",
+            "CENTER",
+            "RIGHT"
+          ],
           "name": "textAlignment",
           "description": "Text alignment.",
           "type": "enum"
