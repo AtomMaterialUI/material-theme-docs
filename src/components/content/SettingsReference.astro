@@ -98,18 +98,21 @@ const sectionsByFile = reference.files.map((file) => ({
             <tbody>
               {section.properties.map((property) => (
                 <tr data-settings-row>
-                  <td>
+                  <td class="nowrap">
                     <code>{property.name}</code>
                     {property.premium && <PremiumCrown />}
                   </td>
 
                   <td class="nowrap">{property.type}</td>
 
-                  <td class="nowrap">
+                  <td class="default">
                     {property.type === 'boolean' ? (
                       <SettingCheckbox checked={property.default === 'true'} />
                     ) : property.type === 'enum' ? (
-                      <SettingDropdown value={property.default} />
+                      <SettingDropdown
+                        value={property.default}
+                        options={property.values}
+                      />
                     ) : isColor(property) ? (
                       <SettingColor hex={property.default} />
                     ) : (
@@ -120,7 +123,7 @@ const sectionsByFile = reference.files.map((file) => ({
                   <td>
                     {property.description}
 
-                    {property.values && (
+                    {property.values && property.type !== 'enum' && (
                       <div class="values">
                         Allowed values:{' '}
                         {property.values.map((value) => (
@@ -193,6 +196,19 @@ const sectionsByFile = reference.files.map((file) => ({
     padding: 0.4rem 0.6rem;
     border-bottom: 1px solid var(--sl-color-hairline-light);
     overflow-wrap: anywhere;
+  }
+
+  .default {
+    min-width: 12rem;
+    max-width: 18rem;
+  }
+
+  .default code {
+    white-space: normal;
+  }
+
+  td:last-child {
+    min-width: 16rem;
   }
 
   .nowrap {

@@ -207,3 +207,30 @@
 .content-panel:has(.mt-footer) {
   padding-bottom: 0;
 }
+
+/* "Hide sidebars" toggle (see the Header override): gives wide content, such as the settings tables, the full width */
+@media (min-width: 50em) {
+  html[data-focus] {
+    --sl-content-inline-start: 0px;
+  }
+
+  html[data-focus] .sidebar-pane {
+    display: none;
+  }
+}
+
+@media (min-width: 72em) {
+  html[data-focus] {
+    --sl-content-width: 90rem;
+  }
+
+  html[data-focus] .right-sidebar-container {
+    display: none;
+  }
+
+  html[data-focus] .main-pane {
+    --sl-content-margin-inline: auto;
+
+    width: 100%;
+  }
+}

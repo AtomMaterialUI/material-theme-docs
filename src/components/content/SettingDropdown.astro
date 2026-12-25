@@ -1,26 +1,75 @@
 ---
-// A static mock of a settings dropdown showing the selected value. Usage: <SettingDropdown value="Top Left" />
+// A mock of a settings dropdown: click to list the possible values, the selected one is highlighted.
+// Usage: <SettingDropdown value="Top Left" options={['Top Left', 'Top Right']} />
 interface Props {
   value: string;
+  options?: string[];
 }
 
-const { value } = Astro.props;
+const { value, options = [] } = Astro.props;
+const hasOptions = options.length > 0;
 ---
 
-<span class="setting-dropdown">{value}</span>
+<details
+  class="setting-dropdown"
+  data-setting-dropdown
+>
+  <summary class:list={[!hasOptions && 'static']}>{value || '(empty)'}</summary>
+  {hasOptions && (
+    <ul role="listbox">
+      {options.map((option) => (
+        <li
+          role="option"
+          aria-selected={option === value}
+          class:list={[option === value && 'selected']}
+        >
+          {option}
+        </li>
+      ))}
+    </ul>
+  )}
+</details>
+
+<script>
+  // Close a dropdown when clicking elsewhere or opening another one.
+  document.addEventListener('click', (event) => {
+    document
+      .querySelectorAll<HTMLDetailsElement>('[data-setting-dropdown][open]')
+      .forEach((dropdown) => {
+        if (!dropdown.contains(event.target as Node)) {
+          dropdown.open = false;
+        }
+      });
+  });
+</script>
 
 <style>
   .setting-dropdown {
     display: inline-block;
+    position: relative;
+    font-size: var(--sl-text-sm);
+  }
+
+  summary {
+    list-style: none;
+    cursor: pointer;
     padding: 0.1rem 1.6rem 0.1rem 0.6rem;
     border: 1px solid var(--sl-color-gray-4);
     border-radius: 0.3rem;
     background: var(--sl-color-gray-6);
     position: relative;
-    font-size: var(--sl-text-sm);
+    user-select: none;
   }
 
-  .setting-dropdown::after {
+  summary.static {
+    cursor: default;
+  }
+
+  summary::-webkit-details-marker {
+    display: none;
+  }
+
+  summary::after {
     content: '';
     position: absolute;
     right: 0.55rem;
@@ -30,5 +79,32 @@ const { value } = Astro.props;
     border: solid var(--sl-color-gray-2);
     border-width: 0 2px 2px 0;
     transform: translateY(-70%) rotate(45deg);
+  }
+
+  ul {
+    position: absolute;
+    z-index: 10;
+    top: calc(100% + 0.2rem);
+    left: 0;
+    min-width: 100%;
+    margin: 0;
+    padding: 0.25rem;
+    list-style: none;
+    border: 1px solid var(--sl-color-gray-4);
+    border-radius: 0.3rem;
+    background: var(--sl-color-gray-6);
+    box-shadow: var(--sl-shadow-md);
+    white-space: nowrap;
+  }
+
+  li {
+    margin: 0;
+    padding: 0.15rem 0.6rem;
+    border-radius: 0.2rem;
+  }
+
+  .selected {
+    background: var(--sl-color-accent);
+    color: var(--sl-color-black);
   }
 </style>
