@@ -23,7 +23,7 @@ test.describe('Landing page', () => {
       'href',
       '/docs/introduction/',
     );
-    await expect(hero.getByRole('link', { name: 'Install free' })).toHaveAttribute(
+    await expect(hero.getByRole('link', { name: 'Install for Free' })).toHaveAttribute(
       'href',
       'https://plugins.jetbrains.com/plugin/8006-material-theme-ui',
     );
@@ -131,13 +131,32 @@ test.describe('Landing page', () => {
     await expect(premium).toBeVisible();
     await expect(premium).toContainText(/free trial/i);
     await expect(premium).not.toContainText(/\$\d/);
-    await expect(premium.getByRole('link', { name: /install free/i })).toHaveAttribute(
+    await expect(premium.getByRole('link', { name: /install for free/i })).toHaveAttribute(
       'href',
       /plugins\.jetbrains\.com\/plugin\/8006/,
     );
     await expect(premium.getByRole('link', { name: /pricing/i })).toHaveAttribute(
       'href',
       '/docs/pricing/',
+    );
+  });
+
+  test('renders Marketplace reviews and closing install CTA', async ({ page }) => {
+    await page.goto('/');
+
+    const reviews = page.locator('.mt-reviews');
+    await expect(reviews).toBeVisible();
+    await expect(reviews.locator('blockquote')).toHaveCount(3);
+    await expect(reviews.getByRole('link', { name: /jetbrains marketplace/i })).toHaveAttribute(
+      'href',
+      /plugins\.jetbrains\.com\/plugin\/8006/,
+    );
+
+    const closingCta = page.locator('.mt-closing-cta');
+    await expect(closingCta).toBeVisible();
+    await expect(closingCta.getByRole('link', { name: /install for free/i })).toHaveAttribute(
+      'href',
+      /plugins\.jetbrains\.com\/plugin\/8006/,
     );
   });
 });

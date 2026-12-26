@@ -1,0 +1,156 @@
+---
+import { readData } from '../../data/load';
+
+interface Review {
+  quote: string;
+  rating: number;
+  source: string;
+}
+
+const reviews = readData<Review[]>('reviews.yml');
+const reviewsUrl =
+  'https://plugins.jetbrains.com/plugin/8006-material-theme-ui/reviews';
+---
+
+<section
+  class="not-content mt-reviews"
+  aria-labelledby="mt-reviews-heading"
+>
+  <header class="mt-reviews-header">
+    <h2 id="mt-reviews-heading">Loved by developers</h2>
+    <p>What JetBrains IDE users say on the Marketplace.</p>
+  </header>
+
+  <div class="mt-reviews-grid">
+    {reviews.map((review) => (
+      <figure class="mt-review-card">
+        <div
+          class="mt-review-stars"
+          aria-label={`${review.rating} out of 5 stars`}
+        >
+          {Array.from({ length: review.rating }).map(() => (
+            <svg
+              viewBox="0 0 16 16"
+              fill="currentColor"
+              aria-hidden="true"
+            >
+              <path d="M8 1.25 9.96 5.22l4.38.64-3.17 3.09.75 4.36L8 11.25l-3.92 2.06.75-4.36-3.17-3.09 4.38-.64L8 1.25Z" />
+            </svg>
+          ))}
+        </div>
+        <blockquote>&ldquo;{review.quote}&rdquo;</blockquote>
+        <figcaption>{review.source}</figcaption>
+      </figure>
+    ))}
+  </div>
+
+  <p class="mt-reviews-footer">
+    <a
+      href={reviewsUrl}
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      Read more reviews on JetBrains Marketplace{' '}
+      <span aria-hidden="true">→</span>
+    </a>
+  </p>
+</section>
+
+<style>
+  .mt-reviews {
+    max-width: 72rem;
+    margin: 5rem auto 2rem;
+    padding: 0 1rem;
+  }
+
+  .mt-reviews-header {
+    text-align: center;
+    margin-bottom: 2.25rem;
+  }
+
+  .mt-reviews-header h2 {
+    margin: 0;
+    color: var(--sl-color-white);
+    font-weight: 400;
+    text-transform: uppercase;
+  }
+
+  .mt-reviews-header p {
+    margin: 0.65rem auto 0;
+    max-width: 36rem;
+    color: var(--sl-color-gray-2);
+    font-size: var(--sl-text-base);
+  }
+
+  .mt-reviews-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.25rem;
+  }
+
+  .mt-review-card {
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    padding: 1.6rem;
+    border-radius: 14px;
+    border: 1px solid
+      color-mix(in srgb, var(--sl-color-gray-2) 22%, transparent);
+    background: color-mix(in srgb, var(--sl-color-bg-nav) 78%, transparent);
+  }
+
+  .mt-review-stars {
+    display: inline-flex;
+    gap: 0.2rem;
+    color: var(--sl-color-accent-high);
+  }
+
+  .mt-review-stars svg {
+    width: 1rem;
+    height: 1rem;
+  }
+
+  .mt-review-card blockquote {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    flex: 1;
+    font-size: var(--sl-text-sm);
+    line-height: 1.65;
+    color: var(--sl-color-white);
+  }
+
+  .mt-review-card figcaption {
+    font-size: 0.78rem;
+    color: var(--sl-color-gray-2);
+    letter-spacing: 0.02em;
+  }
+
+  .mt-reviews-footer {
+    margin: 1.75rem 0 0;
+    text-align: center;
+  }
+
+  .mt-reviews-footer a {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    color: var(--sl-color-accent-high);
+    font-size: var(--sl-text-sm);
+    font-weight: 600;
+    text-decoration: none;
+    transition: color 0.2s;
+  }
+
+  .mt-reviews-footer a:hover {
+    color: var(--sl-color-white);
+    text-decoration: underline;
+  }
+
+  @media (max-width: 56rem) {
+    .mt-reviews-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>
