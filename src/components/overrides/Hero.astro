@@ -2,12 +2,11 @@
 // Replaces Starlight's landing hero: themed logo, headline, slogan, description, the calls to action
 // and the Marketplace numbers, then the page's single Carbon slot.
 // The texts and actions come from the page's front matter.
-import { fetchMarketplaceStats } from '../../data/marketplace';
 import CarbonAds from '../ads/CarbonAds.astro';
+import MarketplaceStats from '../landing/MarketplaceStats.astro';
 
 const { data } = Astro.locals.starlightRoute.entry;
 const { hero, description } = data;
-const stats = await fetchMarketplaceStats();
 ---
 
 <section class="mt-hero not-content">
@@ -38,10 +37,7 @@ const stats = await fetchMarketplaceStats();
     ))}
   </div>
 
-  <p class="mt-hero-stats">
-    <span>{Math.floor(stats.downloads / 1_000_000)}M+ downloads</span>
-    <span>{stats.rating.toFixed(1)}★ on JetBrains Marketplace</span>
-  </p>
+  <MarketplaceStats />
 </section>
 
 <CarbonAds placement="hero" />
@@ -95,15 +91,5 @@ const stats = await fetchMarketplaceStats();
     background: transparent;
     box-shadow: inset 0 0 0 1px var(--sl-color-accent);
     color: var(--sl-color-white);
-  }
-
-  .mt-hero-stats {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 0.5rem 2rem;
-    margin: 1.5rem 0 0;
-    font-weight: 600;
-    color: var(--sl-color-gray-2);
   }
 </style>

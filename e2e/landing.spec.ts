@@ -14,21 +14,22 @@ test.describe('Landing page', () => {
     await expect(page.locator('.mt-sponsors')).toHaveCount(0);
   });
 
-  test('the hero leads with installing the free plugin', async ({ page }) => {
+  test('the hero shows actions and Marketplace stats', async ({ page }) => {
     await page.goto('/');
 
     const hero = page.locator('.mt-hero');
 
+    await expect(hero.getByRole('link', { name: 'Get Started' })).toHaveAttribute(
+      'href',
+      '/docs/introduction/',
+    );
     await expect(hero.getByRole('link', { name: 'Install free' })).toHaveAttribute(
       'href',
       'https://plugins.jetbrains.com/plugin/8006-material-theme-ui',
     );
-    await expect(hero.getByRole('link', { name: 'Docs' })).toHaveAttribute(
-      'href',
-      '/docs/introduction/',
-    );
-    await expect(hero.getByText(/\d+M\+ downloads/)).toBeVisible();
-    await expect(hero.getByText(/[1-5]\.\d★/)).toBeVisible();
+    await expect(hero.locator('.mt-hero-stats')).toContainText(/\d+M\+/);
+    await expect(hero.locator('.mt-hero-stats')).toContainText(/[1-5]\.\d★/);
+    await expect(hero.locator('.mt-hero-stats')).toContainText('34');
   });
 
   test('the header and hero logos follow the theme', async ({ page }) => {
