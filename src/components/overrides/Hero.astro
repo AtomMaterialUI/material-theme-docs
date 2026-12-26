@@ -1,11 +1,13 @@
 ---
-// Replaces Starlight's landing hero with the original site's: themed logo, headline, slogan,
-// description and a single call to action, then the page's single Carbon slot.
-// The texts come from the page's front matter.
+// Replaces Starlight's landing hero: themed logo, headline, slogan, description, the calls to action
+// and the Marketplace numbers, then the page's single Carbon slot.
+// The texts and actions come from the page's front matter.
+import { fetchMarketplaceStats } from '../../data/marketplace';
 import CarbonAds from '../ads/CarbonAds.astro';
 
 const { data } = Astro.locals.starlightRoute.entry;
 const { hero, description } = data;
+const stats = await fetchMarketplaceStats();
 ---
 
 <section class="mt-hero not-content">
@@ -21,14 +23,25 @@ const { hero, description } = data;
 
   {description && <p class="mt-hero-description">{description}</p>}
 
-  {hero?.actions.map((action) => (
-    <a
-      class="mt-btn mt-btn-large"
-      href={action.link}
-    >
-      {action.text}
-    </a>
-  ))}
+  <div class="mt-hero-actions">
+    {hero?.actions.map((action) => (
+      <a
+        class:list={[
+          'mt-btn',
+          'mt-btn-large',
+          { 'mt-hero-secondary': action.variant === 'secondary' },
+        ]}
+        href={action.link}
+      >
+        {action.text}
+      </a>
+    ))}
+  </div>
+
+  <p class="mt-hero-stats">
+    <span>{Math.floor(stats.downloads / 1_000_000)}M+ downloads</span>
+    <span>{stats.rating.toFixed(1)}★ on JetBrains Marketplace</span>
+  </p>
 </section>
 
 <CarbonAds placement="hero" />
@@ -67,6 +80,30 @@ const { hero, description } = data;
     margin: 2rem 0;
     font-size: clamp(1.1rem, 2.4vw, 1.5rem);
     line-height: 1.5;
+    color: var(--sl-color-gray-2);
+  }
+
+  .mt-hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+  }
+
+  .mt-hero-secondary,
+  .mt-hero-secondary:hover {
+    background: transparent;
+    box-shadow: inset 0 0 0 1px var(--sl-color-accent);
+    color: var(--sl-color-white);
+  }
+
+  .mt-hero-stats {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.5rem 2rem;
+    margin: 1.5rem 0 0;
+    font-weight: 600;
     color: var(--sl-color-gray-2);
   }
 </style>

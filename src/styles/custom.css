@@ -167,7 +167,7 @@
 .mt-btn {
   display: inline-block;
   padding: 0.6rem 1.5rem;
-  border-radius: 2px;
+  border-radius: 6px;
   background: var(--sl-color-accent);
   color: var(--mt-ribbon-fg);
   font-size: var(--sl-text-sm);

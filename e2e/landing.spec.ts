@@ -7,17 +7,28 @@ test.describe('Landing page', () => {
     await expect(
       page.getByRole('heading', { level: 1, name: 'Material Theme UI Plugin' }),
     ).toBeVisible();
-    await expect(page.getByText('Material Design experience for JetBrains IDEs')).toBeVisible();
-    await expect(page.getByRole('link', { name: 'Get Started' })).toHaveAttribute(
-      'href',
-      '/docs/introduction/',
-    );
-    await expect(page.getByRole('link', { name: 'Download' })).toHaveCount(0);
     await expect(page.getByRole('heading', { name: 'Available Themes' })).toBeVisible();
     await expect(page.locator('.mt-chooser [data-mt-theme]')).toHaveCount(34);
     await expect(page.locator('.mt-features li')).toHaveCount(6);
     await expect(page.getByRole('heading', { name: 'Other Editions' })).toHaveCount(0);
     await expect(page.locator('.mt-sponsors')).toHaveCount(0);
+  });
+
+  test('the hero leads with installing the free plugin', async ({ page }) => {
+    await page.goto('/');
+
+    const hero = page.locator('.mt-hero');
+
+    await expect(hero.getByRole('link', { name: 'Install free' })).toHaveAttribute(
+      'href',
+      'https://plugins.jetbrains.com/plugin/8006-material-theme-ui',
+    );
+    await expect(hero.getByRole('link', { name: 'Docs' })).toHaveAttribute(
+      'href',
+      '/docs/introduction/',
+    );
+    await expect(hero.getByText(/\d+M\+ downloads/)).toBeVisible();
+    await expect(hero.getByText(/[1-5]\.\d★/)).toBeVisible();
   });
 
   test('the header and hero logos follow the theme', async ({ page }) => {
