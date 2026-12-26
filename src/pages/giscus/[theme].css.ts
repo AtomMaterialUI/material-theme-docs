@@ -5,8 +5,7 @@ import { themes, type Theme } from '../../data/themes';
 import darkBase from '../../data/giscus/transparent_dark.css?raw';
 import lightBase from '../../data/giscus/noborder_light.css?raw';
 
-const mix = (a: string, pct: number, b: string) =>
-  `color-mix(in srgb, ${a} ${pct}%, ${b})`;
+const mix = (a: string, pct: number, b: string) => `color-mix(in srgb, ${a} ${pct}%, ${b})`;
 
 function css(t: Theme) {
   const base = t.light ? lightBase : darkBase;

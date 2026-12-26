@@ -7,6 +7,7 @@
     ".astro",
     "pnpm-lock.yaml",
     "public",
+    "src/data/settings/settings-reference.json",
     "*.astro",
     "docs",
     "_features",
