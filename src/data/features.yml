@@ -1,23 +1,57 @@
-- title: A fresh new Look and Feel
-  image: lookandfeel.svg
-  text: A brand look and feel with multiple flavors based on Material Design.
+- id: randomizer
+  title: Theme Randomizer
+  short: Auto-rotate themes
+  tagline: Keep your workspace fresh automatically
+  text: Rotate through your favorite Material and community themes on a schedule or shuffle on demand, so your IDE never feels stale.
+  image: /img/screens/randomizer/themeRandomizer.png
+  alt: Theme Randomizer settings showing interval and playlist options
+  href: /docs/configuration/theme-randomizer/
+  premium: true
 
-- title: Colorful color schemes
-  image: colorschemes.svg
-  text: A set of colorful color schemes with support for 60+ languages
+- id: peek
+  title: Peek
+  short: Inline & popup edit
+  tagline: Preview and edit definitions in place
+  text: Inspect and edit symbol definitions in an inline or popup editor without jumping between files or losing your place.
+  image: /img/screens/peek/inlinePeek.png
+  alt: Inline Peek editor showing a symbol definition inside the current file
+  href: /docs/configuration/peek/
 
-- title: Material Icons
-  image: icons-folder.svg
-  text: Replace icons with Material Design icons and Brand icons.
+- id: splash
+  title: Splash Screens
+  short: Themed IDE startup
+  tagline: Match your startup screen to your theme
+  text: Replace the default JetBrains startup splash with a Material You illustration derived from your theme, a bundled wallpaper, or your own image.
+  image: /img/screens/splash/splash.png
+  alt: Custom Material Theme splash screen matching the active theme colors
+  href: /docs/configuration/splash-screens/
 
-- title: Material Components
-  image: background.svg
-  text: "Redesign components' appearance: buttons, text fields, background, tabs..."
+- id: animations
+  title: Animations
+  short: Ripples & transitions
+  tagline: Subtle Material motion across the UI
+  text: Add click ripples, hover fades, and smooth transitions to menus, notifications, and progress bars — every animation individually toggleable.
+  image: /img/screens/animations/animationSettings.webp
+  alt: Animations settings panel with click, hover, and appear motion toggles
+  href: /docs/configuration/animations/
+  premium: true
 
-- title: Customizable
-  image: customizable.svg
-  text: Lots of options to customize the appearance to your taste.
+- id: islands
+  title: Islands
+  short: Customize new UI
+  tagline: Fine-tune JetBrains' Islands layout
+  text: Control background contrast, custom colors, corner rounding, borders, and spacing across editor and tool window islands.
+  image: /img/screens/islands/withContrast.png
+  alt: IDE workspace showing customized Islands layout with enhanced contrast
+  href: /docs/configuration/islands-settings/
+  premium: true
 
-- title: Easily extensible
-  image: extensible.svg
-  text: Easily extensible for custom themes, schemes and icon associations.
+- id: custom
+  title: Custom Themes
+  short: Build & export
+  tagline: Build, export, and share your own themes
+  text: Start from scratch or fork a built-in theme, tweak the core color tokens, pair any color scheme, and export to share with your team.
+  image: /img/screens/custom/customThemeSettings.png
+  alt: Custom Theme Settings editor with color pickers and export controls
+  href: /docs/configuration/custom-themes/
+  premium: true

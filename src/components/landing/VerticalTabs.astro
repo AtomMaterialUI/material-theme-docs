@@ -1,0 +1,203 @@
+---
+export interface VerticalTab {
+  id: string;
+  title: string;
+  subtitle?: string;
+}
+
+interface Props {
+  tabs: VerticalTab[];
+  label: string;
+  idPrefix?: string;
+}
+
+const { tabs, label, idPrefix = 'mt-tab' } = Astro.props;
+---
+
+<div
+  class="mt-vtabs"
+  data-mt-vtabs
+>
+  <div
+    class="mt-vtabs-list"
+    role="tablist"
+    aria-label={label}
+    aria-orientation="vertical"
+  >
+    {tabs.map((tab, index) => (
+      <button
+        type="button"
+        role="tab"
+        id={`${idPrefix}-${tab.id}`}
+        aria-selected={index === 0 ? 'true' : 'false'}
+        aria-controls={`${idPrefix}-panel-${tab.id}`}
+        tabindex={index === 0 ? 0 : -1}
+        data-mt-vtab={index}
+      >
+        <span class="mt-vtab-title">{tab.title}</span>
+        {tab.subtitle && <span class="mt-vtab-subtitle">{tab.subtitle}</span>}
+      </button>
+    ))}
+  </div>
+
+  <div
+    class="mt-vtabs-panels"
+    data-mt-vtab-panels
+  >
+    <slot />
+  </div>
+</div>
+
+<script>
+  for (const root of document.querySelectorAll<HTMLElement>(
+    '[data-mt-vtabs]',
+  )) {
+    const tabs = Array.from(
+      root.querySelectorAll<HTMLButtonElement>('[data-mt-vtab]'),
+    );
+    const panels = Array.from(
+      root.querySelectorAll<HTMLElement>(
+        '[data-mt-vtab-panels] > [role="tabpanel"]',
+      ),
+    );
+
+    const select = (nextIndex: number, focus = false) => {
+      const target = (nextIndex + tabs.length) % tabs.length;
+      tabs.forEach((tab, i) => {
+        const active = i === target;
+        tab.setAttribute('aria-selected', String(active));
+        tab.tabIndex = active ? 0 : -1;
+        if (panels[i]) {
+          panels[i].hidden = !active;
+        }
+      });
+      if (focus) {
+        tabs[target]?.focus();
+      }
+    };
+
+    tabs.forEach((tab, i) => {
+      tab.addEventListener('click', () => select(i));
+      tab.addEventListener('keydown', (event) => {
+        if (event.key === 'ArrowRight' || event.key === 'ArrowDown') {
+          event.preventDefault();
+          select(i + 1, true);
+        } else if (event.key === 'ArrowLeft' || event.key === 'ArrowUp') {
+          event.preventDefault();
+          select(i - 1, true);
+        } else if (event.key === 'Home') {
+          event.preventDefault();
+          select(0, true);
+        } else if (event.key === 'End') {
+          event.preventDefault();
+          select(tabs.length - 1, true);
+        }
+      });
+    });
+  }
+</script>
+
+<style>
+  .mt-vtabs {
+    display: grid;
+    grid-template-columns: 15.5rem minmax(0, 1fr);
+    border-radius: 14px;
+    border: 1px solid
+      color-mix(in srgb, var(--sl-color-gray-2) 22%, transparent);
+    background: color-mix(in srgb, var(--sl-color-bg-nav) 78%, transparent);
+    overflow: hidden;
+  }
+
+  .mt-vtabs-list {
+    display: flex;
+    flex-direction: column;
+    border-right: 1px solid
+      color-mix(in srgb, var(--sl-color-gray-2) 22%, transparent);
+    background: color-mix(in srgb, var(--sl-color-bg-nav) 96%, transparent);
+    padding: 0.5rem 0;
+  }
+
+  .mt-vtabs-list [role='tab'] {
+    position: relative;
+    appearance: none;
+    border: 0;
+    background: transparent;
+    text-align: left;
+    padding: 0.9rem 1.25rem;
+    color: var(--sl-color-gray-2);
+    font-family: inherit;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    gap: 0.18rem;
+    transition:
+      background-color 0.18s,
+      color 0.18s;
+  }
+
+  .mt-vtab-title {
+    font-size: 0.94rem;
+    font-weight: 500;
+  }
+
+  .mt-vtab-subtitle {
+    font-size: 0.76rem;
+    opacity: 0.75;
+  }
+
+  .mt-vtabs-list [role='tab']:hover {
+    color: var(--sl-color-white);
+    background: color-mix(in srgb, var(--sl-color-white) 4%, transparent);
+  }
+
+  .mt-vtabs-list [role='tab'][aria-selected='true'] {
+    color: var(--sl-color-white);
+    background: color-mix(in srgb, var(--sl-color-accent) 12%, transparent);
+  }
+
+  .mt-vtabs-list [role='tab'][aria-selected='true']::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    width: 3px;
+    background: var(--sl-color-accent);
+  }
+
+  .mt-vtabs-list [role='tab']:focus-visible {
+    outline: 2px solid var(--sl-color-accent);
+    outline-offset: -2px;
+  }
+
+  @media (max-width: 52rem) {
+    .mt-vtabs {
+      grid-template-columns: 1fr;
+    }
+
+    .mt-vtabs-list {
+      flex-direction: row;
+      overflow-x: auto;
+      border-right: 0;
+      border-bottom: 1px solid
+        color-mix(in srgb, var(--sl-color-gray-2) 22%, transparent);
+      padding: 0;
+    }
+
+    .mt-vtabs-list [role='tab'] {
+      white-space: nowrap;
+      padding: 0.85rem 1rem;
+    }
+
+    .mt-vtab-subtitle {
+      display: none;
+    }
+
+    .mt-vtabs-list [role='tab'][aria-selected='true']::before {
+      top: auto;
+      right: 0;
+      width: auto;
+      height: 2.5px;
+    }
+  }
+</style>

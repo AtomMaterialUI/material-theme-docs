@@ -7,10 +7,11 @@ test.describe('Landing page', () => {
     await expect(page.getByRole('heading', { level: 1, name: 'Material Theme UI' })).toBeVisible();
     await expect(page.getByRole('heading', { name: 'Available Themes' })).toBeVisible();
     await expect(page.locator('.mt-chooser [data-mt-theme]')).toHaveCount(34);
-    await expect(page.locator('.mt-features li')).toHaveCount(6);
+    await expect(page.locator('.mt-features [role="tab"]')).toHaveCount(6);
     await expect(page.getByRole('heading', { name: 'Other Editions' })).toHaveCount(0);
     await expect(page.locator('.mt-sponsors')).toHaveCount(0);
-    await expect(page.locator('.mt-companies')).toHaveCount(0);
+    await expect(page.locator('.mt-companies')).toBeVisible();
+    await expect(page.locator('.mt-companies li')).toHaveCount(6);
   });
 
   test('the hero shows actions and Marketplace stats', async ({ page }) => {
@@ -74,5 +75,47 @@ test.describe('Landing page', () => {
       'src',
       '/img/themes/monokai.webp',
     );
+  });
+
+  test('feature tabs switch panels with click and keyboard', async ({ page }) => {
+    await page.goto('/');
+
+    const features = page.locator('.mt-features');
+    const tabs = features.getByRole('tab');
+    await expect(tabs).toHaveCount(6);
+
+    const firstTab = tabs.nth(0);
+    await expect(firstTab).toHaveAttribute('aria-selected', 'true');
+    const activePanel = features.locator('[role="tabpanel"]:not([hidden])');
+    await expect(activePanel).toHaveCount(1);
+    await expect(activePanel.getByRole('link')).toHaveAttribute(
+      'href',
+      '/docs/configuration/theme-randomizer/',
+    );
+    await expect(activePanel.locator('.mt-feature-badge')).toBeVisible();
+
+    const peekTab = features.getByRole('tab', { name: /Peek/ });
+    await peekTab.click();
+    await expect(peekTab).toHaveAttribute('aria-selected', 'true');
+    await expect(firstTab).toHaveAttribute('aria-selected', 'false');
+    await expect(activePanel.getByRole('link')).toHaveAttribute(
+      'href',
+      '/docs/configuration/peek/',
+    );
+    await expect(activePanel.locator('.mt-feature-badge')).toHaveCount(0);
+
+    await peekTab.focus();
+    await page.keyboard.press('ArrowRight');
+    const splashTab = features.getByRole('tab', { name: /Splash Screens/ });
+    await expect(splashTab).toBeFocused();
+    await expect(splashTab).toHaveAttribute('aria-selected', 'true');
+
+    await page.keyboard.press('End');
+    await expect(tabs.last()).toBeFocused();
+    await expect(tabs.last()).toHaveAttribute('aria-selected', 'true');
+
+    await page.keyboard.press('Home');
+    await expect(firstTab).toBeFocused();
+    await expect(firstTab).toHaveAttribute('aria-selected', 'true');
   });
 });

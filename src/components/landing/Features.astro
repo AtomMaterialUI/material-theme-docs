@@ -1,76 +1,63 @@
 ---
-// Replaces the _features collection + feature.html: six tiles read from src/data/features.yml.
 import { readData } from '../../data/load';
-
-interface Feature {
-  title: string;
-  image: string;
-  text: string;
-}
+import FeaturePanel, { type Feature } from './FeaturePanel.astro';
+import VerticalTabs from './VerticalTabs.astro';
 
 const features = readData<Feature[]>('features.yml');
+const tabs = features.map((f) => ({
+  id: f.id,
+  title: f.title,
+  subtitle: f.short,
+}));
 ---
 
-<section class="not-content mt-features">
-  <h2>Features</h2>
+<section
+  class="not-content mt-features"
+  aria-labelledby="mt-features-heading"
+>
+  <header class="mt-features-header">
+    <h2 id="mt-features-heading">Features</h2>
+    <p>Tools that go beyond colors, built right into your JetBrains IDE.</p>
+  </header>
 
-  <ul>
-    {features.map((feature) => (
-      <li>
-        <img
-          src={`/img/features/${feature.image}`}
-          alt=""
-          width="450"
-          height="253"
-          loading="lazy"
-        />
-        <h3>{feature.title}</h3>
-        <p>{feature.text}</p>
-      </li>
+  <VerticalTabs
+    tabs={tabs}
+    label="Features"
+    idPrefix="mt-feature"
+  >
+    {features.map((feature, index) => (
+      <FeaturePanel
+        feature={feature}
+        active={index === 0}
+        idPrefix="mt-feature"
+      />
     ))}
-  </ul>
+  </VerticalTabs>
 </section>
 
 <style>
-  .mt-features h2 {
-    margin-top: 3rem;
+  .mt-features {
+    max-width: 68rem;
+    margin: 4rem auto 2rem;
+    padding: 0 1rem;
+  }
+
+  .mt-features-header {
     text-align: center;
+    margin-bottom: 1.75rem;
+  }
+
+  .mt-features-header h2 {
+    margin: 0;
     color: var(--sl-color-white);
     font-weight: 400;
     text-transform: uppercase;
   }
 
-  ul {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
-    max-width: 60rem;
-    gap: 2rem 1.5rem;
-    padding: 0;
-    margin: 2rem auto;
-    list-style: none;
-  }
-
-  li {
-    text-align: center;
-  }
-
-  img {
-    display: block;
-    width: auto;
-    height: 7rem;
-    margin: 0 auto;
-  }
-
-  h3 {
-    margin: 1rem 0 0.25rem;
-    font-size: var(--sl-text-lg);
-    font-weight: 500;
-    color: var(--sl-color-white);
-  }
-
-  p {
-    margin: 0;
-    font-size: var(--sl-text-sm);
+  .mt-features-header p {
+    margin: 0.5rem auto 0;
+    max-width: 36rem;
     color: var(--sl-color-gray-2);
+    font-size: var(--sl-text-base);
   }
 </style>
