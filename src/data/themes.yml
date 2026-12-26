@@ -472,7 +472,7 @@ material2:
 
   - rose:
     id: ROSE
-    name: Material Rose
+    name: Rose
     className: rose
     desc: A purple-rose inspired dark theme with a rose accent
     light: false

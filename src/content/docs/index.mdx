@@ -3,16 +3,31 @@ title: Material Theme UI
 description: Material Theme UI is a plugin for JetBrains IDE (IntelliJ IDEA, WebStorm, Android Studio and so on) that changes the original appearance to a Material Design look and feel.
 template: splash
 hero:
-  title: Material Theme UI Plugin
+  title: Material Theme UI
   tagline: Material Design experience for JetBrains IDEs
   actions:
     - text: Get Started
       link: /docs/introduction/
+    - text: Install for Free
+      link: https://plugins.jetbrains.com/plugin/8006-material-theme-ui
+      variant: secondary
 ---
 
+import Companies from '../../components/landing/Companies.astro';
 import ThemeChooser from '../../components/landing/ThemeChooser.astro';
 import Features from '../../components/landing/Features.astro';
+import Premium from '../../components/landing/Premium.astro';
+import Reviews from '../../components/landing/Reviews.astro';
+import ClosingCta from '../../components/landing/ClosingCta.astro';
+
+<Companies />
 
 <ThemeChooser />
 
 <Features />
+
+<Premium />
+
+<Reviews />
+
+<ClosingCta />

@@ -1,0 +1,171 @@
+---
+import Figure from '../content/Figure.astro';
+
+export interface Feature {
+  id: string;
+  title: string;
+  short: string;
+  tagline: string;
+  text: string;
+  image: string;
+  alt: string;
+  href: string;
+  premium?: boolean;
+}
+
+interface Props {
+  feature: Feature;
+  active: boolean;
+  idPrefix?: string;
+}
+
+const { feature, active, idPrefix = 'mt-feature' } = Astro.props;
+const isVideo = feature.image.endsWith('.mp4');
+const figureContent = feature.image.replace(/^\/img\//, '');
+---
+
+<div
+  role="tabpanel"
+  id={`${idPrefix}-panel-${feature.id}`}
+  aria-labelledby={`${idPrefix}-${feature.id}`}
+  hidden={!active}
+  class="mt-feature-panel"
+>
+  <div class="mt-feature-head">
+    <div class="mt-feature-copy">
+      {feature.premium && <span class="mt-feature-badge">Premium</span>}
+      <h3>{feature.title}</h3>
+      <p class="mt-feature-tagline">{feature.tagline}</p>
+      <p class="mt-feature-text">{feature.text}</p>
+    </div>
+    <a
+      class="mt-feature-link"
+      href={feature.href}
+    >
+      Read the docs <span aria-hidden="true">→</span>
+    </a>
+  </div>
+  <div class="mt-feature-media">
+    {isVideo ? (
+      <video
+        src={feature.image}
+        aria-label={feature.alt}
+        autoplay
+        loop
+        muted
+        playsinline
+        controls
+        preload="metadata"
+      />
+    ) : (
+      <Figure
+        content={figureContent}
+        caption={feature.alt}
+      />
+    )}
+  </div>
+</div>
+
+<style>
+  .mt-feature-panel {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    padding: 1.75rem 2rem;
+  }
+
+  .mt-feature-panel[hidden] {
+    display: none;
+  }
+
+  .mt-feature-head {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 1rem 1.5rem;
+    flex-wrap: wrap;
+  }
+
+  .mt-feature-copy {
+    flex: 1 1 20rem;
+  }
+
+  .mt-feature-badge {
+    display: inline-block;
+    margin-bottom: 0.65rem;
+    padding: 0.18rem 0.55rem;
+    border-radius: 999px;
+    background: color-mix(in srgb, var(--sl-color-accent) 20%, transparent);
+    border: 1px solid
+      color-mix(in srgb, var(--sl-color-accent) 55%, transparent);
+    color: var(--sl-color-accent-high);
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+  }
+
+  .mt-feature-copy h3 {
+    margin: 0;
+    font-family: var(--mt-font-display);
+    font-size: clamp(1.3rem, 2vw, 1.65rem);
+    font-weight: 600;
+    color: var(--sl-color-white);
+  }
+
+  .mt-feature-tagline {
+    margin: 0.35rem 0 0;
+    font-size: var(--sl-text-base);
+    font-weight: 500;
+    color: var(--sl-color-accent-high);
+  }
+
+  .mt-feature-text {
+    margin: 0.7rem 0 0;
+    font-size: var(--sl-text-sm);
+    line-height: 1.65;
+    color: var(--sl-color-gray-2);
+  }
+
+  .mt-feature-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    white-space: nowrap;
+    color: var(--sl-color-accent-high);
+    font-size: var(--sl-text-sm);
+    font-weight: 600;
+    text-decoration: none;
+    transition: color 0.2s;
+  }
+
+  .mt-feature-link:hover {
+    color: var(--sl-color-white);
+    text-decoration: underline;
+  }
+
+  .mt-feature-media :global(.mt-figure) {
+    margin: 0;
+    width: 100%;
+    border-radius: 10px;
+    border: 1px solid
+      color-mix(in srgb, var(--sl-color-gray-2) 18%, transparent);
+    box-shadow: none;
+  }
+
+  .mt-feature-media :global(.mt-figure img),
+  .mt-feature-media video {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-height: 36rem;
+    object-fit: contain;
+  }
+
+  @media (max-width: 52rem) {
+    .mt-feature-panel {
+      padding: 1.25rem;
+      gap: 1.25rem;
+    }
+  }
+</style>

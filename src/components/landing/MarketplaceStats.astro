@@ -1,0 +1,91 @@
+---
+// Build-time KPI strip for the landing hero: Marketplace downloads, rating, and built-in theme count.
+import { fetchMarketplaceStats } from '../../data/marketplace';
+import { themes } from '../../data/themes';
+
+const stats = await fetchMarketplaceStats();
+---
+
+<dl class="mt-hero-stats">
+  <div class="mt-hero-stat">
+    <dt>Downloads</dt>
+    <dd>{Math.floor(stats.downloads / 1_000_000)}M+</dd>
+  </div>
+  <div class="mt-hero-stat">
+    <dt>Marketplace</dt>
+    <dd>
+      {stats.rating.toFixed(1)}
+      <span
+        class="mt-hero-star"
+        aria-hidden="true"
+      >
+        ★
+      </span>
+    </dd>
+  </div>
+  <div class="mt-hero-stat">
+    <dt>Built-in Themes</dt>
+    <dd>{themes.length}</dd>
+  </div>
+</dl>
+
+<style>
+  .mt-hero-stats {
+    --mt-stat-divider: color-mix(
+      in srgb,
+      var(--sl-color-gray-2) 28%,
+      transparent
+    );
+    display: inline-flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin: 2.25rem 0 0;
+    padding: 1.5rem 0 0;
+    border-top: 1px solid var(--mt-stat-divider);
+  }
+
+  .mt-hero-stat {
+    display: flex;
+    flex-direction: column-reverse;
+    align-items: center;
+    gap: 0.25rem;
+    padding: 0 1.75rem;
+  }
+
+  .mt-hero-stat + .mt-hero-stat {
+    border-left: 1px solid var(--mt-stat-divider);
+  }
+
+  .mt-hero-stat dd {
+    margin: 0;
+    font-size: clamp(1.5rem, 3vw, 1.9rem);
+    font-weight: 600;
+    line-height: 1.1;
+    color: var(--sl-color-white);
+  }
+
+  .mt-hero-star {
+    margin-left: 0.15rem;
+    font-size: 0.8em;
+    color: var(--sl-color-accent);
+  }
+
+  .mt-hero-stat dt {
+    margin: 0;
+    font-size: var(--sl-text-xs);
+    font-weight: 500;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--sl-color-gray-2);
+  }
+
+  @media (max-width: 32rem) {
+    .mt-hero-stats {
+      gap: 1rem 0;
+    }
+
+    .mt-hero-stat {
+      padding: 0 1rem;
+    }
+  }
+</style>

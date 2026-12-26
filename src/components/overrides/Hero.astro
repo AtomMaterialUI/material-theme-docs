@@ -1,8 +1,9 @@
 ---
-// Replaces Starlight's landing hero with the original site's: themed logo, headline, slogan,
-// description and a single call to action, then the page's single Carbon slot.
-// The texts come from the page's front matter.
+// Replaces Starlight's landing hero: themed logo, headline, slogan, description, the calls to action
+// and the Marketplace numbers, then the page's single Carbon slot.
+// The texts and actions come from the page's front matter.
 import CarbonAds from '../ads/CarbonAds.astro';
+import MarketplaceStats from '../landing/MarketplaceStats.astro';
 
 const { data } = Astro.locals.starlightRoute.entry;
 const { hero, description } = data;
@@ -21,14 +22,22 @@ const { hero, description } = data;
 
   {description && <p class="mt-hero-description">{description}</p>}
 
-  {hero?.actions.map((action) => (
-    <a
-      class="mt-btn mt-btn-large"
-      href={action.link}
-    >
-      {action.text}
-    </a>
-  ))}
+  <div class="mt-hero-actions">
+    {hero?.actions.map((action) => (
+      <a
+        class:list={[
+          'mt-btn',
+          'mt-btn-large',
+          { 'mt-hero-secondary': action.variant === 'secondary' },
+        ]}
+        href={action.link}
+      >
+        {action.text}
+      </a>
+    ))}
+  </div>
+
+  <MarketplaceStats />
 </section>
 
 <CarbonAds placement="hero" />
@@ -50,10 +59,11 @@ const { hero, description } = data;
 
   h1 {
     margin: 2rem 0 0;
-    font-size: clamp(2rem, 6vw, 3.5rem);
-    font-weight: 400;
-    line-height: 1.1;
-    text-transform: uppercase;
+    font-family: var(--mt-font-display);
+    font-size: clamp(2.25rem, 6vw, 3.75rem);
+    font-weight: 700;
+    letter-spacing: -0.015em;
+    line-height: 1.08;
     color: var(--sl-color-white);
   }
 
@@ -68,5 +78,19 @@ const { hero, description } = data;
     font-size: clamp(1.1rem, 2.4vw, 1.5rem);
     line-height: 1.5;
     color: var(--sl-color-gray-2);
+  }
+
+  .mt-hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+  }
+
+  .mt-hero-secondary,
+  .mt-hero-secondary:hover {
+    background: transparent;
+    box-shadow: inset 0 0 0 1px var(--sl-color-accent);
+    color: var(--sl-color-white);
   }
 </style>

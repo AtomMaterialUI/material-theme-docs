@@ -1,0 +1,122 @@
+---
+const marketplaceUrl =
+  'https://plugins.jetbrains.com/plugin/8006-material-theme-ui';
+---
+
+<section
+  class="not-content mt-closing-cta"
+  aria-labelledby="mt-closing-cta-heading"
+>
+  <div class="mt-closing-cta-inner">
+    <h2 id="mt-closing-cta-heading">Ready to transform your IDE?</h2>
+    <p>
+      Install Material Theme UI free from the JetBrains Marketplace and switch
+      between 34 handcrafted themes in seconds.
+    </p>
+    <div class="mt-closing-cta-actions">
+      <a
+        class="mt-closing-btn mt-closing-btn--primary"
+        href={marketplaceUrl}
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        Install for Free
+      </a>
+      <a
+        class="mt-closing-btn mt-closing-btn--secondary"
+        href="/docs/introduction/"
+      >
+        Read the docs <span aria-hidden="true">→</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<style>
+  .mt-closing-cta {
+    max-width: 64rem;
+    margin: 5rem auto 4rem;
+    padding: 0 1rem;
+  }
+
+  .mt-closing-cta-inner {
+    text-align: center;
+    padding: clamp(2.25rem, 5vw, 3.5rem) clamp(1.5rem, 4vw, 3rem);
+    border-radius: 18px;
+    border: 1px solid
+      color-mix(in srgb, var(--sl-color-accent) 45%, transparent);
+    background: linear-gradient(
+      180deg,
+      color-mix(in srgb, var(--sl-color-accent) 12%, var(--sl-color-bg-nav)) 0%,
+      color-mix(in srgb, var(--sl-color-bg-nav) 90%, transparent) 100%
+    );
+  }
+
+  .mt-closing-cta h2 {
+    margin: 0;
+    font-family: var(--mt-font-display);
+    font-size: clamp(1.6rem, 3vw, 2.3rem);
+    font-weight: 600;
+    color: var(--sl-color-white);
+  }
+
+  .mt-closing-cta p {
+    margin: 0.75rem auto 0;
+    max-width: 36rem;
+    color: var(--sl-color-gray-2);
+    font-size: var(--sl-text-base);
+    line-height: 1.6;
+  }
+
+  .mt-closing-cta-actions {
+    margin-top: 1.75rem;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+  }
+
+  .mt-closing-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.4rem;
+    padding: 0.85rem 1.6rem;
+    border-radius: 999px;
+    font-size: var(--sl-text-sm);
+    font-weight: 600;
+    text-decoration: none;
+    transition:
+      background-color 0.2s,
+      border-color 0.2s,
+      color 0.2s,
+      transform 0.2s;
+  }
+
+  .mt-closing-btn:hover {
+    transform: translateY(-1px);
+  }
+
+  .mt-closing-btn--primary {
+    background: var(--sl-color-accent);
+    color: var(--sl-color-black);
+    border: 1px solid transparent;
+  }
+
+  .mt-closing-btn--primary:hover {
+    background: var(--sl-color-accent-high);
+  }
+
+  .mt-closing-btn--secondary {
+    color: var(--sl-color-white);
+    border: 1px solid
+      color-mix(in srgb, var(--sl-color-gray-2) 35%, transparent);
+    background: transparent;
+  }
+
+  .mt-closing-btn--secondary:hover {
+    border-color: var(--sl-color-accent);
+    background: color-mix(in srgb, var(--sl-color-accent) 12%, transparent);
+  }
+</style>
