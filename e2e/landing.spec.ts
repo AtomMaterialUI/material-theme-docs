@@ -130,7 +130,8 @@ test.describe('Landing page', () => {
     const premium = page.locator('.mt-premium');
     await expect(premium).toBeVisible();
     await expect(premium).toContainText(/free trial/i);
-    await expect(premium).not.toContainText(/\$\d/);
+    await expect(premium).toContainText('$0');
+    await expect(premium).toContainText('$15');
     await expect(premium.getByRole('link', { name: /install for free/i })).toHaveAttribute(
       'href',
       /plugins\.jetbrains\.com\/plugin\/8006/,
@@ -146,7 +147,9 @@ test.describe('Landing page', () => {
 
     const reviews = page.locator('.mt-reviews');
     await expect(reviews).toBeVisible();
-    await expect(reviews.locator('blockquote')).toHaveCount(3);
+    await expect(
+      reviews.locator('.mt-review-card:not([aria-hidden="true"]) blockquote'),
+    ).toHaveCount(8);
     await expect(reviews.getByRole('link', { name: /jetbrains marketplace/i })).toHaveAttribute(
       'href',
       /plugins\.jetbrains\.com\/plugin\/8006/,

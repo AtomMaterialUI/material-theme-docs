@@ -37,6 +37,10 @@ const marketplaceUrl =
     <article class="mt-tier">
       <span class="mt-tier-eyebrow">Included forever</span>
       <h3>Free</h3>
+      <p class="mt-tier-price">
+        <strong>$0</strong>
+        <span>forever</span>
+      </p>
       <p class="mt-tier-desc">
         Everything you need to give your JetBrains IDE a fresh Material look
         right out of the box.
@@ -77,6 +81,10 @@ const marketplaceUrl =
         30-day free trial
       </span>
       <h3>Premium</h3>
+      <p class="mt-tier-price">
+        <strong>$15</strong>
+        <span>/ year (20% off)</span>
+      </p>
       <p class="mt-tier-desc">
         Unlock the full customization toolkit for power users, teams, and
         multi-project workflows.
@@ -192,6 +200,27 @@ const marketplaceUrl =
     font-size: clamp(1.45rem, 2.2vw, 1.85rem);
     font-weight: 600;
     color: var(--sl-color-white);
+  }
+
+  .mt-tier-price {
+    margin: 0.65rem 0 0;
+    display: flex;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 0.45rem;
+  }
+
+  .mt-tier-price strong {
+    font-family: var(--mt-font-display);
+    font-size: clamp(1.75rem, 2.8vw, 2.25rem);
+    font-weight: 700;
+    line-height: 1;
+    color: var(--sl-color-white);
+  }
+
+  .mt-tier-price span {
+    font-size: var(--sl-text-sm);
+    color: var(--sl-color-gray-2);
   }
 
   .mt-tier-desc {
