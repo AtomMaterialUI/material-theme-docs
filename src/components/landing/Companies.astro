@@ -1,0 +1,79 @@
+---
+// Social-proof strip of companies whose developers licensed the plugin.
+// Switched off in src/data/companies.yml until naming/logo clearance is confirmed.
+import { companiesData } from '../../data/companies';
+
+const { enabled, heading, companies } = companiesData;
+---
+
+{enabled && companies.length > 0 && (
+  <section
+    class="not-content mt-companies"
+    aria-label={heading}
+  >
+    <p class="mt-companies-heading">{heading}</p>
+    <ul>
+      {companies.map((company) => (
+        <li>
+          {company.logo ? (
+            <img
+              src={company.logo}
+              alt={company.name}
+              loading="lazy"
+            />
+          ) : (
+            <span>{company.name}</span>
+          )}
+        </li>
+      ))}
+    </ul>
+  </section>
+)}
+
+<style>
+  .mt-companies {
+    --mt-companies-divider: color-mix(
+      in srgb,
+      var(--sl-color-gray-2) 22%,
+      transparent
+    );
+    max-width: 60rem;
+    margin: 2.5rem auto 1rem;
+    padding: 1.5rem 1rem;
+    border-block: 1px solid var(--mt-companies-divider);
+    text-align: center;
+  }
+
+  .mt-companies-heading {
+    margin: 0 0 1rem;
+    font-size: var(--sl-text-xs);
+    font-weight: 500;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--sl-color-gray-3);
+  }
+
+  ul {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem 2.5rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  li span {
+    font-size: var(--sl-text-lg);
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    color: var(--sl-color-gray-2);
+  }
+
+  li img {
+    display: block;
+    width: auto;
+    opacity: 0.8;
+  }
+</style>

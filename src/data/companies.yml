@@ -1,0 +1,17 @@
+# Set enabled: true once company names/logos are cleared (vendor terms & brand guidelines).
+# Add a `logo` path (e.g. /img/companies/netflix.svg) once a company's logo is cleared.
+enabled: true
+heading: Licensed by developers at
+companies:
+  - name: Netflix
+    logo: img/brand/netflix.svg
+  - name: Meta
+    logo: img/brand/meta.svg
+  - name: Microsoft
+    logo: img/brand/microsoft.svg
+  - nmae: Salesforce
+    logo: img/brand/salesforce.svg
+  - name: Intercom
+    logo: img/brand/intercom.svg
+  - name: ThoughtWorks
+    logo: img/brand/thoughtworks.svg
