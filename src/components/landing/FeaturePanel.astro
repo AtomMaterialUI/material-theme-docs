@@ -1,4 +1,6 @@
 ---
+import Figure from '../content/Figure.astro';
+
 export interface Feature {
   id: string;
   title: string;
@@ -18,6 +20,8 @@ interface Props {
 }
 
 const { feature, active, idPrefix = 'mt-feature' } = Astro.props;
+const isVideo = feature.image.endsWith('.mp4');
+const figureContent = feature.image.replace(/^\/img\//, '');
 ---
 
 <div
@@ -42,11 +46,23 @@ const { feature, active, idPrefix = 'mt-feature' } = Astro.props;
     </a>
   </div>
   <div class="mt-feature-media">
-    <img
-      src={feature.image}
-      alt={feature.alt}
-      loading={active ? 'eager' : 'lazy'}
-    />
+    {isVideo ? (
+      <video
+        src={feature.image}
+        aria-label={feature.alt}
+        autoplay
+        loop
+        muted
+        playsinline
+        controls
+        preload="metadata"
+      />
+    ) : (
+      <Figure
+        content={figureContent}
+        caption={feature.alt}
+      />
+    )}
   </div>
 </div>
 
@@ -128,21 +144,22 @@ const { feature, active, idPrefix = 'mt-feature' } = Astro.props;
     text-decoration: underline;
   }
 
-  .mt-feature-media {
-    overflow: hidden;
+  .mt-feature-media :global(.mt-figure) {
+    margin: 0;
+    width: 100%;
     border-radius: 10px;
     border: 1px solid
       color-mix(in srgb, var(--sl-color-gray-2) 18%, transparent);
-    background: var(--sl-color-bg);
+    box-shadow: none;
   }
 
-  .mt-feature-media img {
+  .mt-feature-media :global(.mt-figure img),
+  .mt-feature-media video {
     display: block;
     width: 100%;
     height: auto;
-    max-height: 24rem;
-    object-fit: cover;
-    object-position: top;
+    max-height: 36rem;
+    object-fit: contain;
   }
 
   @media (max-width: 52rem) {

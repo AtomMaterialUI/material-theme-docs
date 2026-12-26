@@ -88,35 +88,36 @@ test.describe('Landing page', () => {
     await expect(firstTab).toHaveAttribute('aria-selected', 'true');
     const activePanel = features.locator('[role="tabpanel"]:not([hidden])');
     await expect(activePanel).toHaveCount(1);
-    await expect(activePanel.getByRole('link')).toHaveAttribute(
+    await expect(activePanel.locator('.mt-feature-link')).toHaveAttribute(
       'href',
-      '/docs/configuration/theme-randomizer/',
-    );
-    await expect(activePanel.locator('.mt-feature-badge')).toBeVisible();
-
-    const peekTab = features.getByRole('tab', { name: /Peek/ });
-    await peekTab.click();
-    await expect(peekTab).toHaveAttribute('aria-selected', 'true');
-    await expect(firstTab).toHaveAttribute('aria-selected', 'false');
-    await expect(activePanel.getByRole('link')).toHaveAttribute(
-      'href',
-      '/docs/configuration/peek/',
+      '/docs/configuration/tab-settings/',
     );
     await expect(activePanel.locator('.mt-feature-badge')).toHaveCount(0);
+    await expect(activePanel.locator('figure.mt-figure a')).toHaveAttribute(
+      'href',
+      '/img/screens/settingsv3/tabSettings.png',
+    );
 
-    await peekTab.focus();
+    const animationsTab = features.getByRole('tab', { name: /Animations/ });
+    await animationsTab.click();
+    await expect(animationsTab).toHaveAttribute('aria-selected', 'true');
+    await expect(firstTab).toHaveAttribute('aria-selected', 'false');
+    await expect(activePanel.locator('.mt-feature-link')).toHaveAttribute(
+      'href',
+      '/docs/configuration/animations/',
+    );
+    await expect(activePanel.locator('.mt-feature-badge')).toBeVisible();
+    await expect(activePanel.locator('img')).toBeVisible();
+
+    await animationsTab.focus();
     await page.keyboard.press('ArrowRight');
-    const splashTab = features.getByRole('tab', { name: /Splash Screens/ });
-    await expect(splashTab).toBeFocused();
-    await expect(splashTab).toHaveAttribute('aria-selected', 'true');
+    const islandsTab = features.getByRole('tab', { name: /Islands/ });
+    await expect(islandsTab).toBeFocused();
+    await expect(islandsTab).toHaveAttribute('aria-selected', 'true');
 
     await page.keyboard.press('End');
     await expect(tabs.last()).toBeFocused();
     await expect(tabs.last()).toHaveAttribute('aria-selected', 'true');
-    await expect(activePanel.getByRole('link')).toHaveAttribute(
-      'href',
-      '/docs/configuration/theme-color-overrides/',
-    );
 
     await page.keyboard.press('Home');
     await expect(firstTab).toBeFocused();
