@@ -1,13 +1,10 @@
 import { expect, test } from '@playwright/test';
-import { companiesData } from '../src/data/companies';
 
 test.describe('Landing page', () => {
   test('renders the hero, theme chooser and features', async ({ page }) => {
     await page.goto('/');
 
-    await expect(
-      page.getByRole('heading', { level: 1, name: 'Material Theme UI' }),
-    ).toBeVisible();
+    await expect(page.getByRole('heading', { level: 1, name: 'Material Theme UI' })).toBeVisible();
     await expect(page.getByRole('heading', { name: 'Available Themes' })).toBeVisible();
     await expect(page.locator('.mt-chooser [data-mt-theme]')).toHaveCount(34);
     await expect(page.locator('.mt-features li')).toHaveCount(6);
