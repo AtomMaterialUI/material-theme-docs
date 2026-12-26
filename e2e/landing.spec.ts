@@ -7,7 +7,7 @@ test.describe('Landing page', () => {
     await expect(page.getByRole('heading', { level: 1, name: 'Material Theme UI' })).toBeVisible();
     await expect(page.getByRole('heading', { name: 'Available Themes' })).toBeVisible();
     await expect(page.locator('.mt-chooser [data-mt-theme]')).toHaveCount(34);
-    await expect(page.locator('.mt-features [role="tab"]')).toHaveCount(6);
+    await expect(page.locator('.mt-features [role="tab"]')).toHaveCount(15);
     await expect(page.getByRole('heading', { name: 'Other Editions' })).toHaveCount(0);
     await expect(page.locator('.mt-sponsors')).toHaveCount(0);
     await expect(page.locator('.mt-companies')).toBeVisible();
@@ -82,7 +82,7 @@ test.describe('Landing page', () => {
 
     const features = page.locator('.mt-features');
     const tabs = features.getByRole('tab');
-    await expect(tabs).toHaveCount(6);
+    await expect(tabs).toHaveCount(15);
 
     const firstTab = tabs.nth(0);
     await expect(firstTab).toHaveAttribute('aria-selected', 'true');
@@ -113,6 +113,10 @@ test.describe('Landing page', () => {
     await page.keyboard.press('End');
     await expect(tabs.last()).toBeFocused();
     await expect(tabs.last()).toHaveAttribute('aria-selected', 'true');
+    await expect(activePanel.getByRole('link')).toHaveAttribute(
+      'href',
+      '/docs/configuration/theme-color-overrides/',
+    );
 
     await page.keyboard.press('Home');
     await expect(firstTab).toBeFocused();

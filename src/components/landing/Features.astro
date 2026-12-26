@@ -3,33 +3,48 @@ import { readData } from '../../data/load';
 import FeaturePanel, { type Feature } from './FeaturePanel.astro';
 import VerticalTabs from './VerticalTabs.astro';
 
-const features = readData<Feature[]>('features.yml');
+interface Props {
+  title?: string;
+  subtitle?: string;
+  dataFile?: string;
+  idPrefix?: string;
+}
+
+const {
+  title = 'Features',
+  subtitle = 'Tools that go beyond colors, built right into your JetBrains IDE.',
+  dataFile = 'features.yml',
+  idPrefix = 'mt-feature',
+} = Astro.props;
+
+const features = readData<Feature[]>(dataFile);
 const tabs = features.map((f) => ({
   id: f.id,
   title: f.title,
   subtitle: f.short,
 }));
+const headingId = `${idPrefix}-heading`;
 ---
 
 <section
   class="not-content mt-features"
-  aria-labelledby="mt-features-heading"
+  aria-labelledby={headingId}
 >
   <header class="mt-features-header">
-    <h2 id="mt-features-heading">Features</h2>
-    <p>Tools that go beyond colors, built right into your JetBrains IDE.</p>
+    <h2 id={headingId}>{title}</h2>
+    <p>{subtitle}</p>
   </header>
 
   <VerticalTabs
     tabs={tabs}
-    label="Features"
-    idPrefix="mt-feature"
+    label={title}
+    idPrefix={idPrefix}
   >
     {features.map((feature, index) => (
       <FeaturePanel
         feature={feature}
         active={index === 0}
-        idPrefix="mt-feature"
+        idPrefix={idPrefix}
       />
     ))}
   </VerticalTabs>

@@ -1,30 +1,29 @@
-- id: randomizer
-  title: Theme Randomizer
-  short: Auto-rotate themes
-  tagline: Keep your workspace fresh automatically
-  text: Rotate through your favorite Material and community themes on a schedule or shuffle on demand, so your IDE never feels stale.
-  image: /img/screens/randomizer/themeRandomizer.png
-  alt: Theme Randomizer settings showing interval and playlist options
-  href: /docs/configuration/theme-randomizer/
-  premium: true
+- id: tabs
+  title: Tabs
+  short: Height, highlights & fonts
+  tagline: Make editor tabs unmistakably yours
+  text: Customize tab height, active highlight indicators, rounded styles, custom fonts, and per-project tab colors across every tabbed pane.
+  image: /img/screens/settingsv3/tabSettings.png
+  alt: Tab Settings panel showing height, indicator, and style controls
+  href: /docs/configuration/tab-settings/
 
-- id: peek
-  title: Peek
-  short: Inline & popup edit
-  tagline: Preview and edit definitions in place
-  text: Inspect and edit symbol definitions in an inline or popup editor without jumping between files or losing your place.
-  image: /img/screens/peek/inlinePeek.png
-  alt: Inline Peek editor showing a symbol definition inside the current file
-  href: /docs/configuration/peek/
+- id: spacing
+  title: Spacing
+  short: Granular UI density
+  tagline: Dial in the exact density you prefer
+  text: Go beyond a single compact toggle with independent sliders for toolbars, lists, trees, menus, cells, fields, and status bars.
+  image: /img/screens/settingsv3/spacingNew.png
+  alt: Spacing settings sliders for individual IDE UI components
+  href: /docs/configuration/spacing-settings/
 
-- id: splash
-  title: Splash Screens
-  short: Themed IDE startup
-  tagline: Match your startup screen to your theme
-  text: Replace the default JetBrains startup splash with a Material You illustration derived from your theme, a bundled wallpaper, or your own image.
-  image: /img/screens/splash/splash.png
-  alt: Custom Material Theme splash screen matching the active theme colors
-  href: /docs/configuration/splash-screens/
+- id: components
+  title: Material Design Components
+  short: Material 1, 2 & You styles
+  tagline: Restyle buttons, inputs, and controls
+  text: Switch between Material Design, Material Theme, and Material You styles, and tune buttons, notifications, loaders, and borders across the IDE.
+  image: /img/screens/ui/material3.png
+  alt: Material 3 UI components inside a JetBrains IDE
+  href: /docs/configuration/ui-component-settings/
 
 - id: animations
   title: Animations
@@ -54,4 +53,91 @@
   image: /img/screens/custom/customThemeSettings.png
   alt: Custom Theme Settings editor with color pickers and export controls
   href: /docs/configuration/custom-themes/
+  premium: true
+
+- id: language-additions
+  title: Language Additions
+  short: Granular syntax highlighting
+  tagline: Colorize keywords, functions, and primitives
+  text: Extend JetBrains color schemes with finer-grained syntax scopes for Java, Kotlin, JavaScript, TypeScript, PHP, and more.
+  image: /img/screens/additions/jsAdditions.png
+  alt: JavaScript Language Additions syntax highlighting settings
+  href: /docs/configuration/language-additions/
+  premium: true
+
+- id: project-banner
+  title: Project Banner
+  short: Distinguish open projects
+  tagline: Spot the right IDE window at a glance
+  text: Display customizable project banners, gradients, and title bar colors so juggling multiple repositories never leads to editing the wrong window.
+  image: /img/screens/projectFrame/projectBanners.png
+  alt: Project Banner presets and customization preview
+  href: /docs/configuration/project-title-bar-settings/
+  premium: true
+
+- id: window-coloring
+  title: Window Coloring
+  short: Solid & gradient frames
+  tagline: Give every project window its own identity
+  text: Paint specific regions of the IDE application frame with solid colors or multi-stop gradients, either auto-generated per project or hand-picked.
+  image: /img/screens/windows/gradient1.png
+  alt: IDE application frame styled with gradient Window Coloring
+  href: /docs/configuration/window-coloring/
+  premium: true
+
+- id: randomizer
+  title: Theme Randomizer
+  short: Auto-rotate themes
+  tagline: Keep your workspace fresh automatically
+  text: Rotate through your favorite Material and community themes on a schedule or shuffle on demand, so your IDE never feels stale.
+  image: /img/screens/randomizer/themeRandomizer.png
+  alt: Theme Randomizer settings showing interval and playlist options
+  href: /docs/configuration/theme-randomizer/
+  premium: true
+
+- id: peek
+  title: Peek
+  short: Inline & popup edit
+  tagline: Preview and edit definitions in place
+  text: Inspect and edit symbol definitions in an inline or popup editor without jumping between files or losing your place.
+  image: /img/screens/peek/inlinePeek.png
+  alt: Inline Peek editor showing a symbol definition inside the current file
+  href: /docs/configuration/peek/
+
+- id: splash
+  title: Splash Screens
+  short: Themed IDE startup
+  tagline: Match your startup screen to your theme
+  text: Replace the default JetBrains startup splash with a Material You illustration derived from your theme, a bundled wallpaper, or your own image.
+  image: /img/screens/splash/splash.png
+  alt: Custom Material Theme splash screen matching the active theme colors
+  href: /docs/configuration/splash-screens/
+
+- id: file-header
+  title: File Header
+  short: Context above every editor
+  tagline: Keep file path and module info in view
+  text: Add a configurable floating, seamless, or island-style header above each editor showing file name, path, module, and custom presets.
+  image: /img/screens/fileHeader/fileHeader.png
+  alt: Editor displaying a customized File Header bar
+  href: /docs/configuration/file-header-settings/
+  premium: true
+
+- id: stylish-regions
+  title: Stylish Regions
+  short: Visual code separators
+  tagline: Turn folded regions into clean section headers
+  text: Replace plain folded region comments with wavy, line, or striped separators, custom fonts, and auto-colored title blocks.
+  image: /img/screens/regions/regions.png
+  alt: Stylish Regions settings with custom separator styles and colors
+  href: /docs/configuration/regions/
+
+- id: theme-customizer
+  title: Theme Customizer
+  short: Override any theme color
+  tagline: Tweak any built-in theme live, in place
+  text: Inspect and override individual UI color tokens directly from Settings or the tool window, persist changes per theme, and import or export palettes.
+  image: /img/screens/override/overrideThemeColors.png
+  alt: Theme Color Overrides settings table for customizing theme colors in place
+  href: /docs/configuration/theme-color-overrides/
   premium: true
