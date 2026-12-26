@@ -103,6 +103,7 @@
   image: /img/screens/peek/inlinePeek.png
   alt: Inline Peek editor showing a symbol definition inside the current file
   href: /docs/configuration/peek/
+  premium: true
 
 - id: splash
   title: Splash Screens
@@ -112,6 +113,7 @@
   image: /img/screens/splash/splash.png
   alt: Custom Material Theme splash screen matching the active theme colors
   href: /docs/configuration/splash-screens/
+  premium: true
 
 - id: file-header
   title: File Header
@@ -131,6 +133,7 @@
   image: /img/screens/regions/regions.png
   alt: Stylish Regions settings with custom separator styles and colors
   href: /docs/configuration/regions/
+  premium: true
 
 - id: theme-customizer
   title: Theme Customizer

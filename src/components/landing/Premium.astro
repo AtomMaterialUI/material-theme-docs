@@ -1,0 +1,283 @@
+---
+const freeFeatures = [
+  'All 34 built-in themes & matching color schemes',
+  'Accent colors & file status colors',
+  'Spacing & compactness controls',
+  'Material Design UI components & wallpapers',
+  'Regular updates & community support',
+];
+
+const premiumFeatures = [
+  'Everything in Free',
+  'Custom Themes & Theme Customizer color overrides',
+  'Theme Randomizer, Animations & Language Additions',
+  'Peek, Splash Screens & Stylish Regions',
+  'Full Tab, Project Banner & Window Coloring customization',
+  'Free for students, teachers & open-source maintainers',
+];
+
+const marketplaceUrl =
+  'https://plugins.jetbrains.com/plugin/8006-material-theme-ui';
+---
+
+<section
+  class="not-content mt-premium"
+  aria-labelledby="mt-premium-heading"
+>
+  <header class="mt-premium-header">
+    <h2 id="mt-premium-heading">Free &amp; Premium</h2>
+    <p>
+      Start free with all 34 themes. Upgrade whenever you want deeper
+      customization — backed by a 30-day free trial and perpetual fallback
+      license.
+    </p>
+  </header>
+
+  <div class="mt-premium-grid">
+    <article class="mt-tier">
+      <span class="mt-tier-eyebrow">Included forever</span>
+      <h3>Free</h3>
+      <p class="mt-tier-desc">
+        Everything you need to give your JetBrains IDE a fresh Material look
+        right out of the box.
+      </p>
+      <ul class="mt-tier-list">
+        {freeFeatures.map((item) => (
+          <li>
+            <svg
+              class="mt-tier-check"
+              viewBox="0 0 16 16"
+              fill="none"
+              aria-hidden="true"
+            >
+              <path
+                d="M3.5 8.5 6.5 11.5 12.5 4.5"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+            <span>{item}</span>
+          </li>
+        ))}
+      </ul>
+      <a
+        class="mt-tier-cta mt-tier-cta--secondary"
+        href={marketplaceUrl}
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        Install for Free
+      </a>
+    </article>
+
+    <article class="mt-tier mt-tier--featured">
+      <span class="mt-tier-eyebrow mt-tier-eyebrow--accent">
+        30-day free trial
+      </span>
+      <h3>Premium</h3>
+      <p class="mt-tier-desc">
+        Unlock the full customization toolkit for power users, teams, and
+        multi-project workflows.
+      </p>
+      <ul class="mt-tier-list">
+        {premiumFeatures.map((item) => (
+          <li>
+            <svg
+              class="mt-tier-check"
+              viewBox="0 0 16 16"
+              fill="none"
+              aria-hidden="true"
+            >
+              <path
+                d="M3.5 8.5 6.5 11.5 12.5 4.5"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+            <span>{item}</span>
+          </li>
+        ))}
+      </ul>
+      <a
+        class="mt-tier-cta mt-tier-cta--primary"
+        href="/docs/pricing/"
+      >
+        See pricing &amp; plans <span aria-hidden="true">→</span>
+      </a>
+    </article>
+  </div>
+</section>
+
+<style>
+  .mt-premium {
+    max-width: 64rem;
+    margin: 5rem auto 2rem;
+    padding: 0 1rem;
+  }
+
+  .mt-premium-header {
+    text-align: center;
+    margin-bottom: 2.25rem;
+  }
+
+  .mt-premium-header h2 {
+    margin: 0;
+    color: var(--sl-color-white);
+    font-weight: 400;
+    text-transform: uppercase;
+  }
+
+  .mt-premium-header p {
+    margin: 0.65rem auto 0;
+    max-width: 40rem;
+    color: var(--sl-color-gray-2);
+    font-size: var(--sl-text-base);
+    line-height: 1.6;
+  }
+
+  .mt-premium-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.5rem;
+    align-items: stretch;
+  }
+
+  .mt-tier {
+    display: flex;
+    flex-direction: column;
+    padding: 2rem;
+    border-radius: 14px;
+    border: 1px solid
+      color-mix(in srgb, var(--sl-color-gray-2) 22%, transparent);
+    background: color-mix(in srgb, var(--sl-color-bg-nav) 78%, transparent);
+  }
+
+  .mt-tier--featured {
+    border-color: color-mix(in srgb, var(--sl-color-accent) 60%, transparent);
+    background: linear-gradient(
+      180deg,
+      color-mix(in srgb, var(--sl-color-accent) 10%, var(--sl-color-bg-nav)) 0%,
+      color-mix(in srgb, var(--sl-color-bg-nav) 88%, transparent) 100%
+    );
+    box-shadow: 0 12px 36px
+      color-mix(in srgb, var(--sl-color-accent) 12%, transparent);
+  }
+
+  .mt-tier-eyebrow {
+    align-self: flex-start;
+    padding: 0.2rem 0.6rem;
+    border-radius: 999px;
+    border: 1px solid
+      color-mix(in srgb, var(--sl-color-gray-2) 28%, transparent);
+    color: var(--sl-color-gray-2);
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+  }
+
+  .mt-tier-eyebrow--accent {
+    background: color-mix(in srgb, var(--sl-color-accent) 20%, transparent);
+    border-color: color-mix(in srgb, var(--sl-color-accent) 55%, transparent);
+    color: var(--sl-color-accent-high);
+  }
+
+  .mt-tier h3 {
+    margin: 0.9rem 0 0;
+    font-family: var(--mt-font-display);
+    font-size: clamp(1.45rem, 2.2vw, 1.85rem);
+    font-weight: 600;
+    color: var(--sl-color-white);
+  }
+
+  .mt-tier-desc {
+    margin: 0.5rem 0 0;
+    font-size: var(--sl-text-sm);
+    line-height: 1.6;
+    color: var(--sl-color-gray-2);
+  }
+
+  .mt-tier-list {
+    list-style: none;
+    margin: 1.5rem 0 2rem;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    flex: 1;
+  }
+
+  .mt-tier-list li {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.65rem;
+    font-size: var(--sl-text-sm);
+    line-height: 1.5;
+    color: var(--sl-color-text);
+  }
+
+  .mt-tier-check {
+    width: 1.1rem;
+    height: 1.1rem;
+    flex-shrink: 0;
+    margin-top: 0.15rem;
+    color: var(--sl-color-accent-high);
+  }
+
+  .mt-tier-cta {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.4rem;
+    padding: 0.85rem 1.4rem;
+    border-radius: 999px;
+    font-size: var(--sl-text-sm);
+    font-weight: 600;
+    text-decoration: none;
+    transition:
+      background-color 0.2s,
+      border-color 0.2s,
+      color 0.2s,
+      transform 0.2s;
+  }
+
+  .mt-tier-cta:hover {
+    transform: translateY(-1px);
+  }
+
+  .mt-tier-cta--secondary {
+    border: 1px solid
+      color-mix(in srgb, var(--sl-color-gray-2) 35%, transparent);
+    color: var(--sl-color-white);
+    background: transparent;
+  }
+
+  .mt-tier-cta--secondary:hover {
+    border-color: var(--sl-color-accent);
+    background: color-mix(in srgb, var(--sl-color-accent) 12%, transparent);
+  }
+
+  .mt-tier-cta--primary {
+    background: var(--sl-color-accent);
+    color: var(--sl-color-black);
+    border: 1px solid transparent;
+  }
+
+  .mt-tier-cta--primary:hover {
+    background: var(--sl-color-accent-high);
+  }
+
+  @media (max-width: 48rem) {
+    .mt-premium-grid {
+      grid-template-columns: 1fr;
+    }
+
+    .mt-tier {
+      padding: 1.5rem;
+    }
+  }
+</style>

@@ -123,4 +123,21 @@ test.describe('Landing page', () => {
     await expect(firstTab).toBeFocused();
     await expect(firstTab).toHaveAttribute('aria-selected', 'true');
   });
+
+  test('renders Free vs Premium comparison with trial info and pricing link', async ({ page }) => {
+    await page.goto('/');
+
+    const premium = page.locator('.mt-premium');
+    await expect(premium).toBeVisible();
+    await expect(premium).toContainText(/free trial/i);
+    await expect(premium).not.toContainText(/\$\d/);
+    await expect(premium.getByRole('link', { name: /install free/i })).toHaveAttribute(
+      'href',
+      /plugins\.jetbrains\.com\/plugin\/8006/,
+    );
+    await expect(premium.getByRole('link', { name: /pricing/i })).toHaveAttribute(
+      'href',
+      '/docs/pricing/',
+    );
+  });
 });
